@@ -1,0 +1,72 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>AllBinaryOnAllPlatformsJavaLibraryPOMIcon</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>AllBinaryOnAllPlatformsJavaLibraryPOMIcon</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        <module>../j2me/HTMLForJ2MEJavaLibraryIconM</module>
+        -->
+        
+        <module>../../../games/PreGameJ2MEJavaLibraryIconP</module>
+        <module>../../GameJ2MELibraryIconP</module>
+        <module>../../CombatGameJavaLibraryPOIconM</module>
+        <module>../../AdvancedCombatGameJavaLibraryIconP</module>
+        
+        <module>../j2me/AllBinaryOnJ2MEBasePlatformJavaLibraryIconM</module>
+        
+        <!--<module>../j2me/AllBinaryOnJ2MEPlatformJavaLibraryIconM</module>-->
+        
+        <module>../j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryIconM</module>
+        
+        <!--
+        <module>../j2se/AllBinaryOnJ2SEPlatformJavaLibraryIconM</module>
+        
+        <module>../html/AllBinaryOnHTMLBasePlatformJavaLibraryIconM</module>
+        <module>../html/AllBinaryOnHTMLPlatformJavaLibraryIconM</module>
+
+        <module>../android/AllBinaryOnAndroidBasePlatformJavaLibraryIconM</module>
+        <module>../android/AllBinaryOnAndroidBasePlatformDependenciesJavaLibraryIconM</module>
+        <module>../android/AllBinaryOnAndroidPlatformJavaLibraryIconM</module>
+        <module>../android/AllBinaryOnAndroidPlatformDependenciesJavaLibraryIconM</module>
+        
+        -->
+        
+        <module>../AllBinaryOptionalBasePlatformJavaLibraryIconM</module>
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

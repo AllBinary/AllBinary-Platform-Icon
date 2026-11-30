@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMIcon</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMIcon</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryIconM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryIconM</module>
+        <!--
+        <module>../../../../working_thirdpartyicon/security/BouncyCastleDESJavaLibraryIconM</module>
+        <module>../../../../working_thirdpartyicon/communication/XmlRpc/XmlRpcJavaLibraryIconM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryIconM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryIconM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryIconM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryIconM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryIconM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryIconM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryIconM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryIconM</module>
+
+        <module>../../DebugJavaLibraryIconM</module>             
+        <module>../../ResourceLibraryIconM</module>
+        <module>../../ResourceJ2MEJavaLibraryIconM</module>
+        <!--<module>../../AndroidResourceLibraryIconM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryIconM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryIconM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryIconM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryIconM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryIconM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryIconM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryIconM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryIconM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryIconM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryIconM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryIconM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryIconM</module>
+
+        <module>../../games/GameInputLibraryIconM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryIconM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryIconM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryIconM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryIconM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryIconM</module>   
+        <module>../../games/GameConfigurationJavaLibraryIconM</module>
+
+        <module>../../games/GameIntermissionLibraryIconM</module>
+
+        <module>../../GroupLibraryIconM</module>
+
+        <module>../../input/NoSensorJavaLibraryIconM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryIconM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryIconM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryIconM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryIconM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryIconM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryIconM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryIconM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryIconM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryIconM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryIconM</module>
+        <module>../../input/MotionGestureJavaLibraryIconM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryIconM</module>
+
+        <module>../../games/GameInputPersistanceLibraryIconM</module>
+        <module>../../games/GameInputNoPersistanceLibraryIconM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryIconM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryIconM</module>
+        <module>../../input/NoGyroSensorJavaLibraryIconM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryIconM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryIconM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryIconM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryIconM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryIconM</module>
+        <module>../../media/sound/SoundJ2MELibraryIconM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryIconM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryIconM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryIconM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryIconM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryIconM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryIconM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryIconM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryIconM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryIconM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryIconM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryIconM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryIconM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryIconM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryIconM</module>
+        <module>../../games/GameResourceJavaLibraryIconM</module>
+        <module>../../games/GameSoundsJavaLibraryIconM</module>
+
+        <module>../../input/TouchInputLibraryIconP</module>
+
+        <module>../../media/MediaDataIconM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryIconM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryIconM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryIconM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryIconM</module>
+
+        <module>../../FullScreenNoneJavaLibraryIconM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryIconM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryIconM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryIconM</module>
+
+        <module>../../lib/TrigJ2MELibraryIconM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryIconM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryIconM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryIconM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryIconM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryIconM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryIconM</module>
+
+        <module>../GameNotificationJavaLibraryIconM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryIconM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryIconM</module>
+        <module>../SWTJavaLibraryIconM</module>
+        <module>../GameJ2MELibraryIconM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOIconM</module>
+        -->
+    
+    </modules>
+
+</project>
+

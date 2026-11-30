@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPIcon</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPIcon</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryIconM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryIconM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryIconM</module>
+
+        <module>../../graphics/VectorJavaLibraryIconM</module>
+
+        <module>../../graphics/BoundsJavaLibraryIconM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryIconM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryIconM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryIconM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryIconM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workicon/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryIconM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workicon/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryIconM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryIconM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryIconM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryIconM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryIconM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryIconM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workicon/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryIconM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryIconM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryIconM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryIconM</module>
+
+    </modules>
+
+</project>
+

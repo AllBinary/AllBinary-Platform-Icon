@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMIcon</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMIcon</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryIconM</module>
+        <module>../TempBaseJavaLibraryIconM</module>
+        
+        <module>../../allbinary_src/LogIconM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcIconM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryIconM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryIconM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryIconM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryIconM</module>
+
+        <module>../ExceptionHTMLJavaLibraryIconM</module>
+        <module>../J2MEExceptionLibraryIconM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryIconM</module>
+        <module>../J2MEUtilJavaLibraryIconM</module>
+        <module>../J2MEColorJavaLibraryIconM</module>
+        <module>../EventJ2MELibraryIconM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryIconM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryIconM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryIconM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryIconM</module>-->
+        <module>../logging/LoggingNoneIconM</module>
+        <module>../logging/LoggingJ2MEAllIconM</module>
+        <module>../logging/LoggingJ2MEExceptionIconM</module>
+        <!--<module>../logging/LoggingAndroidAllIconM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionIconM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryIconM</module>
+        
+        <module>../lib/BaseMathLibraryIconM</module>
+        <module>../lib/BasicMathLibraryIconM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryIconM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryIconM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryIconM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryIconM</module>
+        <module>../time/TimeJavaLibraryIconM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryIconM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryIconM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryIconM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryIconM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryIconM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOIconM</module>
+
+        <module>../lib/TrigBaseLibraryIconM</module>
+
+    </modules>
+
+</project>
+
