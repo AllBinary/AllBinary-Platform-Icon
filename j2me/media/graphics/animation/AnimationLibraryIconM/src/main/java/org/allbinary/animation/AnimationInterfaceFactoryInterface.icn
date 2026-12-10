@@ -19,11 +19,11 @@
 # jabstract AnimationInterfaceFactoryInterface setInitialScale_1
 # jglobal AnimationInterfaceFactoryInterface__sinit 0
 procedure AnimationInterfaceFactoryInterface__clinit()
-   if (AnimationInterfaceFactoryInterface__sinit ~= 0) then {
-      return 0
-   }
-   AnimationInterfaceFactoryInterface__sinit := 1
-   return 0
+    if (AnimationInterfaceFactoryInterface__sinit ~= 0) then {
+        return 0
+    }
+    AnimationInterfaceFactoryInterface__sinit := 1
+    return 0
    return 0
 end
 

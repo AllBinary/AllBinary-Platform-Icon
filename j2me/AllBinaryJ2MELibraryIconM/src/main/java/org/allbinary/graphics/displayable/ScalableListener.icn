@@ -21,11 +21,11 @@
 # jabstract ScalableListener scale_1
 # jglobal ScalableListener__sinit 0
 procedure ScalableListener__clinit()
-   if (ScalableListener__sinit ~= 0) then {
-      return 0
-   }
-   ScalableListener__sinit := 1
-   return 0
+    if (ScalableListener__sinit ~= 0) then {
+        return 0
+    }
+    ScalableListener__sinit := 1
+    return 0
    return 0
 end
 

@@ -19,69 +19,69 @@
 # jglobal GamePersistanceStrings__sinit 0
 # jglobal GamePersistanceStrings__sv_instance 0
 procedure GamePersistanceStrings__sget_instance()
-   GamePersistanceStrings__clinit()
-   return GamePersistanceStrings__sv_instance
+    GamePersistanceStrings__clinit()
+    return GamePersistanceStrings__sv_instance
    return 0
 end
 procedure GamePersistanceStrings__sset_instance(v)
-   GamePersistanceStrings__clinit()
-   GamePersistanceStrings__sv_instance := v
-   return v
+    GamePersistanceStrings__clinit()
+    GamePersistanceStrings__sv_instance := v
+    return v
    return 0
 end
 procedure GamePersistanceStrings__clinit()
-   if (GamePersistanceStrings__sinit ~= 0) then {
-      return 0
-   }
-   GamePersistanceStrings__sinit := 1
-   Object__clinit()
-   GamePersistanceStrings__sv_instance := GamePersistanceStrings__new_0()
-   return 0
+    if (GamePersistanceStrings__sinit ~= 0) then {
+        return 0
+    }
+    GamePersistanceStrings__sinit := 1
+    Object__clinit()
+    GamePersistanceStrings__sv_instance := GamePersistanceStrings__new_0()
+    return 0
    return 0
 end
 procedure GamePersistanceStrings__initFields(this)
-   GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(this, jr_str(jr_lit(jls_8ee4012bd8ab6b9b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(this, jr_str(jr_lit(jls_84870859b7c0e89b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(this, jr_str(jr_lit(jls_c602b96dd8237d8c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(this, jr_str(jr_lit(jls_33d99ca70dbd095b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(this, jr_str(jr_lit(jls_8ee4012bd8ab6b9b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(this, jr_str(jr_lit(jls_84870859b7c0e89b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(this, jr_str(jr_lit(jls_c602b96dd8237d8c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(this, jr_str(jr_lit(jls_33d99ca70dbd095b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GamePersistanceStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return GamePersistanceStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return GamePersistanceStrings__initFields(this)
    return 0
 end
 procedure GamePersistanceStrings__new_0()
    local this
-   GamePersistanceStrings__clinit()
-   this := jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings)
-   GamePersistanceStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GamePersistanceStrings__clinit()
+    this := jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings)
+    GamePersistanceStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure GamePersistanceStrings__s_getInstance_0()
-   GamePersistanceStrings__clinit()
-   return GamePersistanceStrings__sget_instance()
-   return 0
+    GamePersistanceStrings__clinit()
+        return GamePersistanceStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

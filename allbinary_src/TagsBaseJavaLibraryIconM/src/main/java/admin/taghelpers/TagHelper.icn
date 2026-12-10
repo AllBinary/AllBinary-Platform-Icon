@@ -18,39 +18,39 @@
 # jfield TagHelper commonStrings
 # jglobal TagHelper__sinit 0
 procedure TagHelper__clinit()
-   if (TagHelper__sinit ~= 0) then {
-      return 0
-   }
-   TagHelper__sinit := 1
-   Object__clinit()
-   return 0
+    if (TagHelper__sinit ~= 0) then {
+        return 0
+    }
+    TagHelper__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure TagHelper__initFields(this)
-   TagHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    TagHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure TagHelper__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return TagHelper__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return TagHelper__initFields(this)
    return 0
 end
 procedure TagHelper__new_0()
    local this
-   TagHelper__clinit()
-   this := jnew(jcid_TagHelper, jsize_TagHelper)
-   TagHelper__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TagHelper__clinit()
+    this := jnew(jcid_TagHelper, jsize_TagHelper)
+    TagHelper__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 

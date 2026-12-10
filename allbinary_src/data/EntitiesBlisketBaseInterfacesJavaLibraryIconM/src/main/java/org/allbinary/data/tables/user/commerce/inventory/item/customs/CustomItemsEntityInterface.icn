@@ -20,11 +20,11 @@
 # jabstract CustomItemsEntityInterface update_1
 # jglobal CustomItemsEntityInterface__sinit 0
 procedure CustomItemsEntityInterface__clinit()
-   if (CustomItemsEntityInterface__sinit ~= 0) then {
-      return 0
-   }
-   CustomItemsEntityInterface__sinit := 1
-   return 0
+    if (CustomItemsEntityInterface__sinit ~= 0) then {
+        return 0
+    }
+    CustomItemsEntityInterface__sinit := 1
+    return 0
    return 0
 end
 

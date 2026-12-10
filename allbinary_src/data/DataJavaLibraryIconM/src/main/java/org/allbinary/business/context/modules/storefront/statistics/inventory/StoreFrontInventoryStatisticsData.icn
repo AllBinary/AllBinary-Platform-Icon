@@ -19,66 +19,66 @@
 # jglobal StoreFrontInventoryStatisticsData__sinit 0
 # jglobal StoreFrontInventoryStatisticsData__sv_instance 0
 procedure StoreFrontInventoryStatisticsData__sget_instance()
-   StoreFrontInventoryStatisticsData__clinit()
-   return StoreFrontInventoryStatisticsData__sv_instance
+    StoreFrontInventoryStatisticsData__clinit()
+    return StoreFrontInventoryStatisticsData__sv_instance
    return 0
 end
 procedure StoreFrontInventoryStatisticsData__sset_instance(v)
-   StoreFrontInventoryStatisticsData__clinit()
-   StoreFrontInventoryStatisticsData__sv_instance := v
-   return v
+    StoreFrontInventoryStatisticsData__clinit()
+    StoreFrontInventoryStatisticsData__sv_instance := v
+    return v
    return 0
 end
 procedure StoreFrontInventoryStatisticsData__clinit()
-   if (StoreFrontInventoryStatisticsData__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontInventoryStatisticsData__sinit := 1
-   Object__clinit()
-   StoreFrontInventoryStatisticsData__sv_instance := StoreFrontInventoryStatisticsData__new_0()
-   return 0
+    if (StoreFrontInventoryStatisticsData__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontInventoryStatisticsData__sinit := 1
+    Object__clinit()
+    StoreFrontInventoryStatisticsData__sv_instance := StoreFrontInventoryStatisticsData__new_0()
+    return 0
    return 0
 end
 procedure StoreFrontInventoryStatisticsData__initFields(this)
-   StoreFrontInventoryStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_c5aa5d38fe0a4441)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontInventoryStatisticsData__uset_NUMBEROFITEMS(this, jr_str(jr_lit(jls_16e07dc43543beee)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontInventoryStatisticsData__uset_TOTALVALUE(this, jr_str(jr_lit(jls_537bd1d454dba5d9)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    StoreFrontInventoryStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_c5aa5d38fe0a4441)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontInventoryStatisticsData__uset_NUMBEROFITEMS(this, jr_str(jr_lit(jls_16e07dc43543beee)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontInventoryStatisticsData__uset_TOTALVALUE(this, jr_str(jr_lit(jls_537bd1d454dba5d9)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure StoreFrontInventoryStatisticsData__s_getInstance_0()
-   StoreFrontInventoryStatisticsData__clinit()
-   return StoreFrontInventoryStatisticsData__sget_instance()
-   return 0
+    StoreFrontInventoryStatisticsData__clinit()
+        return StoreFrontInventoryStatisticsData__sget_instance()
+    return 0
    return 0
 end
 procedure StoreFrontInventoryStatisticsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontInventoryStatisticsData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontInventoryStatisticsData__initFields(this)
+    return 0
    return 0
 end
 procedure StoreFrontInventoryStatisticsData__new_0()
    local this
-   StoreFrontInventoryStatisticsData__clinit()
-   this := jnew(jcid_StoreFrontInventoryStatisticsData, jsize_StoreFrontInventoryStatisticsData)
-   StoreFrontInventoryStatisticsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    StoreFrontInventoryStatisticsData__clinit()
+    this := jnew(jcid_StoreFrontInventoryStatisticsData, jsize_StoreFrontInventoryStatisticsData)
+    StoreFrontInventoryStatisticsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

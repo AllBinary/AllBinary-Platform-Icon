@@ -19,62 +19,62 @@
 # jglobal LogConfigTypeData__sinit 0
 # jglobal LogConfigTypeData__sv_instance 0
 procedure LogConfigTypeData__sget_instance()
-   LogConfigTypeData__clinit()
-   return LogConfigTypeData__sv_instance
+    LogConfigTypeData__clinit()
+    return LogConfigTypeData__sv_instance
    return 0
 end
 procedure LogConfigTypeData__sset_instance(v)
-   LogConfigTypeData__clinit()
-   LogConfigTypeData__sv_instance := v
-   return v
+    LogConfigTypeData__clinit()
+    LogConfigTypeData__sv_instance := v
+    return v
    return 0
 end
 procedure LogConfigTypeData__clinit()
-   if (LogConfigTypeData__sinit ~= 0) then {
-      return 0
-   }
-   LogConfigTypeData__sinit := 1
-   Object__clinit()
-   LogConfigTypeData__sv_instance := LogConfigTypeData__new_0()
-   return 0
+    if (LogConfigTypeData__sinit ~= 0) then {
+        return 0
+    }
+    LogConfigTypeData__sinit := 1
+    Object__clinit()
+    LogConfigTypeData__sv_instance := LogConfigTypeData__new_0()
+    return 0
    return 0
 end
 procedure LogConfigTypeData__initFields(this)
-   LogConfigTypeData__uset_NAME(this, jr_str(jr_lit(jls_9d18eb295d5220e5)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   LogConfigTypeData__uset_DESCRIPTION(this, jr_str(jr_lit(jls_142ab4ee5ba676f2)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    LogConfigTypeData__uset_NAME(this, jr_str(jr_lit(jls_9d18eb295d5220e5)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    LogConfigTypeData__uset_DESCRIPTION(this, jr_str(jr_lit(jls_142ab4ee5ba676f2)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure LogConfigTypeData__s_getInstance_0()
-   LogConfigTypeData__clinit()
-   return LogConfigTypeData__sget_instance()
-   return 0
+    LogConfigTypeData__clinit()
+        return LogConfigTypeData__sget_instance()
+    return 0
    return 0
 end
 procedure LogConfigTypeData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   LogConfigTypeData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    LogConfigTypeData__initFields(this)
+    return 0
    return 0
 end
 procedure LogConfigTypeData__new_0()
    local this
-   LogConfigTypeData__clinit()
-   this := jnew(jcid_LogConfigTypeData, jsize_LogConfigTypeData)
-   LogConfigTypeData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    LogConfigTypeData__clinit()
+    this := jnew(jcid_LogConfigTypeData, jsize_LogConfigTypeData)
+    LogConfigTypeData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

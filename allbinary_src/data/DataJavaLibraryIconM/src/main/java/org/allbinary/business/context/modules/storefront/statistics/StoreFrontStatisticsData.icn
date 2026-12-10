@@ -19,58 +19,58 @@
 # jglobal StoreFrontStatisticsData__sinit 0
 # jglobal StoreFrontStatisticsData__sv_instance 0
 procedure StoreFrontStatisticsData__sget_instance()
-   StoreFrontStatisticsData__clinit()
-   return StoreFrontStatisticsData__sv_instance
+    StoreFrontStatisticsData__clinit()
+    return StoreFrontStatisticsData__sv_instance
    return 0
 end
 procedure StoreFrontStatisticsData__sset_instance(v)
-   StoreFrontStatisticsData__clinit()
-   StoreFrontStatisticsData__sv_instance := v
-   return v
+    StoreFrontStatisticsData__clinit()
+    StoreFrontStatisticsData__sv_instance := v
+    return v
    return 0
 end
 procedure StoreFrontStatisticsData__clinit()
-   if (StoreFrontStatisticsData__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontStatisticsData__sinit := 1
-   Object__clinit()
-   StoreFrontStatisticsData__sv_instance := StoreFrontStatisticsData__new_0()
-   return 0
+    if (StoreFrontStatisticsData__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontStatisticsData__sinit := 1
+    Object__clinit()
+    StoreFrontStatisticsData__sv_instance := StoreFrontStatisticsData__new_0()
+    return 0
    return 0
 end
 procedure StoreFrontStatisticsData__initFields(this)
-   StoreFrontStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_afb64e05e1948853)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    StoreFrontStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_afb64e05e1948853)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure StoreFrontStatisticsData__s_getInstance_0()
-   StoreFrontStatisticsData__clinit()
-   return StoreFrontStatisticsData__sget_instance()
-   return 0
+    StoreFrontStatisticsData__clinit()
+        return StoreFrontStatisticsData__sget_instance()
+    return 0
    return 0
 end
 procedure StoreFrontStatisticsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontStatisticsData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontStatisticsData__initFields(this)
+    return 0
    return 0
 end
 procedure StoreFrontStatisticsData__new_0()
    local this
-   StoreFrontStatisticsData__clinit()
-   this := jnew(jcid_StoreFrontStatisticsData, jsize_StoreFrontStatisticsData)
-   StoreFrontStatisticsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    StoreFrontStatisticsData__clinit()
+    this := jnew(jcid_StoreFrontStatisticsData, jsize_StoreFrontStatisticsData)
+    StoreFrontStatisticsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

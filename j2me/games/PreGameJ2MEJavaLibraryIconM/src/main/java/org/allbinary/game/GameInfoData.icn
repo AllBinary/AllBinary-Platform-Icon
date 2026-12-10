@@ -19,78 +19,78 @@
 # jglobal GameInfoData__sinit 0
 # jglobal GameInfoData__sv_instance 0
 procedure GameInfoData__sget_instance()
-   GameInfoData__clinit()
-   return GameInfoData__sv_instance
+    GameInfoData__clinit()
+    return GameInfoData__sv_instance
    return 0
 end
 procedure GameInfoData__sset_instance(v)
-   GameInfoData__clinit()
-   GameInfoData__sv_instance := v
-   return v
+    GameInfoData__clinit()
+    GameInfoData__sv_instance := v
+    return v
    return 0
 end
 procedure GameInfoData__clinit()
-   if (GameInfoData__sinit ~= 0) then {
-      return 0
-   }
-   GameInfoData__sinit := 1
-   Object__clinit()
-   GameInfoData__sv_instance := GameInfoData__new_0()
-   return 0
+    if (GameInfoData__sinit ~= 0) then {
+        return 0
+    }
+    GameInfoData__sinit := 1
+    Object__clinit()
+    GameInfoData__sv_instance := GameInfoData__new_0()
+    return 0
    return 0
 end
 procedure GameInfoData__initFields(this)
-   GameInfoData__uset_GAME_TYPE(this, jr_str(jr_lit(jls_8393957c8ae47552)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameInfoData__uset_GAME_MODE(this, jr_str(jr_lit(jls_4b19f22418df5873)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameInfoData__uset_PLAYER_TYPE(this, jr_str(jr_lit(jls_b1e630ac05f25631)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameInfoData__uset_HIGHEST_LEVEL(this, jr_str(jr_lit(jls_cd8a4f39c65950e0)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameInfoData__uset_CURRENT_LEVEL(this, jr_str(jr_lit(jls_458dcb6973cdf6f7)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameInfoData__uset_SOFTWARE_INFORMATION(this, jr_str(jr_lit(jls_5a8c3c56b9d09750)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GameInfoData__uset_GAME_TYPE(this, jr_str(jr_lit(jls_8393957c8ae47552)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameInfoData__uset_GAME_MODE(this, jr_str(jr_lit(jls_4b19f22418df5873)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameInfoData__uset_PLAYER_TYPE(this, jr_str(jr_lit(jls_b1e630ac05f25631)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameInfoData__uset_HIGHEST_LEVEL(this, jr_str(jr_lit(jls_cd8a4f39c65950e0)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameInfoData__uset_CURRENT_LEVEL(this, jr_str(jr_lit(jls_458dcb6973cdf6f7)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameInfoData__uset_SOFTWARE_INFORMATION(this, jr_str(jr_lit(jls_5a8c3c56b9d09750)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GameInfoData__s_getInstance_0()
-   GameInfoData__clinit()
-   return GameInfoData__sget_instance()
-   return 0
+    GameInfoData__clinit()
+        return GameInfoData__sget_instance()
+    return 0
    return 0
 end
 procedure GameInfoData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameInfoData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameInfoData__initFields(this)
+    return 0
    return 0
 end
 procedure GameInfoData__new_0()
    local this
-   GameInfoData__clinit()
-   this := jnew(jcid_GameInfoData, jsize_GameInfoData)
-   GameInfoData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GameInfoData__clinit()
+    this := jnew(jcid_GameInfoData, jsize_GameInfoData)
+    GameInfoData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

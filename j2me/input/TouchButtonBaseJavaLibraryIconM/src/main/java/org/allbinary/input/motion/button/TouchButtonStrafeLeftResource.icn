@@ -18,54 +18,54 @@
 # jglobal TouchButtonStrafeLeftResource__sinit 0
 # jglobal TouchButtonStrafeLeftResource__sv_instance 0
 procedure TouchButtonStrafeLeftResource__sget_instance()
-   TouchButtonStrafeLeftResource__clinit()
-   return TouchButtonStrafeLeftResource__sv_instance
+    TouchButtonStrafeLeftResource__clinit()
+    return TouchButtonStrafeLeftResource__sv_instance
    return 0
 end
 procedure TouchButtonStrafeLeftResource__sset_instance(v)
-   TouchButtonStrafeLeftResource__clinit()
-   TouchButtonStrafeLeftResource__sv_instance := v
-   return v
+    TouchButtonStrafeLeftResource__clinit()
+    TouchButtonStrafeLeftResource__sv_instance := v
+    return v
    return 0
 end
 procedure TouchButtonStrafeLeftResource__clinit()
-   if (TouchButtonStrafeLeftResource__sinit ~= 0) then {
-      return 0
-   }
-   TouchButtonStrafeLeftResource__sinit := 1
-   TouchButtonResource__clinit()
-   TouchButtonStrafeLeftResource__sv_instance := TouchButtonStrafeLeftResource__new_0()
-   return 0
+    if (TouchButtonStrafeLeftResource__sinit ~= 0) then {
+        return 0
+    }
+    TouchButtonStrafeLeftResource__sinit := 1
+    TouchButtonResource__clinit()
+    TouchButtonStrafeLeftResource__sv_instance := TouchButtonStrafeLeftResource__new_0()
+    return 0
    return 0
 end
 procedure TouchButtonStrafeLeftResource__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TouchButtonStrafeLeftResource__s_getInstance_0()
-   TouchButtonStrafeLeftResource__clinit()
-   return TouchButtonStrafeLeftResource__sget_instance()
-   return 0
+    TouchButtonStrafeLeftResource__clinit()
+        return TouchButtonStrafeLeftResource__sget_instance()
+    return 0
    return 0
 end
 procedure TouchButtonStrafeLeftResource__init_0(this)
-   TouchButtonResource__init_2(this, jr_str(jr_lit(jls_de7d9cb2dd5417d0)), jr_str(jr_lit(jls_5b9296bbf7d0245a)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchButtonStrafeLeftResource__initFields(this)
-   return 0
+        TouchButtonResource__init_2(this, jr_str(jr_lit(jls_de7d9cb2dd5417d0)), jr_str(jr_lit(jls_5b9296bbf7d0245a)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TouchButtonStrafeLeftResource__initFields(this)
+    return 0
    return 0
 end
 procedure TouchButtonStrafeLeftResource__new_0()
    local this
-   TouchButtonStrafeLeftResource__clinit()
-   this := jnew(jcid_TouchButtonStrafeLeftResource, jsize_TouchButtonStrafeLeftResource)
-   TouchButtonStrafeLeftResource__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TouchButtonStrafeLeftResource__clinit()
+    this := jnew(jcid_TouchButtonStrafeLeftResource, jsize_TouchButtonStrafeLeftResource)
+    TouchButtonStrafeLeftResource__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

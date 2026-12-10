@@ -19,57 +19,57 @@
 # jglobal OpenGLImageSpecificFactory__sinit 0
 # jglobal OpenGLImageSpecificFactory__sv_instance 0
 procedure OpenGLImageSpecificFactory__sget_instance()
-   OpenGLImageSpecificFactory__clinit()
-   return OpenGLImageSpecificFactory__sv_instance
+    OpenGLImageSpecificFactory__clinit()
+    return OpenGLImageSpecificFactory__sv_instance
    return 0
 end
 procedure OpenGLImageSpecificFactory__sset_instance(v)
-   OpenGLImageSpecificFactory__clinit()
-   OpenGLImageSpecificFactory__sv_instance := v
-   return v
+    OpenGLImageSpecificFactory__clinit()
+    OpenGLImageSpecificFactory__sv_instance := v
+    return v
    return 0
 end
 procedure OpenGLImageSpecificFactory__clinit()
-   if (OpenGLImageSpecificFactory__sinit ~= 0) then {
-      return 0
-   }
-   OpenGLImageSpecificFactory__sinit := 1
-   Object__clinit()
-   OpenGLImageSpecificFactory__sv_instance := OpenGLImageSpecificFactory__new_0()
-   return 0
+    if (OpenGLImageSpecificFactory__sinit ~= 0) then {
+        return 0
+    }
+    OpenGLImageSpecificFactory__sinit := 1
+    Object__clinit()
+    OpenGLImageSpecificFactory__sv_instance := OpenGLImageSpecificFactory__new_0()
+    return 0
    return 0
 end
 procedure OpenGLImageSpecificFactory__initFields(this)
-   OpenGLImageSpecificFactory__uset_updating(this, 0)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    OpenGLImageSpecificFactory__uset_updating(this, 0)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure OpenGLImageSpecificFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return OpenGLImageSpecificFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return OpenGLImageSpecificFactory__initFields(this)
    return 0
 end
 procedure OpenGLImageSpecificFactory__new_0()
    local this
-   OpenGLImageSpecificFactory__clinit()
-   this := jnew(jcid_OpenGLImageSpecificFactory, jsize_OpenGLImageSpecificFactory)
-   OpenGLImageSpecificFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    OpenGLImageSpecificFactory__clinit()
+    this := jnew(jcid_OpenGLImageSpecificFactory, jsize_OpenGLImageSpecificFactory)
+    OpenGLImageSpecificFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure OpenGLImageSpecificFactory__s_getInstance_0()
-   OpenGLImageSpecificFactory__clinit()
-   return OpenGLImageSpecificFactory__sget_instance()
-   return 0
+    OpenGLImageSpecificFactory__clinit()
+        return OpenGLImageSpecificFactory__sget_instance()
+    return 0
    return 0
 end
 

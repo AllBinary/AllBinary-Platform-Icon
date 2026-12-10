@@ -20,11 +20,11 @@
 # jabstract HitPointGameObjectInterface isDamaged_0
 # jglobal HitPointGameObjectInterface__sinit 0
 procedure HitPointGameObjectInterface__clinit()
-   if (HitPointGameObjectInterface__sinit ~= 0) then {
-      return 0
-   }
-   HitPointGameObjectInterface__sinit := 1
-   return 0
+    if (HitPointGameObjectInterface__sinit ~= 0) then {
+        return 0
+    }
+    HitPointGameObjectInterface__sinit := 1
+    return 0
    return 0
 end
 

@@ -18,87 +18,87 @@
 # jglobal EmailServerConfigurationData__sinit 0
 # jglobal EmailServerConfigurationData__sv_NAME 0
 procedure EmailServerConfigurationData__sget_NAME()
-   EmailServerConfigurationData__clinit()
-   return EmailServerConfigurationData__sv_NAME
+    EmailServerConfigurationData__clinit()
+    return EmailServerConfigurationData__sv_NAME
    return 0
 end
 procedure EmailServerConfigurationData__sset_NAME(v)
-   EmailServerConfigurationData__clinit()
-   EmailServerConfigurationData__sv_NAME := v
-   return v
+    EmailServerConfigurationData__clinit()
+    EmailServerConfigurationData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal EmailServerConfigurationData__sv_SERVER 0
 procedure EmailServerConfigurationData__sget_SERVER()
-   EmailServerConfigurationData__clinit()
-   return EmailServerConfigurationData__sv_SERVER
+    EmailServerConfigurationData__clinit()
+    return EmailServerConfigurationData__sv_SERVER
    return 0
 end
 procedure EmailServerConfigurationData__sset_SERVER(v)
-   EmailServerConfigurationData__clinit()
-   EmailServerConfigurationData__sv_SERVER := v
-   return v
+    EmailServerConfigurationData__clinit()
+    EmailServerConfigurationData__sv_SERVER := v
+    return v
    return 0
 end
 # jglobal EmailServerConfigurationData__sv_ACCOUNT 0
 procedure EmailServerConfigurationData__sget_ACCOUNT()
-   EmailServerConfigurationData__clinit()
-   return EmailServerConfigurationData__sv_ACCOUNT
+    EmailServerConfigurationData__clinit()
+    return EmailServerConfigurationData__sv_ACCOUNT
    return 0
 end
 procedure EmailServerConfigurationData__sset_ACCOUNT(v)
-   EmailServerConfigurationData__clinit()
-   EmailServerConfigurationData__sv_ACCOUNT := v
-   return v
+    EmailServerConfigurationData__clinit()
+    EmailServerConfigurationData__sv_ACCOUNT := v
+    return v
    return 0
 end
 # jglobal EmailServerConfigurationData__sv_PASSWORD 0
 procedure EmailServerConfigurationData__sget_PASSWORD()
-   EmailServerConfigurationData__clinit()
-   return EmailServerConfigurationData__sv_PASSWORD
+    EmailServerConfigurationData__clinit()
+    return EmailServerConfigurationData__sv_PASSWORD
    return 0
 end
 procedure EmailServerConfigurationData__sset_PASSWORD(v)
-   EmailServerConfigurationData__clinit()
-   EmailServerConfigurationData__sv_PASSWORD := v
-   return v
+    EmailServerConfigurationData__clinit()
+    EmailServerConfigurationData__sv_PASSWORD := v
+    return v
    return 0
 end
 procedure EmailServerConfigurationData__clinit()
-   if (EmailServerConfigurationData__sinit ~= 0) then {
-      return 0
-   }
-   EmailServerConfigurationData__sinit := 1
-   Object__clinit()
-   EmailServerConfigurationData__sv_NAME := jr_str(jr_lit(jls_a6b123ee6008941b))
-   EmailServerConfigurationData__sv_SERVER := jr_str(jr_lit(jls_b36c2d5acc96a8f0))
-   EmailServerConfigurationData__sv_ACCOUNT := jr_str(jr_lit(jls_7c9f450cd0ef59f7))
-   EmailServerConfigurationData__sv_PASSWORD := jr_str(jr_lit(jls_76c18e83488ae79a))
-   return 0
+    if (EmailServerConfigurationData__sinit ~= 0) then {
+        return 0
+    }
+    EmailServerConfigurationData__sinit := 1
+    Object__clinit()
+    EmailServerConfigurationData__sv_NAME := jr_str(jr_lit(jls_a6b123ee6008941b))
+    EmailServerConfigurationData__sv_SERVER := jr_str(jr_lit(jls_b36c2d5acc96a8f0))
+    EmailServerConfigurationData__sv_ACCOUNT := jr_str(jr_lit(jls_7c9f450cd0ef59f7))
+    EmailServerConfigurationData__sv_PASSWORD := jr_str(jr_lit(jls_76c18e83488ae79a))
+    return 0
    return 0
 end
 procedure EmailServerConfigurationData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure EmailServerConfigurationData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   EmailServerConfigurationData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    EmailServerConfigurationData__initFields(this)
+    return 0
    return 0
 end
 procedure EmailServerConfigurationData__new_0()
    local this
-   EmailServerConfigurationData__clinit()
-   this := jnew(jcid_EmailServerConfigurationData, jsize_EmailServerConfigurationData)
-   EmailServerConfigurationData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    EmailServerConfigurationData__clinit()
+    this := jnew(jcid_EmailServerConfigurationData, jsize_EmailServerConfigurationData)
+    EmailServerConfigurationData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

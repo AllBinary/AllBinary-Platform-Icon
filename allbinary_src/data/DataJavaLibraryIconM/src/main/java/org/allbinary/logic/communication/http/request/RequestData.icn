@@ -18,87 +18,87 @@
 # jglobal RequestData__sinit 0
 # jglobal RequestData__sv_REQUEST 0
 procedure RequestData__sget_REQUEST()
-   RequestData__clinit()
-   return RequestData__sv_REQUEST
+    RequestData__clinit()
+    return RequestData__sv_REQUEST
    return 0
 end
 procedure RequestData__sset_REQUEST(v)
-   RequestData__clinit()
-   RequestData__sv_REQUEST := v
-   return v
+    RequestData__clinit()
+    RequestData__sv_REQUEST := v
+    return v
    return 0
 end
 # jglobal RequestData__sv_PARAMETER 0
 procedure RequestData__sget_PARAMETER()
-   RequestData__clinit()
-   return RequestData__sv_PARAMETER
+    RequestData__clinit()
+    return RequestData__sv_PARAMETER
    return 0
 end
 procedure RequestData__sset_PARAMETER(v)
-   RequestData__clinit()
-   RequestData__sv_PARAMETER := v
-   return v
+    RequestData__clinit()
+    RequestData__sv_PARAMETER := v
+    return v
    return 0
 end
 # jglobal RequestData__sv_VIEWS 0
 procedure RequestData__sget_VIEWS()
-   RequestData__clinit()
-   return RequestData__sv_VIEWS
+    RequestData__clinit()
+    return RequestData__sv_VIEWS
    return 0
 end
 procedure RequestData__sset_VIEWS(v)
-   RequestData__clinit()
-   RequestData__sv_VIEWS := v
-   return v
+    RequestData__clinit()
+    RequestData__sv_VIEWS := v
+    return v
    return 0
 end
 # jglobal RequestData__sv_VISITORS 0
 procedure RequestData__sget_VISITORS()
-   RequestData__clinit()
-   return RequestData__sv_VISITORS
+    RequestData__clinit()
+    return RequestData__sv_VISITORS
    return 0
 end
 procedure RequestData__sset_VISITORS(v)
-   RequestData__clinit()
-   RequestData__sv_VISITORS := v
-   return v
+    RequestData__clinit()
+    RequestData__sv_VISITORS := v
+    return v
    return 0
 end
 procedure RequestData__clinit()
-   if (RequestData__sinit ~= 0) then {
-      return 0
-   }
-   RequestData__sinit := 1
-   Object__clinit()
-   RequestData__sv_REQUEST := jr_str(jr_lit(jls_e788ee0670ad293e))
-   RequestData__sv_PARAMETER := jr_str(jr_lit(jls_6f36dacaddbd30eb))
-   RequestData__sv_VIEWS := jr_str(jr_lit(jls_ab77a7de3a1b5d7c))
-   RequestData__sv_VISITORS := jr_str(jr_lit(jls_9ac9ac80d054023d))
-   return 0
+    if (RequestData__sinit ~= 0) then {
+        return 0
+    }
+    RequestData__sinit := 1
+    Object__clinit()
+    RequestData__sv_REQUEST := jr_str(jr_lit(jls_e788ee0670ad293e))
+    RequestData__sv_PARAMETER := jr_str(jr_lit(jls_6f36dacaddbd30eb))
+    RequestData__sv_VIEWS := jr_str(jr_lit(jls_ab77a7de3a1b5d7c))
+    RequestData__sv_VISITORS := jr_str(jr_lit(jls_9ac9ac80d054023d))
+    return 0
    return 0
 end
 procedure RequestData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure RequestData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   RequestData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    RequestData__initFields(this)
+    return 0
    return 0
 end
 procedure RequestData__new_0()
    local this
-   RequestData__clinit()
-   this := jnew(jcid_RequestData, jsize_RequestData)
-   RequestData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    RequestData__clinit()
+    this := jnew(jcid_RequestData, jsize_RequestData)
+    RequestData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

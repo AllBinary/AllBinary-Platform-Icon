@@ -29,11 +29,11 @@
 # jabstract RTSInterface upgrade_0
 # jglobal RTSInterface__sinit 0
 procedure RTSInterface__clinit()
-   if (RTSInterface__sinit ~= 0) then {
-      return 0
-   }
-   RTSInterface__sinit := 1
-   return 0
+    if (RTSInterface__sinit ~= 0) then {
+        return 0
+    }
+    RTSInterface__sinit := 1
+    return 0
    return 0
 end
 

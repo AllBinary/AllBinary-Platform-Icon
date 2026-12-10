@@ -18,100 +18,100 @@
 # jglobal KeyboardActionScriptInputData__sinit 0
 # jglobal KeyboardActionScriptInputData__sv_NAME 0
 procedure KeyboardActionScriptInputData__sget_NAME()
-   KeyboardActionScriptInputData__clinit()
-   return KeyboardActionScriptInputData__sv_NAME
+    KeyboardActionScriptInputData__clinit()
+    return KeyboardActionScriptInputData__sv_NAME
    return 0
 end
 procedure KeyboardActionScriptInputData__sset_NAME(v)
-   KeyboardActionScriptInputData__clinit()
-   KeyboardActionScriptInputData__sv_NAME := v
-   return v
+    KeyboardActionScriptInputData__clinit()
+    KeyboardActionScriptInputData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal KeyboardActionScriptInputData__sv_KEY 0
 procedure KeyboardActionScriptInputData__sget_KEY()
-   KeyboardActionScriptInputData__clinit()
-   return KeyboardActionScriptInputData__sv_KEY
+    KeyboardActionScriptInputData__clinit()
+    return KeyboardActionScriptInputData__sv_KEY
    return 0
 end
 procedure KeyboardActionScriptInputData__sset_KEY(v)
-   KeyboardActionScriptInputData__clinit()
-   KeyboardActionScriptInputData__sv_KEY := v
-   return v
+    KeyboardActionScriptInputData__clinit()
+    KeyboardActionScriptInputData__sv_KEY := v
+    return v
    return 0
 end
 # jglobal KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS 0
 procedure KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()
-   KeyboardActionScriptInputData__clinit()
-   return KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS
+    KeyboardActionScriptInputData__clinit()
+    return KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS
    return 0
 end
 procedure KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS(v)
-   KeyboardActionScriptInputData__clinit()
-   KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS := v
-   return v
+    KeyboardActionScriptInputData__clinit()
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS := v
+    return v
    return 0
 end
 # jglobal KeyboardActionScriptInputData__sv_PRESS 0
 procedure KeyboardActionScriptInputData__sget_PRESS()
-   KeyboardActionScriptInputData__clinit()
-   return KeyboardActionScriptInputData__sv_PRESS
+    KeyboardActionScriptInputData__clinit()
+    return KeyboardActionScriptInputData__sv_PRESS
    return 0
 end
 procedure KeyboardActionScriptInputData__sset_PRESS(v)
-   KeyboardActionScriptInputData__clinit()
-   KeyboardActionScriptInputData__sv_PRESS := v
-   return v
+    KeyboardActionScriptInputData__clinit()
+    KeyboardActionScriptInputData__sv_PRESS := v
+    return v
    return 0
 end
 # jglobal KeyboardActionScriptInputData__sv_RELEASE 0
 procedure KeyboardActionScriptInputData__sget_RELEASE()
-   KeyboardActionScriptInputData__clinit()
-   return KeyboardActionScriptInputData__sv_RELEASE
+    KeyboardActionScriptInputData__clinit()
+    return KeyboardActionScriptInputData__sv_RELEASE
    return 0
 end
 procedure KeyboardActionScriptInputData__sset_RELEASE(v)
-   KeyboardActionScriptInputData__clinit()
-   KeyboardActionScriptInputData__sv_RELEASE := v
-   return v
+    KeyboardActionScriptInputData__clinit()
+    KeyboardActionScriptInputData__sv_RELEASE := v
+    return v
    return 0
 end
 procedure KeyboardActionScriptInputData__clinit()
-   if (KeyboardActionScriptInputData__sinit ~= 0) then {
-      return 0
-   }
-   KeyboardActionScriptInputData__sinit := 1
-   Object__clinit()
-   KeyboardActionScriptInputData__sv_NAME := jr_str(jr_lit(jls_963b151cb8653c84))
-   KeyboardActionScriptInputData__sv_KEY := jr_str(jr_lit(jls_7201c26cfbfd719a))
-   KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS := jr_str(jr_lit(jls_82772a2eaa17cba4))
-   KeyboardActionScriptInputData__sv_PRESS := jr_str(jr_lit(jls_3d499bef46ae4291))
-   KeyboardActionScriptInputData__sv_RELEASE := jr_str(jr_lit(jls_3444aa343e9de99f))
-   return 0
+    if (KeyboardActionScriptInputData__sinit ~= 0) then {
+        return 0
+    }
+    KeyboardActionScriptInputData__sinit := 1
+    Object__clinit()
+    KeyboardActionScriptInputData__sv_NAME := jr_str(jr_lit(jls_963b151cb8653c84))
+    KeyboardActionScriptInputData__sv_KEY := jr_str(jr_lit(jls_7201c26cfbfd719a))
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS := jr_str(jr_lit(jls_82772a2eaa17cba4))
+    KeyboardActionScriptInputData__sv_PRESS := jr_str(jr_lit(jls_3d499bef46ae4291))
+    KeyboardActionScriptInputData__sv_RELEASE := jr_str(jr_lit(jls_3444aa343e9de99f))
+    return 0
    return 0
 end
 procedure KeyboardActionScriptInputData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure KeyboardActionScriptInputData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   KeyboardActionScriptInputData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    KeyboardActionScriptInputData__initFields(this)
+    return 0
    return 0
 end
 procedure KeyboardActionScriptInputData__new_0()
    local this
-   KeyboardActionScriptInputData__clinit()
-   this := jnew(jcid_KeyboardActionScriptInputData, jsize_KeyboardActionScriptInputData)
-   KeyboardActionScriptInputData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    KeyboardActionScriptInputData__clinit()
+    this := jnew(jcid_KeyboardActionScriptInputData, jsize_KeyboardActionScriptInputData)
+    KeyboardActionScriptInputData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

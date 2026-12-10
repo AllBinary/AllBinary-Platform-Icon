@@ -24,11 +24,11 @@
 # jabstract PaymentTransactionInterfaceFactoryInterface getInquiryTransaction_1
 # jglobal PaymentTransactionInterfaceFactoryInterface__sinit 0
 procedure PaymentTransactionInterfaceFactoryInterface__clinit()
-   if (PaymentTransactionInterfaceFactoryInterface__sinit ~= 0) then {
-      return 0
-   }
-   PaymentTransactionInterfaceFactoryInterface__sinit := 1
-   return 0
+    if (PaymentTransactionInterfaceFactoryInterface__sinit ~= 0) then {
+        return 0
+    }
+    PaymentTransactionInterfaceFactoryInterface__sinit := 1
+    return 0
    return 0
 end
 

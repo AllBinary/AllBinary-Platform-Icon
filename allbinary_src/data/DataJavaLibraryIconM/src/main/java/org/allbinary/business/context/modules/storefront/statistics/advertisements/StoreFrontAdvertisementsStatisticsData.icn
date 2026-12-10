@@ -19,58 +19,58 @@
 # jglobal StoreFrontAdvertisementsStatisticsData__sinit 0
 # jglobal StoreFrontAdvertisementsStatisticsData__sv_instance 0
 procedure StoreFrontAdvertisementsStatisticsData__sget_instance()
-   StoreFrontAdvertisementsStatisticsData__clinit()
-   return StoreFrontAdvertisementsStatisticsData__sv_instance
+    StoreFrontAdvertisementsStatisticsData__clinit()
+    return StoreFrontAdvertisementsStatisticsData__sv_instance
    return 0
 end
 procedure StoreFrontAdvertisementsStatisticsData__sset_instance(v)
-   StoreFrontAdvertisementsStatisticsData__clinit()
-   StoreFrontAdvertisementsStatisticsData__sv_instance := v
-   return v
+    StoreFrontAdvertisementsStatisticsData__clinit()
+    StoreFrontAdvertisementsStatisticsData__sv_instance := v
+    return v
    return 0
 end
 procedure StoreFrontAdvertisementsStatisticsData__clinit()
-   if (StoreFrontAdvertisementsStatisticsData__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontAdvertisementsStatisticsData__sinit := 1
-   Object__clinit()
-   StoreFrontAdvertisementsStatisticsData__sv_instance := StoreFrontAdvertisementsStatisticsData__new_0()
-   return 0
+    if (StoreFrontAdvertisementsStatisticsData__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontAdvertisementsStatisticsData__sinit := 1
+    Object__clinit()
+    StoreFrontAdvertisementsStatisticsData__sv_instance := StoreFrontAdvertisementsStatisticsData__new_0()
+    return 0
    return 0
 end
 procedure StoreFrontAdvertisementsStatisticsData__initFields(this)
-   StoreFrontAdvertisementsStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_0bbe5a8b89a35570)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    StoreFrontAdvertisementsStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_0bbe5a8b89a35570)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure StoreFrontAdvertisementsStatisticsData__s_getInstance_0()
-   StoreFrontAdvertisementsStatisticsData__clinit()
-   return StoreFrontAdvertisementsStatisticsData__sget_instance()
-   return 0
+    StoreFrontAdvertisementsStatisticsData__clinit()
+        return StoreFrontAdvertisementsStatisticsData__sget_instance()
+    return 0
    return 0
 end
 procedure StoreFrontAdvertisementsStatisticsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontAdvertisementsStatisticsData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontAdvertisementsStatisticsData__initFields(this)
+    return 0
    return 0
 end
 procedure StoreFrontAdvertisementsStatisticsData__new_0()
    local this
-   StoreFrontAdvertisementsStatisticsData__clinit()
-   this := jnew(jcid_StoreFrontAdvertisementsStatisticsData, jsize_StoreFrontAdvertisementsStatisticsData)
-   StoreFrontAdvertisementsStatisticsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    StoreFrontAdvertisementsStatisticsData__clinit()
+    this := jnew(jcid_StoreFrontAdvertisementsStatisticsData, jsize_StoreFrontAdvertisementsStatisticsData)
+    StoreFrontAdvertisementsStatisticsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

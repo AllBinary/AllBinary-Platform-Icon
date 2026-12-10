@@ -18,61 +18,61 @@
 # jglobal AlwaysActionScriptConditionData__sinit 0
 # jglobal AlwaysActionScriptConditionData__sv_NAME 0
 procedure AlwaysActionScriptConditionData__sget_NAME()
-   AlwaysActionScriptConditionData__clinit()
-   return AlwaysActionScriptConditionData__sv_NAME
+    AlwaysActionScriptConditionData__clinit()
+    return AlwaysActionScriptConditionData__sv_NAME
    return 0
 end
 procedure AlwaysActionScriptConditionData__sset_NAME(v)
-   AlwaysActionScriptConditionData__clinit()
-   AlwaysActionScriptConditionData__sv_NAME := v
-   return v
+    AlwaysActionScriptConditionData__clinit()
+    AlwaysActionScriptConditionData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal AlwaysActionScriptConditionData__sv_IS_ON 0
 procedure AlwaysActionScriptConditionData__sget_IS_ON()
-   AlwaysActionScriptConditionData__clinit()
-   return AlwaysActionScriptConditionData__sv_IS_ON
+    AlwaysActionScriptConditionData__clinit()
+    return AlwaysActionScriptConditionData__sv_IS_ON
    return 0
 end
 procedure AlwaysActionScriptConditionData__sset_IS_ON(v)
-   AlwaysActionScriptConditionData__clinit()
-   AlwaysActionScriptConditionData__sv_IS_ON := v
-   return v
+    AlwaysActionScriptConditionData__clinit()
+    AlwaysActionScriptConditionData__sv_IS_ON := v
+    return v
    return 0
 end
 procedure AlwaysActionScriptConditionData__clinit()
-   if (AlwaysActionScriptConditionData__sinit ~= 0) then {
-      return 0
-   }
-   AlwaysActionScriptConditionData__sinit := 1
-   Object__clinit()
-   AlwaysActionScriptConditionData__sv_NAME := jr_str(jr_lit(jls_eb366f9bc28f3372))
-   AlwaysActionScriptConditionData__sv_IS_ON := jr_str(jr_lit(jls_a4c15c228a0d8738))
-   return 0
+    if (AlwaysActionScriptConditionData__sinit ~= 0) then {
+        return 0
+    }
+    AlwaysActionScriptConditionData__sinit := 1
+    Object__clinit()
+    AlwaysActionScriptConditionData__sv_NAME := jr_str(jr_lit(jls_eb366f9bc28f3372))
+    AlwaysActionScriptConditionData__sv_IS_ON := jr_str(jr_lit(jls_a4c15c228a0d8738))
+    return 0
    return 0
 end
 procedure AlwaysActionScriptConditionData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure AlwaysActionScriptConditionData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AlwaysActionScriptConditionData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AlwaysActionScriptConditionData__initFields(this)
+    return 0
    return 0
 end
 procedure AlwaysActionScriptConditionData__new_0()
    local this
-   AlwaysActionScriptConditionData__clinit()
-   this := jnew(jcid_AlwaysActionScriptConditionData, jsize_AlwaysActionScriptConditionData)
-   AlwaysActionScriptConditionData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    AlwaysActionScriptConditionData__clinit()
+    this := jnew(jcid_AlwaysActionScriptConditionData, jsize_AlwaysActionScriptConditionData)
+    AlwaysActionScriptConditionData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

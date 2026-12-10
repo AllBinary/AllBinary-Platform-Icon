@@ -19,73 +19,73 @@
 # jglobal GameTypeFactory__sinit 0
 # jglobal GameTypeFactory__sv_instance 0
 procedure GameTypeFactory__sget_instance()
-   GameTypeFactory__clinit()
-   return GameTypeFactory__sv_instance
+    GameTypeFactory__clinit()
+    return GameTypeFactory__sv_instance
    return 0
 end
 procedure GameTypeFactory__sset_instance(v)
-   GameTypeFactory__clinit()
-   GameTypeFactory__sv_instance := v
-   return v
+    GameTypeFactory__clinit()
+    GameTypeFactory__sv_instance := v
+    return v
    return 0
 end
 procedure GameTypeFactory__clinit()
-   if (GameTypeFactory__sinit ~= 0) then {
-      return 0
-   }
-   GameTypeFactory__sinit := 1
-   Object__clinit()
-   GameTypeFactory__sv_instance := GameTypeFactory__new_0()
-   return 0
+    if (GameTypeFactory__sinit ~= 0) then {
+        return 0
+    }
+    GameTypeFactory__sinit := 1
+    Object__clinit()
+    GameTypeFactory__sv_instance := GameTypeFactory__new_0()
+    return 0
    return 0
 end
 procedure GameTypeFactory__initFields(this)
-   GameTypeFactory__uset_NULL_GAME_TYPE_ARRAY(this, jr_newArray(0))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameTypeFactory__uset_NONE(this, GameType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameTypeFactory__uset_SINGLE_PLAYER(this, GameType__new_1(jr_str(jr_lit(jls_d30d203706bf7168))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameTypeFactory__uset_MULTI_PLAYER(this, GameType__new_1(jr_str(jr_lit(jls_1520be9926d0b504))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameTypeFactory__uset_BOT(this, GameType__new_1(jr_str(jr_lit(jls_641326b1300af69b))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GameTypeFactory__uset_NULL_GAME_TYPE_ARRAY(this, jr_newArray(0))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameTypeFactory__uset_NONE(this, GameType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameTypeFactory__uset_SINGLE_PLAYER(this, GameType__new_1(jr_str(jr_lit(jls_d30d203706bf7168))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameTypeFactory__uset_MULTI_PLAYER(this, GameType__new_1(jr_str(jr_lit(jls_1520be9926d0b504))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameTypeFactory__uset_BOT(this, GameType__new_1(jr_str(jr_lit(jls_641326b1300af69b))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GameTypeFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return GameTypeFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return GameTypeFactory__initFields(this)
    return 0
 end
 procedure GameTypeFactory__new_0()
    local this
-   GameTypeFactory__clinit()
-   this := jnew(jcid_GameTypeFactory, jsize_GameTypeFactory)
-   GameTypeFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GameTypeFactory__clinit()
+    this := jnew(jcid_GameTypeFactory, jsize_GameTypeFactory)
+    GameTypeFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure GameTypeFactory__s_getInstance_0()
-   GameTypeFactory__clinit()
-   return GameTypeFactory__sget_instance()
-   return 0
+    GameTypeFactory__clinit()
+        return GameTypeFactory__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

@@ -20,11 +20,11 @@
 # jabstract HighScoresHelperBaseInterface getSelectedHighScores_0
 # jglobal HighScoresHelperBaseInterface__sinit 0
 procedure HighScoresHelperBaseInterface__clinit()
-   if (HighScoresHelperBaseInterface__sinit ~= 0) then {
-      return 0
-   }
-   HighScoresHelperBaseInterface__sinit := 1
-   return 0
+    if (HighScoresHelperBaseInterface__sinit ~= 0) then {
+        return 0
+    }
+    HighScoresHelperBaseInterface__sinit := 1
+    return 0
    return 0
 end
 

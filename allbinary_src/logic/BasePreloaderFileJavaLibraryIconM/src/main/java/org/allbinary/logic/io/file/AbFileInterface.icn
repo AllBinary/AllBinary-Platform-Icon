@@ -41,11 +41,11 @@
 # jabstract AbFileInterface toURI_0
 # jglobal AbFileInterface__sinit 0
 procedure AbFileInterface__clinit()
-   if (AbFileInterface__sinit ~= 0) then {
-      return 0
-   }
-   AbFileInterface__sinit := 1
-   return 0
+    if (AbFileInterface__sinit ~= 0) then {
+        return 0
+    }
+    AbFileInterface__sinit := 1
+    return 0
    return 0
 end
 

@@ -23,11 +23,11 @@
 # jabstract TestInputInterface strafeRight_0
 # jglobal TestInputInterface__sinit 0
 procedure TestInputInterface__clinit()
-   if (TestInputInterface__sinit ~= 0) then {
-      return 0
-   }
-   TestInputInterface__sinit := 1
-   return 0
+    if (TestInputInterface__sinit ~= 0) then {
+        return 0
+    }
+    TestInputInterface__sinit := 1
+    return 0
    return 0
 end
 

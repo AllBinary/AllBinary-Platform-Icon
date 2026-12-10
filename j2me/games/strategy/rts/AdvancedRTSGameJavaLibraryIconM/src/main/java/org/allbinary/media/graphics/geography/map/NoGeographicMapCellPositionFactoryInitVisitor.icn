@@ -17,42 +17,42 @@
 # jclass NoGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
 # jglobal NoGeographicMapCellPositionFactoryInitVisitor__sinit 0
 procedure NoGeographicMapCellPositionFactoryInitVisitor__clinit()
-   if (NoGeographicMapCellPositionFactoryInitVisitor__sinit ~= 0) then {
-      return 0
-   }
-   NoGeographicMapCellPositionFactoryInitVisitor__sinit := 1
-   Object__clinit()
-   return 0
+    if (NoGeographicMapCellPositionFactoryInitVisitor__sinit ~= 0) then {
+        return 0
+    }
+    NoGeographicMapCellPositionFactoryInitVisitor__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure NoGeographicMapCellPositionFactoryInitVisitor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure NoGeographicMapCellPositionFactoryInitVisitor__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return NoGeographicMapCellPositionFactoryInitVisitor__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return NoGeographicMapCellPositionFactoryInitVisitor__initFields(this)
    return 0
 end
 procedure NoGeographicMapCellPositionFactoryInitVisitor__new_0()
    local this
-   NoGeographicMapCellPositionFactoryInitVisitor__clinit()
-   this := jnew(jcid_NoGeographicMapCellPositionFactoryInitVisitor, jsize_NoGeographicMapCellPositionFactoryInitVisitor)
-   NoGeographicMapCellPositionFactoryInitVisitor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    NoGeographicMapCellPositionFactoryInitVisitor__clinit()
+    this := jnew(jcid_NoGeographicMapCellPositionFactoryInitVisitor, jsize_NoGeographicMapCellPositionFactoryInitVisitor)
+    NoGeographicMapCellPositionFactoryInitVisitor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this, p_tiledLayer, p_cellPosition)
    local l_tiledLayer, l_cellPosition
-   l_tiledLayer := p_tiledLayer
-   l_cellPosition := p_cellPosition
-   return 0
+    l_tiledLayer := p_tiledLayer
+    l_cellPosition := p_cellPosition
+    return 0
    return 0
 end
 

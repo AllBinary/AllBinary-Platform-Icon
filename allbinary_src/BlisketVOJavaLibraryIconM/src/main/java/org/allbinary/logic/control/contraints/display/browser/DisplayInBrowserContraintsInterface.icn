@@ -25,11 +25,11 @@
 # jabstract DisplayInBrowserContraintsInterface getMountedLink_0
 # jglobal DisplayInBrowserContraintsInterface__sinit 0
 procedure DisplayInBrowserContraintsInterface__clinit()
-   if (DisplayInBrowserContraintsInterface__sinit ~= 0) then {
-      return 0
-   }
-   DisplayInBrowserContraintsInterface__sinit := 1
-   return 0
+    if (DisplayInBrowserContraintsInterface__sinit ~= 0) then {
+        return 0
+    }
+    DisplayInBrowserContraintsInterface__sinit := 1
+    return 0
    return 0
 end
 

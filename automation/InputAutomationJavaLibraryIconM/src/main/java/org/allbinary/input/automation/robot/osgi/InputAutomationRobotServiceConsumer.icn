@@ -17,38 +17,38 @@
 # jclass InputAutomationRobotServiceConsumer extends InputAutomationServiceConsumer
 # jglobal InputAutomationRobotServiceConsumer__sinit 0
 procedure InputAutomationRobotServiceConsumer__clinit()
-   if (InputAutomationRobotServiceConsumer__sinit ~= 0) then {
-      return 0
-   }
-   InputAutomationRobotServiceConsumer__sinit := 1
-   InputAutomationServiceConsumer__clinit()
-   return 0
+    if (InputAutomationRobotServiceConsumer__sinit ~= 0) then {
+        return 0
+    }
+    InputAutomationRobotServiceConsumer__sinit := 1
+    InputAutomationServiceConsumer__clinit()
+    return 0
    return 0
 end
 procedure InputAutomationRobotServiceConsumer__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure InputAutomationRobotServiceConsumer__init_1(this, p_bundleContext)
    local l_bundleContext
-   l_bundleContext := p_bundleContext
-   InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jr_lit(jls_0ffed60da496064d))), l_bundleContext, InputAutomationRobotOSGIServiceVisitor__new_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   InputAutomationRobotServiceConsumer__initFields(this)
-   return 0
+    l_bundleContext := p_bundleContext
+        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jr_lit(jls_0ffed60da496064d))), l_bundleContext, InputAutomationRobotOSGIServiceVisitor__new_0())
+        if (jexc ~= 0) then {
+            return 0
+        }
+        InputAutomationRobotServiceConsumer__initFields(this)
+    return 0
    return 0
 end
 procedure InputAutomationRobotServiceConsumer__new_1(p_bundleContext)
    local this
-   InputAutomationRobotServiceConsumer__clinit()
-   this := jnew(jcid_InputAutomationRobotServiceConsumer, jsize_InputAutomationRobotServiceConsumer)
-   InputAutomationRobotServiceConsumer__init_1(this, p_bundleContext)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    InputAutomationRobotServiceConsumer__clinit()
+    this := jnew(jcid_InputAutomationRobotServiceConsumer, jsize_InputAutomationRobotServiceConsumer)
+    InputAutomationRobotServiceConsumer__init_1(this, p_bundleContext)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

@@ -19,77 +19,77 @@
 # jglobal ExceptionUtil__sinit 0
 # jglobal ExceptionUtil__sv_instance 0
 procedure ExceptionUtil__sget_instance()
-   ExceptionUtil__clinit()
-   return ExceptionUtil__sv_instance
+    ExceptionUtil__clinit()
+    return ExceptionUtil__sv_instance
    return 0
 end
 procedure ExceptionUtil__sset_instance(v)
-   ExceptionUtil__clinit()
-   ExceptionUtil__sv_instance := v
-   return v
+    ExceptionUtil__clinit()
+    ExceptionUtil__sv_instance := v
+    return v
    return 0
 end
 procedure ExceptionUtil__clinit()
-   if (ExceptionUtil__sinit ~= 0) then {
-      return 0
-   }
-   ExceptionUtil__sinit := 1
-   Object__clinit()
-   ExceptionUtil__sv_instance := ExceptionUtil__new_0()
-   return 0
+    if (ExceptionUtil__sinit ~= 0) then {
+        return 0
+    }
+    ExceptionUtil__sinit := 1
+    Object__clinit()
+    ExceptionUtil__sv_instance := ExceptionUtil__new_0()
+    return 0
    return 0
 end
 procedure ExceptionUtil__initFields(this)
-   ExceptionUtil__uset_PRETEND_EXCEPTION(this, Exception__new_1(jr_str(jr_lit(jls_53e6509602514db1))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ExceptionUtil__uset_NONE(this, jr_str(jr_lit(jls_9ef989fb7646336d)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ExceptionUtil__uset_PRETEND_EXCEPTION(this, Exception__new_1(jr_str(jr_lit(jls_53e6509602514db1))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ExceptionUtil__uset_NONE(this, jr_str(jr_lit(jls_9ef989fb7646336d)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ExceptionUtil__s_getInstance_0()
-   ExceptionUtil__clinit()
-   return ExceptionUtil__sget_instance()
-   return 0
+    ExceptionUtil__clinit()
+        return ExceptionUtil__sget_instance()
+    return 0
    return 0
 end
 procedure ExceptionUtil__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ExceptionUtil__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ExceptionUtil__initFields(this)
+    return 0
    return 0
 end
 procedure ExceptionUtil__new_0()
    local this
-   ExceptionUtil__clinit()
-   this := jnew(jcid_ExceptionUtil, jsize_ExceptionUtil)
-   ExceptionUtil__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ExceptionUtil__clinit()
+    this := jnew(jcid_ExceptionUtil, jsize_ExceptionUtil)
+    ExceptionUtil__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
    local l_e
-   l_e := p_e
-   if &null then {
-   }
-   if &null then {
-   }
-   if &null then {
-   }
-   if &null then {
-   }
-   return ExceptionUtil__uget_NONE(this)
-   return 0
+    l_e := p_e
+        if &null then {
+        }
+        if &null then {
+        }
+        if &null then {
+        }
+        if &null then {
+        }
+        return ExceptionUtil__uget_NONE(this)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

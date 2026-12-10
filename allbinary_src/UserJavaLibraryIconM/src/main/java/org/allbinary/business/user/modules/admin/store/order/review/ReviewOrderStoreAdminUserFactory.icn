@@ -17,48 +17,48 @@
 # jclass ReviewOrderStoreAdminUserFactory extends Object implements UserFactoryInterface
 # jglobal ReviewOrderStoreAdminUserFactory__sinit 0
 procedure ReviewOrderStoreAdminUserFactory__clinit()
-   if (ReviewOrderStoreAdminUserFactory__sinit ~= 0) then {
-      return 0
-   }
-   ReviewOrderStoreAdminUserFactory__sinit := 1
-   Object__clinit()
-   return 0
+    if (ReviewOrderStoreAdminUserFactory__sinit ~= 0) then {
+        return 0
+    }
+    ReviewOrderStoreAdminUserFactory__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure ReviewOrderStoreAdminUserFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure ReviewOrderStoreAdminUserFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ReviewOrderStoreAdminUserFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ReviewOrderStoreAdminUserFactory__initFields(this)
+    return 0
    return 0
 end
 procedure ReviewOrderStoreAdminUserFactory__new_0()
    local this
-   ReviewOrderStoreAdminUserFactory__clinit()
-   this := jnew(jcid_ReviewOrderStoreAdminUserFactory, jsize_ReviewOrderStoreAdminUserFactory)
-   ReviewOrderStoreAdminUserFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ReviewOrderStoreAdminUserFactory__clinit()
+    this := jnew(jcid_ReviewOrderStoreAdminUserFactory, jsize_ReviewOrderStoreAdminUserFactory)
+    ReviewOrderStoreAdminUserFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ReviewOrderStoreAdminUserFactory__m_getInstance_0(this)
-   return ReviewOrderStoreAdminUser__new_0()
-   return 0
+        return ReviewOrderStoreAdminUser__new_0()
+    return 0
    return 0
 end
 procedure ReviewOrderStoreAdminUserFactory__m_getInstance_1__pO(this, p_hashMap)
    local l_hashMap
-   l_hashMap := p_hashMap
-   return ReviewOrderStoreAdminUser__new_1(l_hashMap)
-   return 0
+    l_hashMap := p_hashMap
+        return ReviewOrderStoreAdminUser__new_1(l_hashMap)
+    return 0
    return 0
 end
 

@@ -21,11 +21,11 @@
 # jabstract LayerPlacementInterface getInstance_0
 # jglobal LayerPlacementInterface__sinit 0
 procedure LayerPlacementInterface__clinit()
-   if (LayerPlacementInterface__sinit ~= 0) then {
-      return 0
-   }
-   LayerPlacementInterface__sinit := 1
-   return 0
+    if (LayerPlacementInterface__sinit ~= 0) then {
+        return 0
+    }
+    LayerPlacementInterface__sinit := 1
+    return 0
    return 0
 end
 

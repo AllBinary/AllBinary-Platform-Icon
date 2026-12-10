@@ -18,104 +18,104 @@
 # jfield DestroyedEvent allBinaryGameCanvas allBinaryLayerInterface
 # jglobal DestroyedEvent__sinit 0
 procedure DestroyedEvent__clinit()
-   if (DestroyedEvent__sinit ~= 0) then {
-      return 0
-   }
-   DestroyedEvent__sinit := 1
-   AllBinaryEventObject__clinit()
-   return 0
+    if (DestroyedEvent__sinit ~= 0) then {
+        return 0
+    }
+    DestroyedEvent__sinit := 1
+    AllBinaryEventObject__clinit()
+    return 0
    return 0
 end
 procedure DestroyedEvent__initFields(this)
-   DestroyedEvent__uset_allBinaryGameCanvas(this, NullGameCanvas__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   DestroyedEvent__uset_allBinaryLayerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    DestroyedEvent__uset_allBinaryGameCanvas(this, NullGameCanvas__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    DestroyedEvent__uset_allBinaryLayerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure DestroyedEvent__init_1(this, p_combatGameCanvas)
    local l_combatGameCanvas
-   l_combatGameCanvas := p_combatGameCanvas
-   AllBinaryEventObject__init_1(this, DestroyedEventHandler__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   DestroyedEvent__initFields(this)
-   jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_combatGameCanvas := p_combatGameCanvas
+        AllBinaryEventObject__init_1(this, DestroyedEventHandler__s_getInstance_0())
+        if (jexc ~= 0) then {
+            return 0
+        }
+        DestroyedEvent__initFields(this)
+        jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas)
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure DestroyedEvent__new_1(p_combatGameCanvas)
    local this
-   DestroyedEvent__clinit()
-   this := jnew(jcid_DestroyedEvent, jsize_DestroyedEvent)
-   DestroyedEvent__init_1(this, p_combatGameCanvas)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    DestroyedEvent__clinit()
+    this := jnew(jcid_DestroyedEvent, jsize_DestroyedEvent)
+    DestroyedEvent__init_1(this, p_combatGameCanvas)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure DestroyedEvent__m_getAllBinaryGameCanvas_0(this)
-   return DestroyedEvent__uget_allBinaryGameCanvas(this)
-   return 0
+        return DestroyedEvent__uget_allBinaryGameCanvas(this)
+    return 0
    return 0
 end
 procedure DestroyedEvent__m_getLayerInterface_0(this)
-   return DestroyedEvent__uget_allBinaryLayerInterface(this)
-   return 0
+        return DestroyedEvent__uget_allBinaryLayerInterface(this)
+    return 0
    return 0
 end
 procedure DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this, p_allBinaryGameCanvas)
    local l_allBinaryGameCanvas
-   l_allBinaryGameCanvas := p_allBinaryGameCanvas
-   DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
-   return 0
+    l_allBinaryGameCanvas := p_allBinaryGameCanvas
+        DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
+    return 0
    return 0
 end
 procedure DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this, p_allBinaryLayerInterface)
    local l_allBinaryLayerInterface
-   l_allBinaryLayerInterface := p_allBinaryLayerInterface
-   DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)
-   return 0
+    l_allBinaryLayerInterface := p_allBinaryLayerInterface
+        DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)
+    return 0
    return 0
 end
 procedure DestroyedEvent__m_toString_0(this)
    local l_stringBuffer
-   l_stringBuffer := StringMaker__new_0()
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_106820a3c4bd5c1c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e9e365d0388d879e)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_65e073563f63bded)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return jm_toString_0(l_stringBuffer)
-   return 0
+        l_stringBuffer := StringMaker__new_0()
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_106820a3c4bd5c1c)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e9e365d0388d879e)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_65e073563f63bded)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        return jm_toString_0(l_stringBuffer)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

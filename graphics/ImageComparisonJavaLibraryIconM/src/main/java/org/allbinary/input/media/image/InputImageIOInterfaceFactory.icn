@@ -17,55 +17,55 @@
 # jclass InputImageIOInterfaceFactory extends Object
 # jglobal InputImageIOInterfaceFactory__sinit 0
 procedure InputImageIOInterfaceFactory__clinit()
-   if (InputImageIOInterfaceFactory__sinit ~= 0) then {
-      return 0
-   }
-   InputImageIOInterfaceFactory__sinit := 1
-   Object__clinit()
-   return 0
+    if (InputImageIOInterfaceFactory__sinit ~= 0) then {
+        return 0
+    }
+    InputImageIOInterfaceFactory__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure InputImageIOInterfaceFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure InputImageIOInterfaceFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   InputImageIOInterfaceFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    InputImageIOInterfaceFactory__initFields(this)
+    return 0
    return 0
 end
 procedure InputImageIOInterfaceFactory__new_0()
    local this
-   InputImageIOInterfaceFactory__clinit()
-   this := jnew(jcid_InputImageIOInterfaceFactory, jsize_InputImageIOInterfaceFactory)
-   InputImageIOInterfaceFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    InputImageIOInterfaceFactory__clinit()
+    this := jnew(jcid_InputImageIOInterfaceFactory, jsize_InputImageIOInterfaceFactory)
+    InputImageIOInterfaceFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure InputImageIOInterfaceFactory__s_getInstance_1__pO(p_imageType)
    local l_imageType
-   InputImageIOInterfaceFactory__clinit()
-   l_imageType := p_imageType
-   if (l_imageType = InputImageType__sget_CAPTURE()) then {
-      return CapturedImageInputOutput__new_0()
-   } else if (l_imageType = InputImageType__sget_COMPARISON()) then {
-      return ComparisonImageInputOutput__new_0()
-   } else if (l_imageType = InputImageType__sget_MOTION()) then {
-      return MotionRectanglesImageInputOutput__new_0()
-   } else {
-      jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_cc78bb857ff6416d)), jm_toString_0(l_imageType))))
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return 0
+    InputImageIOInterfaceFactory__clinit()
+    l_imageType := p_imageType
+        if (l_imageType = InputImageType__sget_CAPTURE()) then {
+            return CapturedImageInputOutput__new_0()
+        } else if (l_imageType = InputImageType__sget_COMPARISON()) then {
+            return ComparisonImageInputOutput__new_0()
+        } else if (l_imageType = InputImageType__sget_MOTION()) then {
+            return MotionRectanglesImageInputOutput__new_0()
+        } else {
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_cc78bb857ff6416d)), jm_toString_0(l_imageType))))
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

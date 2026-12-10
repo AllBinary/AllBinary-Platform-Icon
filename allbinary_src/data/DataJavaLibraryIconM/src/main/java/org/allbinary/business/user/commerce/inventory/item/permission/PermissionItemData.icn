@@ -18,112 +18,112 @@
 # jglobal PermissionItemData__sinit 0
 # jglobal PermissionItemData__sv_WHO 0
 procedure PermissionItemData__sget_WHO()
-   PermissionItemData__clinit()
-   return PermissionItemData__sv_WHO
+    PermissionItemData__clinit()
+    return PermissionItemData__sv_WHO
    return 0
 end
 procedure PermissionItemData__sset_WHO(v)
-   PermissionItemData__clinit()
-   PermissionItemData__sv_WHO := v
-   return v
+    PermissionItemData__clinit()
+    PermissionItemData__sv_WHO := v
+    return v
    return 0
 end
 # jglobal PermissionItemData__sv_WHAT 0
 procedure PermissionItemData__sget_WHAT()
-   PermissionItemData__clinit()
-   return PermissionItemData__sv_WHAT
+    PermissionItemData__clinit()
+    return PermissionItemData__sv_WHAT
    return 0
 end
 procedure PermissionItemData__sset_WHAT(v)
-   PermissionItemData__clinit()
-   PermissionItemData__sv_WHAT := v
-   return v
+    PermissionItemData__clinit()
+    PermissionItemData__sv_WHAT := v
+    return v
    return 0
 end
 # jglobal PermissionItemData__sv_TYPE 0
 procedure PermissionItemData__sget_TYPE()
-   PermissionItemData__clinit()
-   return PermissionItemData__sv_TYPE
+    PermissionItemData__clinit()
+    return PermissionItemData__sv_TYPE
    return 0
 end
 procedure PermissionItemData__sset_TYPE(v)
-   PermissionItemData__clinit()
-   PermissionItemData__sv_TYPE := v
-   return v
+    PermissionItemData__clinit()
+    PermissionItemData__sv_TYPE := v
+    return v
    return 0
 end
 # jglobal PermissionItemData__sv_START_TIME 0
 procedure PermissionItemData__sget_START_TIME()
-   PermissionItemData__clinit()
-   return PermissionItemData__sv_START_TIME
+    PermissionItemData__clinit()
+    return PermissionItemData__sv_START_TIME
    return 0
 end
 procedure PermissionItemData__sset_START_TIME(v)
-   PermissionItemData__clinit()
-   PermissionItemData__sv_START_TIME := v
-   return v
+    PermissionItemData__clinit()
+    PermissionItemData__sv_START_TIME := v
+    return v
    return 0
 end
 # jglobal PermissionItemData__sv_END_TIME 0
 procedure PermissionItemData__sget_END_TIME()
-   PermissionItemData__clinit()
-   return PermissionItemData__sv_END_TIME
+    PermissionItemData__clinit()
+    return PermissionItemData__sv_END_TIME
    return 0
 end
 procedure PermissionItemData__sset_END_TIME(v)
-   PermissionItemData__clinit()
-   PermissionItemData__sv_END_TIME := v
-   return v
+    PermissionItemData__clinit()
+    PermissionItemData__sv_END_TIME := v
+    return v
    return 0
 end
 # jglobal PermissionItemData__sv_REMOTE_ADDR 0
 procedure PermissionItemData__sget_REMOTE_ADDR()
-   PermissionItemData__clinit()
-   return PermissionItemData__sv_REMOTE_ADDR
+    PermissionItemData__clinit()
+    return PermissionItemData__sv_REMOTE_ADDR
    return 0
 end
 procedure PermissionItemData__sset_REMOTE_ADDR(v)
-   PermissionItemData__clinit()
-   PermissionItemData__sv_REMOTE_ADDR := v
-   return v
+    PermissionItemData__clinit()
+    PermissionItemData__sv_REMOTE_ADDR := v
+    return v
    return 0
 end
 procedure PermissionItemData__clinit()
-   if (PermissionItemData__sinit ~= 0) then {
-      return 0
-   }
-   PermissionItemData__sinit := 1
-   Object__clinit()
-   PermissionItemData__sv_WHO := jr_str(jr_lit(jls_a7dd7357f586158f))
-   PermissionItemData__sv_WHAT := jr_str(jr_lit(jls_9052e0503b7480f7))
-   PermissionItemData__sv_TYPE := jr_str(jr_lit(jls_2105e9fd558566e4))
-   PermissionItemData__sv_START_TIME := jr_str(jr_lit(jls_d95163e3e31c52af))
-   PermissionItemData__sv_END_TIME := jr_str(jr_lit(jls_3f866056352c4ade))
-   PermissionItemData__sv_REMOTE_ADDR := jr_str(jr_lit(jls_43b042de469ff456))
-   return 0
+    if (PermissionItemData__sinit ~= 0) then {
+        return 0
+    }
+    PermissionItemData__sinit := 1
+    Object__clinit()
+    PermissionItemData__sv_WHO := jr_str(jr_lit(jls_a7dd7357f586158f))
+    PermissionItemData__sv_WHAT := jr_str(jr_lit(jls_9052e0503b7480f7))
+    PermissionItemData__sv_TYPE := jr_str(jr_lit(jls_2105e9fd558566e4))
+    PermissionItemData__sv_START_TIME := jr_str(jr_lit(jls_d95163e3e31c52af))
+    PermissionItemData__sv_END_TIME := jr_str(jr_lit(jls_3f866056352c4ade))
+    PermissionItemData__sv_REMOTE_ADDR := jr_str(jr_lit(jls_43b042de469ff456))
+    return 0
    return 0
 end
 procedure PermissionItemData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure PermissionItemData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return PermissionItemData__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return PermissionItemData__initFields(this)
    return 0
 end
 procedure PermissionItemData__new_0()
    local this
-   PermissionItemData__clinit()
-   this := jnew(jcid_PermissionItemData, jsize_PermissionItemData)
-   PermissionItemData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PermissionItemData__clinit()
+    this := jnew(jcid_PermissionItemData, jsize_PermissionItemData)
+    PermissionItemData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

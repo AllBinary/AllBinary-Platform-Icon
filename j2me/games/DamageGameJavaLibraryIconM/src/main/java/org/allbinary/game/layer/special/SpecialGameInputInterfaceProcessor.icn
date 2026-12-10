@@ -18,39 +18,39 @@
 # jfield SpecialGameInputInterfaceProcessor specialGameInputInterface
 # jglobal SpecialGameInputInterfaceProcessor__sinit 0
 procedure SpecialGameInputInterfaceProcessor__clinit()
-   if (SpecialGameInputInterfaceProcessor__sinit ~= 0) then {
-      return 0
-   }
-   SpecialGameInputInterfaceProcessor__sinit := 1
-   GameInputProcessor__clinit()
-   return 0
+    if (SpecialGameInputInterfaceProcessor__sinit ~= 0) then {
+        return 0
+    }
+    SpecialGameInputInterfaceProcessor__sinit := 1
+    GameInputProcessor__clinit()
+    return 0
    return 0
 end
 procedure SpecialGameInputInterfaceProcessor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure SpecialGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
    local l_collidableDestroyableDamageableLayer
-   l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
-   GameInputProcessor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SpecialGameInputInterfaceProcessor__initFields(this)
-   SpecialGameInputInterfaceProcessor__uset_specialGameInputInterface(this, l_collidableDestroyableDamageableLayer)
-   return 0
+    l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
+    GameInputProcessor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SpecialGameInputInterfaceProcessor__initFields(this)
+        SpecialGameInputInterfaceProcessor__uset_specialGameInputInterface(this, l_collidableDestroyableDamageableLayer)
+    return 0
    return 0
 end
 procedure SpecialGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageableLayer)
    local this
-   SpecialGameInputInterfaceProcessor__clinit()
-   this := jnew(jcid_SpecialGameInputInterfaceProcessor, jsize_SpecialGameInputInterfaceProcessor)
-   SpecialGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    SpecialGameInputInterfaceProcessor__clinit()
+    this := jnew(jcid_SpecialGameInputInterfaceProcessor, jsize_SpecialGameInputInterfaceProcessor)
+    SpecialGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 

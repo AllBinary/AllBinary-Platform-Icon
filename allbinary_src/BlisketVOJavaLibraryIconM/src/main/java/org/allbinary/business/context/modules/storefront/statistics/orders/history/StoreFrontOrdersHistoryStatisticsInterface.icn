@@ -22,11 +22,11 @@
 # jabstract StoreFrontOrdersHistoryStatisticsInterface getTotal_0
 # jglobal StoreFrontOrdersHistoryStatisticsInterface__sinit 0
 procedure StoreFrontOrdersHistoryStatisticsInterface__clinit()
-   if (StoreFrontOrdersHistoryStatisticsInterface__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsInterface__sinit := 1
-   return 0
+    if (StoreFrontOrdersHistoryStatisticsInterface__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsInterface__sinit := 1
+    return 0
    return 0
 end
 

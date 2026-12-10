@@ -27,11 +27,11 @@
 # jabstract MotionGestureEventListener released_1
 # jglobal MotionGestureEventListener__sinit 0
 procedure MotionGestureEventListener__clinit()
-   if (MotionGestureEventListener__sinit ~= 0) then {
-      return 0
-   }
-   MotionGestureEventListener__sinit := 1
-   return 0
+    if (MotionGestureEventListener__sinit ~= 0) then {
+        return 0
+    }
+    MotionGestureEventListener__sinit := 1
+    return 0
    return 0
 end
 

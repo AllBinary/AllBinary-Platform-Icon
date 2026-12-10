@@ -18,186 +18,186 @@
 # jfield TitleNotRequiredValidation logUtil
 # jglobal TitleNotRequiredValidation__sinit 0
 procedure TitleNotRequiredValidation__clinit()
-   if (TitleNotRequiredValidation__sinit ~= 0) then {
-      return 0
-   }
-   TitleNotRequiredValidation__sinit := 1
-   TitleView__clinit()
-   return 0
+    if (TitleNotRequiredValidation__sinit ~= 0) then {
+        return 0
+    }
+    TitleNotRequiredValidation__sinit := 1
+    TitleView__clinit()
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__initFields(this)
-   TitleNotRequiredValidation__uset_logUtil(this, LogUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    TitleNotRequiredValidation__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__init_0(this)
-   TitleView__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TitleNotRequiredValidation__initFields(this)
-   return 0
+        TitleView__init_0(this)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TitleNotRequiredValidation__initFields(this)
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__new_0()
    local this
-   TitleNotRequiredValidation__clinit()
-   this := jnew(jcid_TitleNotRequiredValidation, jsize_TitleNotRequiredValidation)
-   TitleNotRequiredValidation__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TitleNotRequiredValidation__clinit()
+    this := jnew(jcid_TitleNotRequiredValidation, jsize_TitleNotRequiredValidation)
+    TitleNotRequiredValidation__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TitleNotRequiredValidation__init_1(this, p_node)
    local l_node
-   l_node := p_node
-   TitleView__init_1(this, l_node)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TitleNotRequiredValidation__initFields(this)
-   return 0
+    l_node := p_node
+        TitleView__init_1(this, l_node)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TitleNotRequiredValidation__initFields(this)
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__new_1(p_node)
    local this
-   TitleNotRequiredValidation__clinit()
-   this := jnew(jcid_TitleNotRequiredValidation, jsize_TitleNotRequiredValidation)
-   TitleNotRequiredValidation__init_1(this, p_node)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TitleNotRequiredValidation__clinit()
+    this := jnew(jcid_TitleNotRequiredValidation, jsize_TitleNotRequiredValidation)
+    TitleNotRequiredValidation__init_1(this, p_node)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TitleNotRequiredValidation__init_b_1(this, p_hashMap)
    local l_hashMap
-   l_hashMap := p_hashMap
-   TitleView__init_1(this, l_hashMap)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TitleNotRequiredValidation__initFields(this)
-   return 0
+    l_hashMap := p_hashMap
+        TitleView__init_1(this, l_hashMap)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TitleNotRequiredValidation__initFields(this)
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__new_b_1(p_hashMap)
    local this
-   TitleNotRequiredValidation__clinit()
-   this := jnew(jcid_TitleNotRequiredValidation, jsize_TitleNotRequiredValidation)
-   TitleNotRequiredValidation__init_b_1(this, p_hashMap)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TitleNotRequiredValidation__clinit()
+    this := jnew(jcid_TitleNotRequiredValidation, jsize_TitleNotRequiredValidation)
+    TitleNotRequiredValidation__init_b_1(this, p_hashMap)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TitleNotRequiredValidation__m_isValid_0(this)
    local l_valid, l_stringBuffer, l_e
-   repeat {
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jgetf_START(TitleNotRequiredValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)))
-         if (jexc ~= 0) then {
+        repeat {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jgetf_START(TitleNotRequiredValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)))
+                if (jexc ~= 0) then {
+                    break
+                }
+            }
+            l_valid := 1
+            if (jm_isValidNotRequired_3__hUII(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 0, jgetf_MAXLEN(TitleData__s_getInstance_0())) = 0) then {
+                l_valid := 0
+            }
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                l_stringBuffer := StringMaker__new_0()
+                if (jexc ~= 0) then {
+                    break
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a648a70317aa806e)))
+                if (jexc ~= 0) then {
+                    break
+                }
+                jm_append_1__hU(l_stringBuffer, jm_getTitle_0(this))
+                if (jexc ~= 0) then {
+                    break
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1ea65a061fba19a8)))
+                if (jexc ~= 0) then {
+                    break
+                }
+                jm_appendboolean_1__hO(l_stringBuffer, l_valid)
+                if (jexc ~= 0) then {
+                    break
+                }
+                jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)))
+                if (jexc ~= 0) then {
+                    break
+                }
+            }
+            return l_valid
             break
-         }
-      }
-      l_valid := 1
-      if (jm_isValidNotRequired_3__hUII(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 0, jgetf_MAXLEN(TitleData__s_getInstance_0())) = 0) then {
-         l_valid := 0
-      }
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         l_stringBuffer := StringMaker__new_0()
-         if (jexc ~= 0) then {
-            break
-         }
-         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a648a70317aa806e)))
-         if (jexc ~= 0) then {
-            break
-         }
-         jm_append_1__hU(l_stringBuffer, jm_getTitle_0(this))
-         if (jexc ~= 0) then {
-            break
-         }
-         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1ea65a061fba19a8)))
-         if (jexc ~= 0) then {
-            break
-         }
-         jm_appendboolean_1__hO(l_stringBuffer, l_valid)
-         if (jexc ~= 0) then {
-            break
-         }
-         jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)))
-         if (jexc ~= 0) then {
-            break
-         }
-      }
-      return l_valid
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)), l_e)
-         if (jexc ~= 0) then {
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_c123a8d84bcd477d)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)), l_e)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            }
             return 0
-         }
-      }
-      return 0
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+        }
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__m_validationInfo_0(this)
    local l_stringBuffer, l_e
-   repeat {
-      l_stringBuffer := StringMaker__new_0()
-      if (jexc ~= 0) then {
-         break
-      }
-      jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d5aad7c3962b5cf5)))
-      if (jexc ~= 0) then {
-         break
-      }
-      return jm_toString_0(l_stringBuffer)
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e)
-         if (jexc ~= 0) then {
+        repeat {
+            l_stringBuffer := StringMaker__new_0()
+            if (jexc ~= 0) then {
+                break
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d5aad7c3962b5cf5)))
+            if (jexc ~= 0) then {
+                break
+            }
+            return jm_toString_0(l_stringBuffer)
+            break
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            }
+            return jr_str(jr_lit(jls_131cb1af1cee80be))
+        }
+        if (jexc ~= 0) then {
             return 0
-         }
-      }
-      return jr_str(jr_lit(jls_131cb1af1cee80be))
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+        }
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__m_toValidationInfoDoc_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure TitleNotRequiredValidation__m_toValidationInfoNode_1__pO(this, p_document)
    local l_document
-   l_document := p_document
-   return 0
-   return 0
+    l_document := p_document
+        return 0
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

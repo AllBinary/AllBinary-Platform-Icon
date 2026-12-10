@@ -21,11 +21,11 @@
 # jabstract GeographicMapCellPositionAreaInterface update_1
 # jglobal GeographicMapCellPositionAreaInterface__sinit 0
 procedure GeographicMapCellPositionAreaInterface__clinit()
-   if (GeographicMapCellPositionAreaInterface__sinit ~= 0) then {
-      return 0
-   }
-   GeographicMapCellPositionAreaInterface__sinit := 1
-   return 0
+    if (GeographicMapCellPositionAreaInterface__sinit ~= 0) then {
+        return 0
+    }
+    GeographicMapCellPositionAreaInterface__sinit := 1
+    return 0
    return 0
 end
 

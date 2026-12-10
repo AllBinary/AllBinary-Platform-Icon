@@ -20,11 +20,11 @@
 # jabstract RemoteFramework getSystemProperties_1
 # jglobal RemoteFramework__sinit 0
 procedure RemoteFramework__clinit()
-   if (RemoteFramework__sinit ~= 0) then {
-      return 0
-   }
-   RemoteFramework__sinit := 1
-   return 0
+    if (RemoteFramework__sinit ~= 0) then {
+        return 0
+    }
+    RemoteFramework__sinit := 1
+    return 0
    return 0
 end
 

@@ -20,11 +20,11 @@
 # jabstract Renderer onDrawFrame_1
 # jglobal Renderer__sinit 0
 procedure Renderer__clinit()
-   if (Renderer__sinit ~= 0) then {
-      return 0
-   }
-   Renderer__sinit := 1
-   return 0
+    if (Renderer__sinit ~= 0) then {
+        return 0
+    }
+    Renderer__sinit := 1
+    return 0
    return 0
 end
 

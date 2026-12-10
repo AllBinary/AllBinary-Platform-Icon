@@ -17,41 +17,41 @@
 # jclass TransformInfoFactory extends Object
 # jglobal TransformInfoFactory__sinit 0
 procedure TransformInfoFactory__clinit()
-   if (TransformInfoFactory__sinit ~= 0) then {
-      return 0
-   }
-   TransformInfoFactory__sinit := 1
-   Object__clinit()
-   return 0
+    if (TransformInfoFactory__sinit ~= 0) then {
+        return 0
+    }
+    TransformInfoFactory__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure TransformInfoFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TransformInfoFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TransformInfoFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TransformInfoFactory__initFields(this)
+    return 0
    return 0
 end
 procedure TransformInfoFactory__new_0()
    local this
-   TransformInfoFactory__clinit()
-   this := jnew(jcid_TransformInfoFactory, jsize_TransformInfoFactory)
-   TransformInfoFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TransformInfoFactory__clinit()
+    this := jnew(jcid_TransformInfoFactory, jsize_TransformInfoFactory)
+    TransformInfoFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TransformInfoFactory__m_getInstance_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 

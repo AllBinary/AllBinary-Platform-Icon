@@ -19,82 +19,82 @@
 # jglobal ShapeTypeFactory__sinit 0
 # jglobal ShapeTypeFactory__sv_instance 0
 procedure ShapeTypeFactory__sget_instance()
-   ShapeTypeFactory__clinit()
-   return ShapeTypeFactory__sv_instance
+    ShapeTypeFactory__clinit()
+    return ShapeTypeFactory__sv_instance
    return 0
 end
 procedure ShapeTypeFactory__sset_instance(v)
-   ShapeTypeFactory__clinit()
-   ShapeTypeFactory__sv_instance := v
-   return v
+    ShapeTypeFactory__clinit()
+    ShapeTypeFactory__sv_instance := v
+    return v
    return 0
 end
 procedure ShapeTypeFactory__clinit()
-   if (ShapeTypeFactory__sinit ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__sinit := 1
-   Object__clinit()
-   ShapeTypeFactory__sv_instance := ShapeTypeFactory__new_0()
-   return 0
+    if (ShapeTypeFactory__sinit ~= 0) then {
+        return 0
+    }
+    ShapeTypeFactory__sinit := 1
+    Object__clinit()
+    ShapeTypeFactory__sv_instance := ShapeTypeFactory__new_0()
+    return 0
    return 0
 end
 procedure ShapeTypeFactory__initFields(this)
-   ShapeTypeFactory__uset_KEY_LINE(this, jr_str(jr_lit(jls_b408e6c3a3b522d9)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__uset_KEY_CIRCLE(this, jr_str(jr_lit(jls_26dde35176a47ae6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__uset_KEY_RECTANGLE(this, jr_str(jr_lit(jls_31d6015d9b2dfacb)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__uset_KEY_RECT(this, jr_str(jr_lit(jls_eb0cb4542cb1c438)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ShapeTypeFactory__uset_KEY_LINE(this, jr_str(jr_lit(jls_b408e6c3a3b522d9)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShapeTypeFactory__uset_KEY_CIRCLE(this, jr_str(jr_lit(jls_26dde35176a47ae6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShapeTypeFactory__uset_KEY_RECTANGLE(this, jr_str(jr_lit(jls_31d6015d9b2dfacb)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShapeTypeFactory__uset_KEY_RECT(this, jr_str(jr_lit(jls_eb0cb4542cb1c438)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ShapeTypeFactory__s_getInstance_0()
-   ShapeTypeFactory__clinit()
-   return ShapeTypeFactory__sget_instance()
-   return 0
+    ShapeTypeFactory__clinit()
+        return ShapeTypeFactory__sget_instance()
+    return 0
    return 0
 end
 procedure ShapeTypeFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__initFields(this)
-   ShapeTypeFactory__uset_LINE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__uset_CIRCLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShapeTypeFactory__uset_RECTANGLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShapeTypeFactory__initFields(this)
+        ShapeTypeFactory__uset_LINE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        ShapeTypeFactory__uset_CIRCLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        ShapeTypeFactory__uset_RECTANGLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure ShapeTypeFactory__new_0()
    local this
-   ShapeTypeFactory__clinit()
-   this := jnew(jcid_ShapeTypeFactory, jsize_ShapeTypeFactory)
-   ShapeTypeFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ShapeTypeFactory__clinit()
+    this := jnew(jcid_ShapeTypeFactory, jsize_ShapeTypeFactory)
+    ShapeTypeFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

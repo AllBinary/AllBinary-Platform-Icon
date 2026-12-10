@@ -17,11 +17,11 @@
 # jinterface UsbInterface
 # jglobal UsbInterface__sinit 0
 procedure UsbInterface__clinit()
-   if (UsbInterface__sinit ~= 0) then {
-      return 0
-   }
-   UsbInterface__sinit := 1
-   return 0
+    if (UsbInterface__sinit ~= 0) then {
+        return 0
+    }
+    UsbInterface__sinit := 1
+    return 0
    return 0
 end
 

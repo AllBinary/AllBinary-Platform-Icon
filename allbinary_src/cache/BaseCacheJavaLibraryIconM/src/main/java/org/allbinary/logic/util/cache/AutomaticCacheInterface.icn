@@ -18,11 +18,11 @@
 # jabstract AutomaticCacheInterface get_1
 # jglobal AutomaticCacheInterface__sinit 0
 procedure AutomaticCacheInterface__clinit()
-   if (AutomaticCacheInterface__sinit ~= 0) then {
-      return 0
-   }
-   AutomaticCacheInterface__sinit := 1
-   return 0
+    if (AutomaticCacheInterface__sinit ~= 0) then {
+        return 0
+    }
+    AutomaticCacheInterface__sinit := 1
+    return 0
    return 0
 end
 

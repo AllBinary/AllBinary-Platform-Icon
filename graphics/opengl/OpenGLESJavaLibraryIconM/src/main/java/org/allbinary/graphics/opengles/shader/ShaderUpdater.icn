@@ -19,68 +19,68 @@
 # jglobal ShaderUpdater__sinit 0
 # jglobal ShaderUpdater__sv_instance 0
 procedure ShaderUpdater__sget_instance()
-   ShaderUpdater__clinit()
-   return ShaderUpdater__sv_instance
+    ShaderUpdater__clinit()
+    return ShaderUpdater__sv_instance
    return 0
 end
 procedure ShaderUpdater__sset_instance(v)
-   ShaderUpdater__clinit()
-   ShaderUpdater__sv_instance := v
-   return v
+    ShaderUpdater__clinit()
+    ShaderUpdater__sv_instance := v
+    return v
    return 0
 end
 procedure ShaderUpdater__clinit()
-   if (ShaderUpdater__sinit ~= 0) then {
-      return 0
-   }
-   ShaderUpdater__sinit := 1
-   Object__clinit()
-   ShaderUpdater__sv_instance := ShaderUpdater__new_0()
-   return 0
+    if (ShaderUpdater__sinit ~= 0) then {
+        return 0
+    }
+    ShaderUpdater__sinit := 1
+    Object__clinit()
+    ShaderUpdater__sv_instance := ShaderUpdater__new_0()
+    return 0
    return 0
 end
 procedure ShaderUpdater__initFields(this)
-   ShaderUpdater__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShaderUpdater__uset_rendererStrings(this, RendererStrings__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ShaderUpdater__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShaderUpdater__uset_rendererStrings(this, RendererStrings__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ShaderUpdater__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return ShaderUpdater__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return ShaderUpdater__initFields(this)
    return 0
 end
 procedure ShaderUpdater__new_0()
    local this
-   ShaderUpdater__clinit()
-   this := jnew(jcid_ShaderUpdater, jsize_ShaderUpdater)
-   ShaderUpdater__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ShaderUpdater__clinit()
+    this := jnew(jcid_ShaderUpdater, jsize_ShaderUpdater)
+    ShaderUpdater__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ShaderUpdater__s_getInstance_0()
-   ShaderUpdater__clinit()
-   return ShaderUpdater__sget_instance()
-   return 0
+    ShaderUpdater__clinit()
+        return ShaderUpdater__sget_instance()
+    return 0
    return 0
 end
 procedure ShaderUpdater__m_onSurfaceCreated_2__pOO(this, p_gl, p_eglConfig)
    local l_gl, l_eglConfig
-   l_gl := p_gl
-   l_eglConfig := p_eglConfig
-   return 0
+    l_gl := p_gl
+    l_eglConfig := p_eglConfig
+    return 0
    return 0
 end
 

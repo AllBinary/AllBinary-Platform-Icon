@@ -18,65 +18,65 @@
 # jglobal TextureAttributePointerVBOOpenGLProcessor__sinit 0
 # jglobal TextureAttributePointerVBOOpenGLProcessor__sv_instance 0
 procedure TextureAttributePointerVBOOpenGLProcessor__sget_instance()
-   TextureAttributePointerVBOOpenGLProcessor__clinit()
-   return TextureAttributePointerVBOOpenGLProcessor__sv_instance
+    TextureAttributePointerVBOOpenGLProcessor__clinit()
+    return TextureAttributePointerVBOOpenGLProcessor__sv_instance
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__sset_instance(v)
-   TextureAttributePointerVBOOpenGLProcessor__clinit()
-   TextureAttributePointerVBOOpenGLProcessor__sv_instance := v
-   return v
+    TextureAttributePointerVBOOpenGLProcessor__clinit()
+    TextureAttributePointerVBOOpenGLProcessor__sv_instance := v
+    return v
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__clinit()
-   if (TextureAttributePointerVBOOpenGLProcessor__sinit ~= 0) then {
-      return 0
-   }
-   TextureAttributePointerVBOOpenGLProcessor__sinit := 1
-   ObjectThreedOpenGLProcessor__clinit()
-   TextureAttributePointerVBOOpenGLProcessor__sv_instance := TextureAttributePointerVBOOpenGLProcessor__new_0()
-   return 0
+    if (TextureAttributePointerVBOOpenGLProcessor__sinit ~= 0) then {
+        return 0
+    }
+    TextureAttributePointerVBOOpenGLProcessor__sinit := 1
+    ObjectThreedOpenGLProcessor__clinit()
+    TextureAttributePointerVBOOpenGLProcessor__sv_instance := TextureAttributePointerVBOOpenGLProcessor__new_0()
+    return 0
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__s_getInstance_0()
-   TextureAttributePointerVBOOpenGLProcessor__clinit()
-   return TextureAttributePointerVBOOpenGLProcessor__sget_instance()
-   return 0
+    TextureAttributePointerVBOOpenGLProcessor__clinit()
+        return TextureAttributePointerVBOOpenGLProcessor__sget_instance()
+    return 0
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__init_0(this)
-   ObjectThreedOpenGLProcessor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TextureAttributePointerVBOOpenGLProcessor__initFields(this)
-   return 0
+    ObjectThreedOpenGLProcessor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TextureAttributePointerVBOOpenGLProcessor__initFields(this)
+    return 0
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__new_0()
    local this
-   TextureAttributePointerVBOOpenGLProcessor__clinit()
-   this := jnew(jcid_TextureAttributePointerVBOOpenGLProcessor, jsize_TextureAttributePointerVBOOpenGLProcessor)
-   TextureAttributePointerVBOOpenGLProcessor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TextureAttributePointerVBOOpenGLProcessor__clinit()
+    this := jnew(jcid_TextureAttributePointerVBOOpenGLProcessor, jsize_TextureAttributePointerVBOOpenGLProcessor)
+    TextureAttributePointerVBOOpenGLProcessor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TextureAttributePointerVBOOpenGLProcessor__m_process_2__pOO(this, p_gl, p_anyType)
    local l_gl, l_anyType
-   l_gl := p_gl
-   l_anyType := p_anyType
-   jthrow(RuntimeException__new_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_gl := p_gl
+    l_anyType := p_anyType
+        jthrow(RuntimeException__new_0())
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 

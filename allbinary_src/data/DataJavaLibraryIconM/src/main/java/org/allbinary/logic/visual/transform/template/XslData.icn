@@ -19,62 +19,62 @@
 # jglobal XslData__sinit 0
 # jglobal XslData__sv_instance 0
 procedure XslData__sget_instance()
-   XslData__clinit()
-   return XslData__sv_instance
+    XslData__clinit()
+    return XslData__sv_instance
    return 0
 end
 procedure XslData__sset_instance(v)
-   XslData__clinit()
-   XslData__sv_instance := v
-   return v
+    XslData__clinit()
+    XslData__sv_instance := v
+    return v
    return 0
 end
 procedure XslData__clinit()
-   if (XslData__sinit ~= 0) then {
-      return 0
-   }
-   XslData__sinit := 1
-   Object__clinit()
-   XslData__sv_instance := XslData__new_0()
-   return 0
+    if (XslData__sinit ~= 0) then {
+        return 0
+    }
+    XslData__sinit := 1
+    Object__clinit()
+    XslData__sv_instance := XslData__new_0()
+    return 0
    return 0
 end
 procedure XslData__initFields(this)
-   XslData__uset_NAME(this, jr_str(jr_lit(jls_bb1a4f77512ccaa1)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   XslData__uset_ROOT_IMPORT_URI(this, jr_str(jr_lit(jls_fa7a230a826dbf9b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    XslData__uset_NAME(this, jr_str(jr_lit(jls_bb1a4f77512ccaa1)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    XslData__uset_ROOT_IMPORT_URI(this, jr_str(jr_lit(jls_fa7a230a826dbf9b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure XslData__s_getInstance_0()
-   XslData__clinit()
-   return XslData__sget_instance()
-   return 0
+    XslData__clinit()
+        return XslData__sget_instance()
+    return 0
    return 0
 end
 procedure XslData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   XslData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    XslData__initFields(this)
+    return 0
    return 0
 end
 procedure XslData__new_0()
    local this
-   XslData__clinit()
-   this := jnew(jcid_XslData, jsize_XslData)
-   XslData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    XslData__clinit()
+    this := jnew(jcid_XslData, jsize_XslData)
+    XslData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

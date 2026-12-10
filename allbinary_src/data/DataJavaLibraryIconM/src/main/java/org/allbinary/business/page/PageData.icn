@@ -19,58 +19,58 @@
 # jglobal PageData__sinit 0
 # jglobal PageData__sv_instance 0
 procedure PageData__sget_instance()
-   PageData__clinit()
-   return PageData__sv_instance
+    PageData__clinit()
+    return PageData__sv_instance
    return 0
 end
 procedure PageData__sset_instance(v)
-   PageData__clinit()
-   PageData__sv_instance := v
-   return v
+    PageData__clinit()
+    PageData__sv_instance := v
+    return v
    return 0
 end
 procedure PageData__clinit()
-   if (PageData__sinit ~= 0) then {
-      return 0
-   }
-   PageData__sinit := 1
-   Object__clinit()
-   PageData__sv_instance := PageData__new_0()
-   return 0
+    if (PageData__sinit ~= 0) then {
+        return 0
+    }
+    PageData__sinit := 1
+    Object__clinit()
+    PageData__sv_instance := PageData__new_0()
+    return 0
    return 0
 end
 procedure PageData__initFields(this)
-   PageData__uset_NAME(this, jr_str(jr_lit(jls_d0c219b36941e386)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    PageData__uset_NAME(this, jr_str(jr_lit(jls_d0c219b36941e386)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure PageData__s_getInstance_0()
-   PageData__clinit()
-   return PageData__sget_instance()
-   return 0
+    PageData__clinit()
+        return PageData__sget_instance()
+    return 0
    return 0
 end
 procedure PageData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PageData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PageData__initFields(this)
+    return 0
    return 0
 end
 procedure PageData__new_0()
    local this
-   PageData__clinit()
-   this := jnew(jcid_PageData, jsize_PageData)
-   PageData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PageData__clinit()
+    this := jnew(jcid_PageData, jsize_PageData)
+    PageData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

@@ -18,100 +18,100 @@
 # jglobal ImageActionScriptOutputData__sinit 0
 # jglobal ImageActionScriptOutputData__sv_NAME 0
 procedure ImageActionScriptOutputData__sget_NAME()
-   ImageActionScriptOutputData__clinit()
-   return ImageActionScriptOutputData__sv_NAME
+    ImageActionScriptOutputData__clinit()
+    return ImageActionScriptOutputData__sv_NAME
    return 0
 end
 procedure ImageActionScriptOutputData__sset_NAME(v)
-   ImageActionScriptOutputData__clinit()
-   ImageActionScriptOutputData__sv_NAME := v
-   return v
+    ImageActionScriptOutputData__clinit()
+    ImageActionScriptOutputData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal ImageActionScriptOutputData__sv_SAVE 0
 procedure ImageActionScriptOutputData__sget_SAVE()
-   ImageActionScriptOutputData__clinit()
-   return ImageActionScriptOutputData__sv_SAVE
+    ImageActionScriptOutputData__clinit()
+    return ImageActionScriptOutputData__sv_SAVE
    return 0
 end
 procedure ImageActionScriptOutputData__sset_SAVE(v)
-   ImageActionScriptOutputData__clinit()
-   ImageActionScriptOutputData__sv_SAVE := v
-   return v
+    ImageActionScriptOutputData__clinit()
+    ImageActionScriptOutputData__sv_SAVE := v
+    return v
    return 0
 end
 # jglobal ImageActionScriptOutputData__sv_DISPLAY 0
 procedure ImageActionScriptOutputData__sget_DISPLAY()
-   ImageActionScriptOutputData__clinit()
-   return ImageActionScriptOutputData__sv_DISPLAY
+    ImageActionScriptOutputData__clinit()
+    return ImageActionScriptOutputData__sv_DISPLAY
    return 0
 end
 procedure ImageActionScriptOutputData__sset_DISPLAY(v)
-   ImageActionScriptOutputData__clinit()
-   ImageActionScriptOutputData__sv_DISPLAY := v
-   return v
+    ImageActionScriptOutputData__clinit()
+    ImageActionScriptOutputData__sv_DISPLAY := v
+    return v
    return 0
 end
 # jglobal ImageActionScriptOutputData__sv_TYPE 0
 procedure ImageActionScriptOutputData__sget_TYPE()
-   ImageActionScriptOutputData__clinit()
-   return ImageActionScriptOutputData__sv_TYPE
+    ImageActionScriptOutputData__clinit()
+    return ImageActionScriptOutputData__sv_TYPE
    return 0
 end
 procedure ImageActionScriptOutputData__sset_TYPE(v)
-   ImageActionScriptOutputData__clinit()
-   ImageActionScriptOutputData__sv_TYPE := v
-   return v
+    ImageActionScriptOutputData__clinit()
+    ImageActionScriptOutputData__sv_TYPE := v
+    return v
    return 0
 end
 # jglobal ImageActionScriptOutputData__sv_TYPES 0
 procedure ImageActionScriptOutputData__sget_TYPES()
-   ImageActionScriptOutputData__clinit()
-   return ImageActionScriptOutputData__sv_TYPES
+    ImageActionScriptOutputData__clinit()
+    return ImageActionScriptOutputData__sv_TYPES
    return 0
 end
 procedure ImageActionScriptOutputData__sset_TYPES(v)
-   ImageActionScriptOutputData__clinit()
-   ImageActionScriptOutputData__sv_TYPES := v
-   return v
+    ImageActionScriptOutputData__clinit()
+    ImageActionScriptOutputData__sv_TYPES := v
+    return v
    return 0
 end
 procedure ImageActionScriptOutputData__clinit()
-   if (ImageActionScriptOutputData__sinit ~= 0) then {
-      return 0
-   }
-   ImageActionScriptOutputData__sinit := 1
-   Object__clinit()
-   ImageActionScriptOutputData__sv_NAME := jr_str(jr_lit(jls_69b2cb8c8ca20952))
-   ImageActionScriptOutputData__sv_SAVE := jr_str(jr_lit(jls_4792b1d72eb6acb8))
-   ImageActionScriptOutputData__sv_DISPLAY := jr_str(jr_lit(jls_f3eff8c7782101dd))
-   ImageActionScriptOutputData__sv_TYPE := jr_str(jr_lit(jls_6029f7953ad5c255))
-   ImageActionScriptOutputData__sv_TYPES := jr_str(jr_lit(jls_80e688c64acf1d7d))
-   return 0
+    if (ImageActionScriptOutputData__sinit ~= 0) then {
+        return 0
+    }
+    ImageActionScriptOutputData__sinit := 1
+    Object__clinit()
+    ImageActionScriptOutputData__sv_NAME := jr_str(jr_lit(jls_69b2cb8c8ca20952))
+    ImageActionScriptOutputData__sv_SAVE := jr_str(jr_lit(jls_4792b1d72eb6acb8))
+    ImageActionScriptOutputData__sv_DISPLAY := jr_str(jr_lit(jls_f3eff8c7782101dd))
+    ImageActionScriptOutputData__sv_TYPE := jr_str(jr_lit(jls_6029f7953ad5c255))
+    ImageActionScriptOutputData__sv_TYPES := jr_str(jr_lit(jls_80e688c64acf1d7d))
+    return 0
    return 0
 end
 procedure ImageActionScriptOutputData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure ImageActionScriptOutputData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ImageActionScriptOutputData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ImageActionScriptOutputData__initFields(this)
+    return 0
    return 0
 end
 procedure ImageActionScriptOutputData__new_0()
    local this
-   ImageActionScriptOutputData__clinit()
-   this := jnew(jcid_ImageActionScriptOutputData, jsize_ImageActionScriptOutputData)
-   ImageActionScriptOutputData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ImageActionScriptOutputData__clinit()
+    this := jnew(jcid_ImageActionScriptOutputData, jsize_ImageActionScriptOutputData)
+    ImageActionScriptOutputData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

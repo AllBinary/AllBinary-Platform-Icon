@@ -18,54 +18,54 @@
 # jglobal TouchButtonFireResource__sinit 0
 # jglobal TouchButtonFireResource__sv_instance 0
 procedure TouchButtonFireResource__sget_instance()
-   TouchButtonFireResource__clinit()
-   return TouchButtonFireResource__sv_instance
+    TouchButtonFireResource__clinit()
+    return TouchButtonFireResource__sv_instance
    return 0
 end
 procedure TouchButtonFireResource__sset_instance(v)
-   TouchButtonFireResource__clinit()
-   TouchButtonFireResource__sv_instance := v
-   return v
+    TouchButtonFireResource__clinit()
+    TouchButtonFireResource__sv_instance := v
+    return v
    return 0
 end
 procedure TouchButtonFireResource__clinit()
-   if (TouchButtonFireResource__sinit ~= 0) then {
-      return 0
-   }
-   TouchButtonFireResource__sinit := 1
-   TouchButtonResource__clinit()
-   TouchButtonFireResource__sv_instance := TouchButtonFireResource__new_0()
-   return 0
+    if (TouchButtonFireResource__sinit ~= 0) then {
+        return 0
+    }
+    TouchButtonFireResource__sinit := 1
+    TouchButtonResource__clinit()
+    TouchButtonFireResource__sv_instance := TouchButtonFireResource__new_0()
+    return 0
    return 0
 end
 procedure TouchButtonFireResource__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TouchButtonFireResource__s_getInstance_0()
-   TouchButtonFireResource__clinit()
-   return TouchButtonFireResource__sget_instance()
-   return 0
+    TouchButtonFireResource__clinit()
+        return TouchButtonFireResource__sget_instance()
+    return 0
    return 0
 end
 procedure TouchButtonFireResource__init_0(this)
-   TouchButtonResource__init_2(this, jr_str(jr_lit(jls_4b34c04a9cdbeb5e)), jr_str(jr_lit(jls_63561c12e60293f7)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchButtonFireResource__initFields(this)
-   return 0
+        TouchButtonResource__init_2(this, jr_str(jr_lit(jls_4b34c04a9cdbeb5e)), jr_str(jr_lit(jls_63561c12e60293f7)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TouchButtonFireResource__initFields(this)
+    return 0
    return 0
 end
 procedure TouchButtonFireResource__new_0()
    local this
-   TouchButtonFireResource__clinit()
-   this := jnew(jcid_TouchButtonFireResource, jsize_TouchButtonFireResource)
-   TouchButtonFireResource__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TouchButtonFireResource__clinit()
+    this := jnew(jcid_TouchButtonFireResource, jsize_TouchButtonFireResource)
+    TouchButtonFireResource__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

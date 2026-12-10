@@ -17,41 +17,41 @@
 # jclass CharacterSet extends Object
 # jglobal CharacterSet__sinit 0
 procedure CharacterSet__clinit()
-   if (CharacterSet__sinit ~= 0) then {
-      return 0
-   }
-   CharacterSet__sinit := 1
-   Object__clinit()
-   return 0
+    if (CharacterSet__sinit ~= 0) then {
+        return 0
+    }
+    CharacterSet__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure CharacterSet__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure CharacterSet__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSet__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSet__initFields(this)
+    return 0
    return 0
 end
 procedure CharacterSet__new_0()
    local this
-   CharacterSet__clinit()
-   this := jnew(jcid_CharacterSet, jsize_CharacterSet)
-   CharacterSet__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    CharacterSet__clinit()
+    this := jnew(jcid_CharacterSet, jsize_CharacterSet)
+    CharacterSet__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure CharacterSet__m_toString_0(this)
-   return jr_str(jr_lit(jls_a4af2032032dbf2c))
-   return 0
+        return jr_str(jr_lit(jls_a4af2032032dbf2c))
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

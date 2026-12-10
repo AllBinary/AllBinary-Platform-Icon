@@ -19,90 +19,90 @@
 # jglobal GraphicsFeatureFactory__sinit 0
 # jglobal GraphicsFeatureFactory__sv_instance 0
 procedure GraphicsFeatureFactory__sget_instance()
-   GraphicsFeatureFactory__clinit()
-   return GraphicsFeatureFactory__sv_instance
+    GraphicsFeatureFactory__clinit()
+    return GraphicsFeatureFactory__sv_instance
    return 0
 end
 procedure GraphicsFeatureFactory__sset_instance(v)
-   GraphicsFeatureFactory__clinit()
-   GraphicsFeatureFactory__sv_instance := v
-   return v
+    GraphicsFeatureFactory__clinit()
+    GraphicsFeatureFactory__sv_instance := v
+    return v
    return 0
 end
 procedure GraphicsFeatureFactory__clinit()
-   if (GraphicsFeatureFactory__sinit ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__sinit := 1
-   Object__clinit()
-   GraphicsFeatureFactory__sv_instance := GraphicsFeatureFactory__new_0()
-   return 0
+    if (GraphicsFeatureFactory__sinit ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__sinit := 1
+    Object__clinit()
+    GraphicsFeatureFactory__sv_instance := GraphicsFeatureFactory__new_0()
+    return 0
    return 0
 end
 procedure GraphicsFeatureFactory__initFields(this)
-   GraphicsFeatureFactory__uset_NONE(this, GraphicsFeature__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_TRANSPARENT_IMAGE_CREATION(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_cb194f1e13f367ae))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_cf6d19cfe47817b6))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_IMAGE_ROTATION_ON_THE_FLY(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_74ec430750b1888e))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_IMAGE_TO_ARRAY_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_39c54161aac62875))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_SPRITE_QUARTER_ROTATION_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_46cfc167cf679334))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_SPRITE_FULL_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_ddc1ea6200d91587))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_VECTOR_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_3927e719689d30a5))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__uset_VECTOR_TO_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_289ae41cea11fd7d))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GraphicsFeatureFactory__uset_NONE(this, GraphicsFeature__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_TRANSPARENT_IMAGE_CREATION(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_cb194f1e13f367ae))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_cf6d19cfe47817b6))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_IMAGE_ROTATION_ON_THE_FLY(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_74ec430750b1888e))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_IMAGE_TO_ARRAY_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_39c54161aac62875))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_SPRITE_QUARTER_ROTATION_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_46cfc167cf679334))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_SPRITE_FULL_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_ddc1ea6200d91587))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_VECTOR_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_3927e719689d30a5))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__uset_VECTOR_TO_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_289ae41cea11fd7d))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GraphicsFeatureFactory__s_getInstance_0()
-   GraphicsFeatureFactory__clinit()
-   return GraphicsFeatureFactory__sget_instance()
-   return 0
+    GraphicsFeatureFactory__clinit()
+        return GraphicsFeatureFactory__sget_instance()
+    return 0
    return 0
 end
 procedure GraphicsFeatureFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GraphicsFeatureFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GraphicsFeatureFactory__initFields(this)
+    return 0
    return 0
 end
 procedure GraphicsFeatureFactory__new_0()
    local this
-   GraphicsFeatureFactory__clinit()
-   this := jnew(jcid_GraphicsFeatureFactory, jsize_GraphicsFeatureFactory)
-   GraphicsFeatureFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GraphicsFeatureFactory__clinit()
+    this := jnew(jcid_GraphicsFeatureFactory, jsize_GraphicsFeatureFactory)
+    GraphicsFeatureFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

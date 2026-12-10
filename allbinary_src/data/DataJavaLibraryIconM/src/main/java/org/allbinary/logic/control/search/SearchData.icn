@@ -18,334 +18,334 @@
 # jglobal SearchData__sinit 0
 # jglobal SearchData__sv_TOTAL_NUMBER_PAGES 0
 procedure SearchData__sget_TOTAL_NUMBER_PAGES()
-   SearchData__clinit()
-   return SearchData__sv_TOTAL_NUMBER_PAGES
+    SearchData__clinit()
+    return SearchData__sv_TOTAL_NUMBER_PAGES
    return 0
 end
 procedure SearchData__sset_TOTAL_NUMBER_PAGES(v)
-   SearchData__clinit()
-   SearchData__sv_TOTAL_NUMBER_PAGES := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_TOTAL_NUMBER_PAGES := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE 0
 procedure SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE()
-   SearchData__clinit()
-   return SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE
+    SearchData__clinit()
+    return SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE
    return 0
 end
 procedure SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(v)
-   SearchData__clinit()
-   SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_TOTAL_NUMBER_ITEMS 0
 procedure SearchData__sget_TOTAL_NUMBER_ITEMS()
-   SearchData__clinit()
-   return SearchData__sv_TOTAL_NUMBER_ITEMS
+    SearchData__clinit()
+    return SearchData__sv_TOTAL_NUMBER_ITEMS
    return 0
 end
 procedure SearchData__sset_TOTAL_NUMBER_ITEMS(v)
-   SearchData__clinit()
-   SearchData__sv_TOTAL_NUMBER_ITEMS := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_TOTAL_NUMBER_ITEMS := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_DEFAULT_PAGE_LENGTH 0
 procedure SearchData__sget_DEFAULT_PAGE_LENGTH()
-   SearchData__clinit()
-   return SearchData__sv_DEFAULT_PAGE_LENGTH
+    SearchData__clinit()
+    return SearchData__sv_DEFAULT_PAGE_LENGTH
    return 0
 end
 procedure SearchData__sset_DEFAULT_PAGE_LENGTH(v)
-   SearchData__clinit()
-   SearchData__sv_DEFAULT_PAGE_LENGTH := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_DEFAULT_PAGE_LENGTH := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_GENERATESTATICPAGES 0
 procedure SearchData__sget_GENERATESTATICPAGES()
-   SearchData__clinit()
-   return SearchData__sv_GENERATESTATICPAGES
+    SearchData__clinit()
+    return SearchData__sv_GENERATESTATICPAGES
    return 0
 end
 procedure SearchData__sset_GENERATESTATICPAGES(v)
-   SearchData__clinit()
-   SearchData__sv_GENERATESTATICPAGES := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_GENERATESTATICPAGES := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_SEARCHBYSUMMARY 0
 procedure SearchData__sget_SEARCHBYSUMMARY()
-   SearchData__clinit()
-   return SearchData__sv_SEARCHBYSUMMARY
+    SearchData__clinit()
+    return SearchData__sv_SEARCHBYSUMMARY
    return 0
 end
 procedure SearchData__sset_SEARCHBYSUMMARY(v)
-   SearchData__clinit()
-   SearchData__sv_SEARCHBYSUMMARY := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_SEARCHBYSUMMARY := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_SEARCHBYDESCRIPTION 0
 procedure SearchData__sget_SEARCHBYDESCRIPTION()
-   SearchData__clinit()
-   return SearchData__sv_SEARCHBYDESCRIPTION
+    SearchData__clinit()
+    return SearchData__sv_SEARCHBYDESCRIPTION
    return 0
 end
 procedure SearchData__sset_SEARCHBYDESCRIPTION(v)
-   SearchData__clinit()
-   SearchData__sv_SEARCHBYDESCRIPTION := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_SEARCHBYDESCRIPTION := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_SEARCHBYCATEGORY 0
 procedure SearchData__sget_SEARCHBYCATEGORY()
-   SearchData__clinit()
-   return SearchData__sv_SEARCHBYCATEGORY
+    SearchData__clinit()
+    return SearchData__sv_SEARCHBYCATEGORY
    return 0
 end
 procedure SearchData__sset_SEARCHBYCATEGORY(v)
-   SearchData__clinit()
-   SearchData__sv_SEARCHBYCATEGORY := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_SEARCHBYCATEGORY := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_SEARCHCATEGORIES 0
 procedure SearchData__sget_SEARCHCATEGORIES()
-   SearchData__clinit()
-   return SearchData__sv_SEARCHCATEGORIES
+    SearchData__clinit()
+    return SearchData__sv_SEARCHCATEGORIES
    return 0
 end
 procedure SearchData__sset_SEARCHCATEGORIES(v)
-   SearchData__clinit()
-   SearchData__sv_SEARCHCATEGORIES := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_SEARCHCATEGORIES := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_FILENAME 0
 procedure SearchData__sget_FILENAME()
-   SearchData__clinit()
-   return SearchData__sv_FILENAME
+    SearchData__clinit()
+    return SearchData__sv_FILENAME
    return 0
 end
 procedure SearchData__sset_FILENAME(v)
-   SearchData__clinit()
-   SearchData__sv_FILENAME := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_FILENAME := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_COLUMNNAME 0
 procedure SearchData__sget_COLUMNNAME()
-   SearchData__clinit()
-   return SearchData__sv_COLUMNNAME
+    SearchData__clinit()
+    return SearchData__sv_COLUMNNAME
    return 0
 end
 procedure SearchData__sset_COLUMNNAME(v)
-   SearchData__clinit()
-   SearchData__sv_COLUMNNAME := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_COLUMNNAME := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_COLUMNVALUE 0
 procedure SearchData__sget_COLUMNVALUE()
-   SearchData__clinit()
-   return SearchData__sv_COLUMNVALUE
+    SearchData__clinit()
+    return SearchData__sv_COLUMNVALUE
    return 0
 end
 procedure SearchData__sset_COLUMNVALUE(v)
-   SearchData__clinit()
-   SearchData__sv_COLUMNVALUE := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_COLUMNVALUE := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_PARAMS 0
 procedure SearchData__sget_PARAMS()
-   SearchData__clinit()
-   return SearchData__sv_PARAMS
+    SearchData__clinit()
+    return SearchData__sv_PARAMS
    return 0
 end
 procedure SearchData__sset_PARAMS(v)
-   SearchData__clinit()
-   SearchData__sv_PARAMS := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_PARAMS := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_LENGTH 0
 procedure SearchData__sget_LENGTH()
-   SearchData__clinit()
-   return SearchData__sv_LENGTH
+    SearchData__clinit()
+    return SearchData__sv_LENGTH
    return 0
 end
 procedure SearchData__sset_LENGTH(v)
-   SearchData__clinit()
-   SearchData__sv_LENGTH := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_LENGTH := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_ORDER 0
 procedure SearchData__sget_ORDER()
-   SearchData__clinit()
-   return SearchData__sv_ORDER
+    SearchData__clinit()
+    return SearchData__sv_ORDER
    return 0
 end
 procedure SearchData__sset_ORDER(v)
-   SearchData__clinit()
-   SearchData__sv_ORDER := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_ORDER := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_PAGE 0
 procedure SearchData__sget_PAGE()
-   SearchData__clinit()
-   return SearchData__sv_PAGE
+    SearchData__clinit()
+    return SearchData__sv_PAGE
    return 0
 end
 procedure SearchData__sset_PAGE(v)
-   SearchData__clinit()
-   SearchData__sv_PAGE := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_PAGE := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_FIELDS 0
 procedure SearchData__sget_FIELDS()
-   SearchData__clinit()
-   return SearchData__sv_FIELDS
+    SearchData__clinit()
+    return SearchData__sv_FIELDS
    return 0
 end
 procedure SearchData__sset_FIELDS(v)
-   SearchData__clinit()
-   SearchData__sv_FIELDS := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_FIELDS := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_FIELD 0
 procedure SearchData__sget_FIELD()
-   SearchData__clinit()
-   return SearchData__sv_FIELD
+    SearchData__clinit()
+    return SearchData__sv_FIELD
    return 0
 end
 procedure SearchData__sset_FIELD(v)
-   SearchData__clinit()
-   SearchData__sv_FIELD := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_FIELD := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_SORTBY 0
 procedure SearchData__sget_SORTBY()
-   SearchData__clinit()
-   return SearchData__sv_SORTBY
+    SearchData__clinit()
+    return SearchData__sv_SORTBY
    return 0
 end
 procedure SearchData__sset_SORTBY(v)
-   SearchData__clinit()
-   SearchData__sv_SORTBY := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_SORTBY := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_TYPE 0
 procedure SearchData__sget_TYPE()
-   SearchData__clinit()
-   return SearchData__sv_TYPE
+    SearchData__clinit()
+    return SearchData__sv_TYPE
    return 0
 end
 procedure SearchData__sset_TYPE(v)
-   SearchData__clinit()
-   SearchData__sv_TYPE := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_TYPE := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_PAGE_INFO 0
 procedure SearchData__sget_PAGE_INFO()
-   SearchData__clinit()
-   return SearchData__sv_PAGE_INFO
+    SearchData__clinit()
+    return SearchData__sv_PAGE_INFO
    return 0
 end
 procedure SearchData__sset_PAGE_INFO(v)
-   SearchData__clinit()
-   SearchData__sv_PAGE_INFO := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_PAGE_INFO := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_SEARCH 0
 procedure SearchData__sget_SEARCH()
-   SearchData__clinit()
-   return SearchData__sv_SEARCH
+    SearchData__clinit()
+    return SearchData__sv_SEARCH
    return 0
 end
 procedure SearchData__sset_SEARCH(v)
-   SearchData__clinit()
-   SearchData__sv_SEARCH := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_SEARCH := v
+    return v
    return 0
 end
 # jglobal SearchData__sv_MAKEPUBLIC 0
 procedure SearchData__sget_MAKEPUBLIC()
-   SearchData__clinit()
-   return SearchData__sv_MAKEPUBLIC
+    SearchData__clinit()
+    return SearchData__sv_MAKEPUBLIC
    return 0
 end
 procedure SearchData__sset_MAKEPUBLIC(v)
-   SearchData__clinit()
-   SearchData__sv_MAKEPUBLIC := v
-   return v
+    SearchData__clinit()
+    SearchData__sv_MAKEPUBLIC := v
+    return v
    return 0
 end
 procedure SearchData__clinit()
-   if (SearchData__sinit ~= 0) then {
-      return 0
-   }
-   SearchData__sinit := 1
-   Object__clinit()
-   SearchData__sv_TOTAL_NUMBER_PAGES := jr_str(jr_lit(jls_8ad756b98c18fb3c))
-   SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE := jr_str(jr_lit(jls_c81395ae16aa1bbb))
-   SearchData__sv_TOTAL_NUMBER_ITEMS := jr_str(jr_lit(jls_771328f994d914ea))
-   SearchData__sv_DEFAULT_PAGE_LENGTH := 10
-   SearchData__sv_GENERATESTATICPAGES := jr_str(jr_lit(jls_9aef9aad674727e5))
-   SearchData__sv_SEARCHBYSUMMARY := jr_str(jr_lit(jls_286aa969a522d3fd))
-   SearchData__sv_SEARCHBYDESCRIPTION := jr_str(jr_lit(jls_15940a3c94008cd8))
-   SearchData__sv_SEARCHBYCATEGORY := jr_str(jr_lit(jls_9d08a41ac5f218c8))
-   SearchData__sv_SEARCHCATEGORIES := jr_str(jr_lit(jls_f59f987078c14d2e))
-   SearchData__sv_FILENAME := jr_str(jr_lit(jls_9b9c6538f4df14c7))
-   SearchData__sv_COLUMNNAME := jr_str(jr_lit(jls_a80fe8bb9d5d48de))
-   SearchData__sv_COLUMNVALUE := jr_str(jr_lit(jls_c9e3d16db257bc17))
-   SearchData__sv_PARAMS := jr_str(jr_lit(jls_beeea2133eb0b30d))
-   SearchData__sv_LENGTH := jr_str(jr_lit(jls_407e6471c3b3d2c1))
-   SearchData__sv_ORDER := jr_str(jr_lit(jls_b4d2af19a6a4d890))
-   SearchData__sv_PAGE := jr_str(jr_lit(jls_e8431ece2ce21a09))
-   SearchData__sv_FIELDS := jr_str(jr_lit(jls_269833bade13d005))
-   SearchData__sv_FIELD := jr_str(jr_lit(jls_f3d9c34418784d69))
-   SearchData__sv_SORTBY := jr_str(jr_lit(jls_22f3fbbe0d43040e))
-   SearchData__sv_TYPE := jr_str(jr_lit(jls_b0cb0c5d3f3fce3c))
-   SearchData__sv_PAGE_INFO := jr_str(jr_lit(jls_0a0ec4f3246a0f56))
-   SearchData__sv_SEARCH := jr_str(jr_lit(jls_f2ca50c98471ebfb))
-   SearchData__sv_MAKEPUBLIC := jr_str(jr_lit(jls_62de602bf6a77898))
-   return 0
+    if (SearchData__sinit ~= 0) then {
+        return 0
+    }
+    SearchData__sinit := 1
+    Object__clinit()
+    SearchData__sv_TOTAL_NUMBER_PAGES := jr_str(jr_lit(jls_8ad756b98c18fb3c))
+    SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE := jr_str(jr_lit(jls_c81395ae16aa1bbb))
+    SearchData__sv_TOTAL_NUMBER_ITEMS := jr_str(jr_lit(jls_771328f994d914ea))
+    SearchData__sv_DEFAULT_PAGE_LENGTH := 10
+    SearchData__sv_GENERATESTATICPAGES := jr_str(jr_lit(jls_9aef9aad674727e5))
+    SearchData__sv_SEARCHBYSUMMARY := jr_str(jr_lit(jls_286aa969a522d3fd))
+    SearchData__sv_SEARCHBYDESCRIPTION := jr_str(jr_lit(jls_15940a3c94008cd8))
+    SearchData__sv_SEARCHBYCATEGORY := jr_str(jr_lit(jls_9d08a41ac5f218c8))
+    SearchData__sv_SEARCHCATEGORIES := jr_str(jr_lit(jls_f59f987078c14d2e))
+    SearchData__sv_FILENAME := jr_str(jr_lit(jls_9b9c6538f4df14c7))
+    SearchData__sv_COLUMNNAME := jr_str(jr_lit(jls_a80fe8bb9d5d48de))
+    SearchData__sv_COLUMNVALUE := jr_str(jr_lit(jls_c9e3d16db257bc17))
+    SearchData__sv_PARAMS := jr_str(jr_lit(jls_beeea2133eb0b30d))
+    SearchData__sv_LENGTH := jr_str(jr_lit(jls_407e6471c3b3d2c1))
+    SearchData__sv_ORDER := jr_str(jr_lit(jls_b4d2af19a6a4d890))
+    SearchData__sv_PAGE := jr_str(jr_lit(jls_e8431ece2ce21a09))
+    SearchData__sv_FIELDS := jr_str(jr_lit(jls_269833bade13d005))
+    SearchData__sv_FIELD := jr_str(jr_lit(jls_f3d9c34418784d69))
+    SearchData__sv_SORTBY := jr_str(jr_lit(jls_22f3fbbe0d43040e))
+    SearchData__sv_TYPE := jr_str(jr_lit(jls_b0cb0c5d3f3fce3c))
+    SearchData__sv_PAGE_INFO := jr_str(jr_lit(jls_0a0ec4f3246a0f56))
+    SearchData__sv_SEARCH := jr_str(jr_lit(jls_f2ca50c98471ebfb))
+    SearchData__sv_MAKEPUBLIC := jr_str(jr_lit(jls_62de602bf6a77898))
+    return 0
    return 0
 end
 procedure SearchData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure SearchData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SearchData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SearchData__initFields(this)
+    return 0
    return 0
 end
 procedure SearchData__new_0()
    local this
-   SearchData__clinit()
-   this := jnew(jcid_SearchData, jsize_SearchData)
-   SearchData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    SearchData__clinit()
+    this := jnew(jcid_SearchData, jsize_SearchData)
+    SearchData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

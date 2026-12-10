@@ -38,11 +38,11 @@
 # jabstract InputRobotInterface mouseMoveToTarget_3
 # jglobal InputRobotInterface__sinit 0
 procedure InputRobotInterface__clinit()
-   if (InputRobotInterface__sinit ~= 0) then {
-      return 0
-   }
-   InputRobotInterface__sinit := 1
-   return 0
+    if (InputRobotInterface__sinit ~= 0) then {
+        return 0
+    }
+    InputRobotInterface__sinit := 1
+    return 0
    return 0
 end
 

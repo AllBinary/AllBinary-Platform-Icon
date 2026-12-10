@@ -18,69 +18,69 @@
 # jglobal BasicGroupItemsRequestHelperFactory__sinit 0
 # jglobal BasicGroupItemsRequestHelperFactory__sv_CLASSNAME 0
 procedure BasicGroupItemsRequestHelperFactory__sget_CLASSNAME()
-   BasicGroupItemsRequestHelperFactory__clinit()
-   return BasicGroupItemsRequestHelperFactory__sv_CLASSNAME
+    BasicGroupItemsRequestHelperFactory__clinit()
+    return BasicGroupItemsRequestHelperFactory__sv_CLASSNAME
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__sset_CLASSNAME(v)
-   BasicGroupItemsRequestHelperFactory__clinit()
-   BasicGroupItemsRequestHelperFactory__sv_CLASSNAME := v
-   return v
+    BasicGroupItemsRequestHelperFactory__clinit()
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME := v
+    return v
    return 0
 end
 # jglobal BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME 0
 procedure BasicGroupItemsRequestHelperFactory__sget_FACTORYNAME()
-   BasicGroupItemsRequestHelperFactory__clinit()
-   return BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME
+    BasicGroupItemsRequestHelperFactory__clinit()
+    return BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__sset_FACTORYNAME(v)
-   BasicGroupItemsRequestHelperFactory__clinit()
-   BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME := v
-   return v
+    BasicGroupItemsRequestHelperFactory__clinit()
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME := v
+    return v
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__clinit()
-   if (BasicGroupItemsRequestHelperFactory__sinit ~= 0) then {
-      return 0
-   }
-   BasicGroupItemsRequestHelperFactory__sinit := 1
-   Object__clinit()
-   BasicGroupItemsRequestHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_9faf6192c80d9d9a))
-   BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_0333f1d57b99e788))
-   return 0
+    if (BasicGroupItemsRequestHelperFactory__sinit ~= 0) then {
+        return 0
+    }
+    BasicGroupItemsRequestHelperFactory__sinit := 1
+    Object__clinit()
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_9faf6192c80d9d9a))
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_0333f1d57b99e788))
+    return 0
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupItemsRequestHelperFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupItemsRequestHelperFactory__initFields(this)
+    return 0
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__new_0()
    local this
-   BasicGroupItemsRequestHelperFactory__clinit()
-   this := jnew(jcid_BasicGroupItemsRequestHelperFactory, jsize_BasicGroupItemsRequestHelperFactory)
-   BasicGroupItemsRequestHelperFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    BasicGroupItemsRequestHelperFactory__clinit()
+    this := jnew(jcid_BasicGroupItemsRequestHelperFactory, jsize_BasicGroupItemsRequestHelperFactory)
+    BasicGroupItemsRequestHelperFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure BasicGroupItemsRequestHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
    local l_hashMap, l_pageContext
-   l_hashMap := p_hashMap
-   l_pageContext := p_pageContext
-   return HelperFactory__s_getInstance_4__hSSOO(BasicGroupItemsRequestHelperFactory__uget_FACTORYNAME(this), BasicGroupItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
-   return 0
+    l_hashMap := p_hashMap
+    l_pageContext := p_pageContext
+        return HelperFactory__s_getInstance_4__hSSOO(BasicGroupItemsRequestHelperFactory__uget_FACTORYNAME(this), BasicGroupItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

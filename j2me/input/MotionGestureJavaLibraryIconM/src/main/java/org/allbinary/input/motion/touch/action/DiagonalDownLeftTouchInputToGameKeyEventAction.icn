@@ -18,60 +18,60 @@
 # jglobal DiagonalDownLeftTouchInputToGameKeyEventAction__sinit 0
 # jglobal DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance 0
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance()
-   DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
-   return DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
+    return DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance
    return 0
 end
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(v)
-   DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
-   DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance := v
-   return v
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance := v
+    return v
    return 0
 end
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
-   if (DiagonalDownLeftTouchInputToGameKeyEventAction__sinit ~= 0) then {
-      return 0
-   }
-   DiagonalDownLeftTouchInputToGameKeyEventAction__sinit := 1
-   GameKeyCompleteMotionGestureInputEvent__clinit()
-   DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-   return 0
+    if (DiagonalDownLeftTouchInputToGameKeyEventAction__sinit ~= 0) then {
+        return 0
+    }
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sinit := 1
+    GameKeyCompleteMotionGestureInputEvent__clinit()
+    DiagonalDownLeftTouchInputToGameKeyEventAction__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
    return 0
 end
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0()
-   DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
-   if (DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
-      DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalDownLeftTouchInputToGameKeyEventAction__new_0())
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance()
-   return 0
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
+        if (DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
+            DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalDownLeftTouchInputToGameKeyEventAction__new_0())
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        return DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance()
+    return 0
    return 0
 end
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__init_0(this)
-   GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit(jls_b001f2e705f85d0f)), jgetf_DIAGONAL_DOWN_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this)
-   return 0
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit(jls_b001f2e705f85d0f)), jgetf_DIAGONAL_DOWN_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this)
+    return 0
    return 0
 end
 procedure DiagonalDownLeftTouchInputToGameKeyEventAction__new_0()
    local this
-   DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
-   this := jnew(jcid_DiagonalDownLeftTouchInputToGameKeyEventAction, jsize_DiagonalDownLeftTouchInputToGameKeyEventAction)
-   DiagonalDownLeftTouchInputToGameKeyEventAction__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
+    this := jnew(jcid_DiagonalDownLeftTouchInputToGameKeyEventAction, jsize_DiagonalDownLeftTouchInputToGameKeyEventAction)
+    DiagonalDownLeftTouchInputToGameKeyEventAction__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

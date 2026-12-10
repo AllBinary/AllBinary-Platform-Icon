@@ -17,11 +17,11 @@
 # jinterface PickupableInterface
 # jglobal PickupableInterface__sinit 0
 procedure PickupableInterface__clinit()
-   if (PickupableInterface__sinit ~= 0) then {
-      return 0
-   }
-   PickupableInterface__sinit := 1
-   return 0
+    if (PickupableInterface__sinit ~= 0) then {
+        return 0
+    }
+    PickupableInterface__sinit := 1
+    return 0
    return 0
 end
 

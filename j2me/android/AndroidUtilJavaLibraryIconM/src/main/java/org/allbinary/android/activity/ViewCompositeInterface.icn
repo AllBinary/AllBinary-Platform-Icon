@@ -20,11 +20,11 @@
 # jabstract ViewCompositeInterface runOnUiThread_1
 # jglobal ViewCompositeInterface__sinit 0
 procedure ViewCompositeInterface__clinit()
-   if (ViewCompositeInterface__sinit ~= 0) then {
-      return 0
-   }
-   ViewCompositeInterface__sinit := 1
-   return 0
+    if (ViewCompositeInterface__sinit ~= 0) then {
+        return 0
+    }
+    ViewCompositeInterface__sinit := 1
+    return 0
    return 0
 end
 

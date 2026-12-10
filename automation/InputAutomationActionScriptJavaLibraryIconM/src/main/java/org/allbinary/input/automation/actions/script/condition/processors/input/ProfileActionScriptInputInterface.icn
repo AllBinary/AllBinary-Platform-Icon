@@ -21,11 +21,11 @@
 # jabstract ProfileActionScriptInputInterface setTime_1
 # jglobal ProfileActionScriptInputInterface__sinit 0
 procedure ProfileActionScriptInputInterface__clinit()
-   if (ProfileActionScriptInputInterface__sinit ~= 0) then {
-      return 0
-   }
-   ProfileActionScriptInputInterface__sinit := 1
-   return 0
+    if (ProfileActionScriptInputInterface__sinit ~= 0) then {
+        return 0
+    }
+    ProfileActionScriptInputInterface__sinit := 1
+    return 0
    return 0
 end
 

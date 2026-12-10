@@ -29,11 +29,11 @@
 # jabstract TransformInfoObjectConfigInterface toString_0
 # jglobal TransformInfoObjectConfigInterface__sinit 0
 procedure TransformInfoObjectConfigInterface__clinit()
-   if (TransformInfoObjectConfigInterface__sinit ~= 0) then {
-      return 0
-   }
-   TransformInfoObjectConfigInterface__sinit := 1
-   return 0
+    if (TransformInfoObjectConfigInterface__sinit ~= 0) then {
+        return 0
+    }
+    TransformInfoObjectConfigInterface__sinit := 1
+    return 0
    return 0
 end
 

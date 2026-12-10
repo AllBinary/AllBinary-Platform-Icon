@@ -18,53 +18,53 @@
 # jglobal RemoteErrorHighScoresSingletonFactory__sinit 0
 # jglobal RemoteErrorHighScoresSingletonFactory__sv_SINGLETON 0
 procedure RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
-   RemoteErrorHighScoresSingletonFactory__clinit()
-   return RemoteErrorHighScoresSingletonFactory__sv_SINGLETON
+    RemoteErrorHighScoresSingletonFactory__clinit()
+    return RemoteErrorHighScoresSingletonFactory__sv_SINGLETON
    return 0
 end
 procedure RemoteErrorHighScoresSingletonFactory__sset_SINGLETON(v)
-   RemoteErrorHighScoresSingletonFactory__clinit()
-   RemoteErrorHighScoresSingletonFactory__sv_SINGLETON := v
-   return v
+    RemoteErrorHighScoresSingletonFactory__clinit()
+    RemoteErrorHighScoresSingletonFactory__sv_SINGLETON := v
+    return v
    return 0
 end
 procedure RemoteErrorHighScoresSingletonFactory__clinit()
-   if (RemoteErrorHighScoresSingletonFactory__sinit ~= 0) then {
-      return 0
-   }
-   RemoteErrorHighScoresSingletonFactory__sinit := 1
-   Object__clinit()
-   RemoteErrorHighScoresSingletonFactory__sv_SINGLETON := HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_c37edea184794ec7)), jgetf_PERIODS(CommonStrings__s_getInstance_0()))
-   return 0
+    if (RemoteErrorHighScoresSingletonFactory__sinit ~= 0) then {
+        return 0
+    }
+    RemoteErrorHighScoresSingletonFactory__sinit := 1
+    Object__clinit()
+    RemoteErrorHighScoresSingletonFactory__sv_SINGLETON := HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_c37edea184794ec7)), jgetf_PERIODS(CommonStrings__s_getInstance_0()))
+    return 0
    return 0
 end
 procedure RemoteErrorHighScoresSingletonFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure RemoteErrorHighScoresSingletonFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return RemoteErrorHighScoresSingletonFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return RemoteErrorHighScoresSingletonFactory__initFields(this)
    return 0
 end
 procedure RemoteErrorHighScoresSingletonFactory__new_0()
    local this
-   RemoteErrorHighScoresSingletonFactory__clinit()
-   this := jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory)
-   RemoteErrorHighScoresSingletonFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    RemoteErrorHighScoresSingletonFactory__clinit()
+    this := jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory)
+    RemoteErrorHighScoresSingletonFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure RemoteErrorHighScoresSingletonFactory__s_getInstance_0()
-   RemoteErrorHighScoresSingletonFactory__clinit()
-   return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
-   return 0
+    RemoteErrorHighScoresSingletonFactory__clinit()
+        return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

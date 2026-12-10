@@ -19,78 +19,78 @@
 # jglobal CharacterSetData__sinit 0
 # jglobal CharacterSetData__sv_instance 0
 procedure CharacterSetData__sget_instance()
-   CharacterSetData__clinit()
-   return CharacterSetData__sv_instance
+    CharacterSetData__clinit()
+    return CharacterSetData__sv_instance
    return 0
 end
 procedure CharacterSetData__sset_instance(v)
-   CharacterSetData__clinit()
-   CharacterSetData__sv_instance := v
-   return v
+    CharacterSetData__clinit()
+    CharacterSetData__sv_instance := v
+    return v
    return 0
 end
 procedure CharacterSetData__clinit()
-   if (CharacterSetData__sinit ~= 0) then {
-      return 0
-   }
-   CharacterSetData__sinit := 1
-   Object__clinit()
-   CharacterSetData__sv_instance := CharacterSetData__new_0()
-   return 0
+    if (CharacterSetData__sinit ~= 0) then {
+        return 0
+    }
+    CharacterSetData__sinit := 1
+    Object__clinit()
+    CharacterSetData__sv_instance := CharacterSetData__new_0()
+    return 0
    return 0
 end
 procedure CharacterSetData__initFields(this)
-   CharacterSetData__uset_US_ASCII(this, jr_str(jr_lit(jls_ea45c195df3a4ad9)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSetData__uset_ISO_8859_1(this, jr_str(jr_lit(jls_d73b78b716ef63ad)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSetData__uset_UTF_8(this, jr_str(jr_lit(jls_cc216f19d82301d5)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSetData__uset_UTF_16(this, jr_str(jr_lit(jls_f91ccaffcd6edebd)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSetData__uset_UTF_16BE(this, jr_str(jr_lit(jls_97b1f7d1499e1783)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSetData__uset_UTF_16LE(this, jr_str(jr_lit(jls_f936681b2f5a5d6e)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    CharacterSetData__uset_US_ASCII(this, jr_str(jr_lit(jls_ea45c195df3a4ad9)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSetData__uset_ISO_8859_1(this, jr_str(jr_lit(jls_d73b78b716ef63ad)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSetData__uset_UTF_8(this, jr_str(jr_lit(jls_cc216f19d82301d5)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSetData__uset_UTF_16(this, jr_str(jr_lit(jls_f91ccaffcd6edebd)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSetData__uset_UTF_16BE(this, jr_str(jr_lit(jls_97b1f7d1499e1783)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSetData__uset_UTF_16LE(this, jr_str(jr_lit(jls_f936681b2f5a5d6e)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure CharacterSetData__s_getInstance_0()
-   CharacterSetData__clinit()
-   return CharacterSetData__sget_instance()
-   return 0
+    CharacterSetData__clinit()
+        return CharacterSetData__sget_instance()
+    return 0
    return 0
 end
 procedure CharacterSetData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CharacterSetData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CharacterSetData__initFields(this)
+    return 0
    return 0
 end
 procedure CharacterSetData__new_0()
    local this
-   CharacterSetData__clinit()
-   this := jnew(jcid_CharacterSetData, jsize_CharacterSetData)
-   CharacterSetData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    CharacterSetData__clinit()
+    this := jnew(jcid_CharacterSetData, jsize_CharacterSetData)
+    CharacterSetData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

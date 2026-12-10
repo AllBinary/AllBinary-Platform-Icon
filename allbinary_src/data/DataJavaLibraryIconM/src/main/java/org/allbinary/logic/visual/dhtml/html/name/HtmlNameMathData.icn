@@ -19,74 +19,74 @@
 # jglobal HtmlNameMathData__sinit 0
 # jglobal HtmlNameMathData__sv_instance 0
 procedure HtmlNameMathData__sget_instance()
-   HtmlNameMathData__clinit()
-   return HtmlNameMathData__sv_instance
+    HtmlNameMathData__clinit()
+    return HtmlNameMathData__sv_instance
    return 0
 end
 procedure HtmlNameMathData__sset_instance(v)
-   HtmlNameMathData__clinit()
-   HtmlNameMathData__sv_instance := v
-   return v
+    HtmlNameMathData__clinit()
+    HtmlNameMathData__sv_instance := v
+    return v
    return 0
 end
 procedure HtmlNameMathData__clinit()
-   if (HtmlNameMathData__sinit ~= 0) then {
-      return 0
-   }
-   HtmlNameMathData__sinit := 1
-   Object__clinit()
-   HtmlNameMathData__sv_instance := HtmlNameMathData__new_0()
-   return 0
+    if (HtmlNameMathData__sinit ~= 0) then {
+        return 0
+    }
+    HtmlNameMathData__sinit := 1
+    Object__clinit()
+    HtmlNameMathData__sv_instance := HtmlNameMathData__new_0()
+    return 0
    return 0
 end
 procedure HtmlNameMathData__initFields(this)
-   HtmlNameMathData__uset_EQUALS(this, jr_str(jr_lit(jls_c250a4953cde249b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlNameMathData__uset_PLUS(this, jr_str(jr_lit(jls_7ed3e1086990e7bf)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlNameMathData__uset_MINUS(this, jr_str(jr_lit(jls_daee3c84fa216c96)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlNameMathData__uset_DIVIDE(this, jr_str(jr_lit(jls_39b871432a11f781)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlNameMathData__uset_MULTIPLY(this, jr_str(jr_lit(jls_c47ecf2fdb6db311)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    HtmlNameMathData__uset_EQUALS(this, jr_str(jr_lit(jls_c250a4953cde249b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlNameMathData__uset_PLUS(this, jr_str(jr_lit(jls_7ed3e1086990e7bf)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlNameMathData__uset_MINUS(this, jr_str(jr_lit(jls_daee3c84fa216c96)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlNameMathData__uset_DIVIDE(this, jr_str(jr_lit(jls_39b871432a11f781)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlNameMathData__uset_MULTIPLY(this, jr_str(jr_lit(jls_c47ecf2fdb6db311)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure HtmlNameMathData__s_getInstance_0()
-   HtmlNameMathData__clinit()
-   return HtmlNameMathData__sget_instance()
-   return 0
+    HtmlNameMathData__clinit()
+        return HtmlNameMathData__sget_instance()
+    return 0
    return 0
 end
 procedure HtmlNameMathData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlNameMathData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlNameMathData__initFields(this)
+    return 0
    return 0
 end
 procedure HtmlNameMathData__new_0()
    local this
-   HtmlNameMathData__clinit()
-   this := jnew(jcid_HtmlNameMathData, jsize_HtmlNameMathData)
-   HtmlNameMathData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    HtmlNameMathData__clinit()
+    this := jnew(jcid_HtmlNameMathData, jsize_HtmlNameMathData)
+    HtmlNameMathData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

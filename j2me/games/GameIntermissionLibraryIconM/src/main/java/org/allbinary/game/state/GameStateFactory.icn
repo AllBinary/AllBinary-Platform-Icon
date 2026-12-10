@@ -19,87 +19,87 @@
 # jglobal GameStateFactory__sinit 0
 # jglobal GameStateFactory__sv_instance 0
 procedure GameStateFactory__sget_instance()
-   GameStateFactory__clinit()
-   return GameStateFactory__sv_instance
+    GameStateFactory__clinit()
+    return GameStateFactory__sv_instance
    return 0
 end
 procedure GameStateFactory__sset_instance(v)
-   GameStateFactory__clinit()
-   GameStateFactory__sv_instance := v
-   return v
+    GameStateFactory__clinit()
+    GameStateFactory__sv_instance := v
+    return v
    return 0
 end
 procedure GameStateFactory__clinit()
-   if (GameStateFactory__sinit ~= 0) then {
-      return 0
-   }
-   GameStateFactory__sinit := 1
-   Object__clinit()
-   GameStateFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-   return 0
+    if (GameStateFactory__sinit ~= 0) then {
+        return 0
+    }
+    GameStateFactory__sinit := 1
+    Object__clinit()
+    GameStateFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
    return 0
 end
 procedure GameStateFactory__initFields(this)
-   GameStateFactory__uset_index(this, 0)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_d38c5aa58a5392d9))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_c905917f117bbe08))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_cfcc69bc5f319d46))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_8f99f35dbbf886b9))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GameStateFactory__uset_index(this, 0)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStateFactory__uset_NO_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_d38c5aa58a5392d9))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStateFactory__uset_PLAYING_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_c905917f117bbe08))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStateFactory__uset_SHOW_END_RESULT_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_cfcc69bc5f319d46))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStateFactory__uset_SHOW_HIGH_SCORE_GAME_STATE(this, jm_createGameState_1__hS(this, jr_str(jr_lit(jls_8f99f35dbbf886b9))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GameStateFactory__s_getInstance_0()
-   GameStateFactory__clinit()
-   if (GameStateFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
-      GameStateFactory__sset_instance(GameStateFactory__new_0())
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return GameStateFactory__sget_instance()
-   return 0
+    GameStateFactory__clinit()
+        if (GameStateFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
+            GameStateFactory__sset_instance(GameStateFactory__new_0())
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        return GameStateFactory__sget_instance()
+    return 0
    return 0
 end
 procedure GameStateFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStateFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStateFactory__initFields(this)
+    return 0
    return 0
 end
 procedure GameStateFactory__new_0()
    local this
-   GameStateFactory__clinit()
-   this := jnew(jcid_GameStateFactory, jsize_GameStateFactory)
-   GameStateFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GameStateFactory__clinit()
+    this := jnew(jcid_GameStateFactory, jsize_GameStateFactory)
+    GameStateFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure GameStateFactory__m_createGameState_1__pS(this, p_name)
    local l_name
-   l_name := p_name
-   return GameState__new_2(l_name, ji((GameStateFactory__uset_index(this, ji((GameStateFactory__uget_index(this) + 1))) - 1)))
-   return 0
+    l_name := p_name
+        return GameState__new_2(l_name, ji((GameStateFactory__uset_index(this, ji((GameStateFactory__uget_index(this) + 1))) - 1)))
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

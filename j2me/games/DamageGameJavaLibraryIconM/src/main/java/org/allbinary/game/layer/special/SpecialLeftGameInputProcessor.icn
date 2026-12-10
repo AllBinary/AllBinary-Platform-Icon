@@ -17,49 +17,49 @@
 # jclass SpecialLeftGameInputProcessor extends SpecialGameInputProcessor
 # jglobal SpecialLeftGameInputProcessor__sinit 0
 procedure SpecialLeftGameInputProcessor__clinit()
-   if (SpecialLeftGameInputProcessor__sinit ~= 0) then {
-      return 0
-   }
-   SpecialLeftGameInputProcessor__sinit := 1
-   SpecialGameInputProcessor__clinit()
-   return 0
+    if (SpecialLeftGameInputProcessor__sinit ~= 0) then {
+        return 0
+    }
+    SpecialLeftGameInputProcessor__sinit := 1
+    SpecialGameInputProcessor__clinit()
+    return 0
    return 0
 end
 procedure SpecialLeftGameInputProcessor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure SpecialLeftGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
    local l_collidableDestroyableDamageableLayer
-   l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
-   SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SpecialLeftGameInputProcessor__initFields(this)
-   return 0
+    l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
+        SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        SpecialLeftGameInputProcessor__initFields(this)
+    return 0
    return 0
 end
 procedure SpecialLeftGameInputProcessor__new_1(p_collidableDestroyableDamageableLayer)
    local this
-   SpecialLeftGameInputProcessor__clinit()
-   this := jnew(jcid_SpecialLeftGameInputProcessor, jsize_SpecialLeftGameInputProcessor)
-   SpecialLeftGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    SpecialLeftGameInputProcessor__clinit()
+    this := jnew(jcid_SpecialLeftGameInputProcessor, jsize_SpecialLeftGameInputProcessor)
+    SpecialLeftGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure SpecialLeftGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
    local l_allbinaryLayerManager, l_gameKeyEvent
-   l_allbinaryLayerManager := p_allbinaryLayerManager
-   l_gameKeyEvent := p_gameKeyEvent
-   jm_left_0(SpecialLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_allbinaryLayerManager := p_allbinaryLayerManager
+    l_gameKeyEvent := p_gameKeyEvent
+        jm_left_0(SpecialLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 

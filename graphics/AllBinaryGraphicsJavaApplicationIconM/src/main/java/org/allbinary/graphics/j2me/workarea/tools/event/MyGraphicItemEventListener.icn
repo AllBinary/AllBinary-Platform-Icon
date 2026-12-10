@@ -22,11 +22,11 @@
 # jabstract MyGraphicItemEventListener deselect_1
 # jglobal MyGraphicItemEventListener__sinit 0
 procedure MyGraphicItemEventListener__clinit()
-   if (MyGraphicItemEventListener__sinit ~= 0) then {
-      return 0
-   }
-   MyGraphicItemEventListener__sinit := 1
-   return 0
+    if (MyGraphicItemEventListener__sinit ~= 0) then {
+        return 0
+    }
+    MyGraphicItemEventListener__sinit := 1
+    return 0
    return 0
 end
 

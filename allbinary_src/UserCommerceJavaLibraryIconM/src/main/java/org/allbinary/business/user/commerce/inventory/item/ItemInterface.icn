@@ -76,11 +76,11 @@
 # jabstract ItemInterface getTotal_0
 # jglobal ItemInterface__sinit 0
 procedure ItemInterface__clinit()
-   if (ItemInterface__sinit ~= 0) then {
-      return 0
-   }
-   ItemInterface__sinit := 1
-   return 0
+    if (ItemInterface__sinit ~= 0) then {
+        return 0
+    }
+    ItemInterface__sinit := 1
+    return 0
    return 0
 end
 

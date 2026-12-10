@@ -17,59 +17,59 @@
 # jclass SimultaneousCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
 # jglobal SimultaneousCompoundRotationAnimationInterfaceFactory__sinit 0
 procedure SimultaneousCompoundRotationAnimationInterfaceFactory__clinit()
-   if (SimultaneousCompoundRotationAnimationInterfaceFactory__sinit ~= 0) then {
-      return 0
-   }
-   SimultaneousCompoundRotationAnimationInterfaceFactory__sinit := 1
-   CompoundAnimationInterfaceFactory__clinit()
-   return 0
+    if (SimultaneousCompoundRotationAnimationInterfaceFactory__sinit ~= 0) then {
+        return 0
+    }
+    SimultaneousCompoundRotationAnimationInterfaceFactory__sinit := 1
+    CompoundAnimationInterfaceFactory__clinit()
+    return 0
    return 0
 end
 procedure SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory)
    local l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory
-   l_basicAnimationInterfaceFactoryInterfaceArray := p_basicAnimationInterfaceFactoryInterfaceArray
-   l_animationBehaviorFactory := p_animationBehaviorFactory
-   CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this)
-   if (l_animationBehaviorFactory = AnimationBehaviorFactory__s_getInstance_0()) then {
-      ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_1fe83860bc76887c)), this)
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return 0
+    l_basicAnimationInterfaceFactoryInterfaceArray := p_basicAnimationInterfaceFactoryInterfaceArray
+    l_animationBehaviorFactory := p_animationBehaviorFactory
+        CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this)
+        if (l_animationBehaviorFactory = AnimationBehaviorFactory__s_getInstance_0()) then {
+            ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_1fe83860bc76887c)), this)
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+    return 0
    return 0
 end
 procedure SimultaneousCompoundRotationAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory)
    local this
-   SimultaneousCompoundRotationAnimationInterfaceFactory__clinit()
-   this := jnew(jcid_SimultaneousCompoundRotationAnimationInterfaceFactory, jsize_SimultaneousCompoundRotationAnimationInterfaceFactory)
-   SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    SimultaneousCompoundRotationAnimationInterfaceFactory__clinit()
+    this := jnew(jcid_SimultaneousCompoundRotationAnimationInterfaceFactory, jsize_SimultaneousCompoundRotationAnimationInterfaceFactory)
+    SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this, p_size)
    local l_size
-   l_size := p_size
-   return jr_newArray(l_size)
-   return 0
+    l_size := p_size
+        return jr_newArray(l_size)
+    return 0
    return 0
 end
 procedure SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray)
    local l_animationInterfaceArray
-   l_animationInterfaceArray := p_animationInterfaceArray
-   return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
-   return 0
+    l_animationInterfaceArray := p_animationInterfaceArray
+        return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

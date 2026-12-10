@@ -19,101 +19,101 @@
 # jglobal CommonStateStrings__sinit 0
 # jglobal CommonStateStrings__sv_instance 0
 procedure CommonStateStrings__sget_instance()
-   CommonStateStrings__clinit()
-   return CommonStateStrings__sv_instance
+    CommonStateStrings__clinit()
+    return CommonStateStrings__sv_instance
    return 0
 end
 procedure CommonStateStrings__sset_instance(v)
-   CommonStateStrings__clinit()
-   CommonStateStrings__sv_instance := v
-   return v
+    CommonStateStrings__clinit()
+    CommonStateStrings__sv_instance := v
+    return v
    return 0
 end
 procedure CommonStateStrings__clinit()
-   if (CommonStateStrings__sinit ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__sinit := 1
-   Object__clinit()
-   CommonStateStrings__sv_instance := CommonStateStrings__new_0()
-   return 0
+    if (CommonStateStrings__sinit ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__sinit := 1
+    Object__clinit()
+    CommonStateStrings__sv_instance := CommonStateStrings__new_0()
+    return 0
    return 0
 end
 procedure CommonStateStrings__initFields(this)
-   CommonStateStrings__uset_CONTEXT(this, jr_str(jr_lit(jls_128cd37b145b9bed)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_FINISH(this, jr_str(jr_lit(jls_3e815e302b96bbcf)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_CREATE(this, jr_str(jr_lit(jls_889bab46d42fcb42)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_START(this, jr_str(jr_lit(jls_3727884277472e9c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_RESTART(this, jr_str(jr_lit(jls_2f84e7eb644d3e69)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_RESUME(this, jr_str(jr_lit(jls_75bd3e44434666fb)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_PAUSE(this, jr_str(jr_lit(jls_6261baa21af84fac)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_STOP(this, jr_str(jr_lit(jls_e7d21ee66e8efca8)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_DESTROY(this, jr_str(jr_lit(jls_3e307b77e0eb2d55)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_BIND(this, jr_str(jr_lit(jls_6ee5721e47e42638)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_ON_SAVE_INSTANCE_STATE(this, jr_str(jr_lit(jls_832e5152c9b8fc84)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CommonStateStrings__uset_ON_START_COMMAND(this, jr_str(jr_lit(jls_cde463836290087c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    CommonStateStrings__uset_CONTEXT(this, jr_str(jr_lit(jls_128cd37b145b9bed)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_FINISH(this, jr_str(jr_lit(jls_3e815e302b96bbcf)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_CREATE(this, jr_str(jr_lit(jls_889bab46d42fcb42)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_START(this, jr_str(jr_lit(jls_3727884277472e9c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_RESTART(this, jr_str(jr_lit(jls_2f84e7eb644d3e69)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_RESUME(this, jr_str(jr_lit(jls_75bd3e44434666fb)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_PAUSE(this, jr_str(jr_lit(jls_6261baa21af84fac)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_STOP(this, jr_str(jr_lit(jls_e7d21ee66e8efca8)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_DESTROY(this, jr_str(jr_lit(jls_3e307b77e0eb2d55)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_BIND(this, jr_str(jr_lit(jls_6ee5721e47e42638)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_ON_SAVE_INSTANCE_STATE(this, jr_str(jr_lit(jls_832e5152c9b8fc84)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CommonStateStrings__uset_ON_START_COMMAND(this, jr_str(jr_lit(jls_cde463836290087c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure CommonStateStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return CommonStateStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return CommonStateStrings__initFields(this)
    return 0
 end
 procedure CommonStateStrings__new_0()
    local this
-   CommonStateStrings__clinit()
-   this := jnew(jcid_CommonStateStrings, jsize_CommonStateStrings)
-   CommonStateStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    CommonStateStrings__clinit()
+    this := jnew(jcid_CommonStateStrings, jsize_CommonStateStrings)
+    CommonStateStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure CommonStateStrings__s_getInstance_0()
-   CommonStateStrings__clinit()
-   return CommonStateStrings__sget_instance()
-   return 0
+    CommonStateStrings__clinit()
+        return CommonStateStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

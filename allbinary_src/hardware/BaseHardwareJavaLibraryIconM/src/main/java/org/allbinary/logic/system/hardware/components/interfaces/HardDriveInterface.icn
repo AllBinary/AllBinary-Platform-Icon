@@ -17,11 +17,11 @@
 # jinterface HardDriveInterface
 # jglobal HardDriveInterface__sinit 0
 procedure HardDriveInterface__clinit()
-   if (HardDriveInterface__sinit ~= 0) then {
-      return 0
-   }
-   HardDriveInterface__sinit := 1
-   return 0
+    if (HardDriveInterface__sinit ~= 0) then {
+        return 0
+    }
+    HardDriveInterface__sinit := 1
+    return 0
    return 0
 end
 

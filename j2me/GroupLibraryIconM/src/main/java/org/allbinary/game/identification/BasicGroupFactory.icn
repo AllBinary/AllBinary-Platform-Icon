@@ -19,99 +19,99 @@
 # jglobal BasicGroupFactory__sinit 0
 # jglobal BasicGroupFactory__sv_instance 0
 procedure BasicGroupFactory__sget_instance()
-   BasicGroupFactory__clinit()
-   return BasicGroupFactory__sv_instance
+    BasicGroupFactory__clinit()
+    return BasicGroupFactory__sv_instance
    return 0
 end
 procedure BasicGroupFactory__sset_instance(v)
-   BasicGroupFactory__clinit()
-   BasicGroupFactory__sv_instance := v
-   return v
+    BasicGroupFactory__clinit()
+    BasicGroupFactory__sv_instance := v
+    return v
    return 0
 end
 procedure BasicGroupFactory__clinit()
-   if (BasicGroupFactory__sinit ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__sinit := 1
-   Object__clinit()
-   BasicGroupFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-   return 0
+    if (BasicGroupFactory__sinit ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__sinit := 1
+    Object__clinit()
+    BasicGroupFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
    return 0
 end
 procedure BasicGroupFactory__initFields(this)
-   BasicGroupFactory__uset_NAME(this, jr_str(jr_lit(jls_282250c5b3201919)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_NO_SUCH_GROUP(this, jr_str(jr_lit(jls_0fe6d1405ce3dcdf)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_GOOD(this, Group__new_2(jr_str(jr_lit(jls_1e1487654c90e4c8)), jr_i16(0)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_ENEMY(this, Group__new_2(jr_str(jr_lit(jls_499420ba15ea3a83)), jr_i16(1)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_ENEMY_ON_LEVEL(this, Group__new_2(jr_str(jr_lit(jls_d87ae7f01756071d)), jr_i16(2)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_NONE(this, Group__new_2(jr_str(jr_lit(jls_0a7765916a9afae1)), jr_i16(3)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_GOOD_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_GOOD(this)]))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_ENEMY_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_ENEMY(this)]))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_ENEMY(this), BasicGroupFactory__uget_ENEMY_ON_LEVEL(this)]))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BasicGroupFactory__uset_NONE_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_NONE(this)]))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    BasicGroupFactory__uset_NAME(this, jr_str(jr_lit(jls_282250c5b3201919)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_NO_SUCH_GROUP(this, jr_str(jr_lit(jls_0fe6d1405ce3dcdf)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_GOOD(this, Group__new_2(jr_str(jr_lit(jls_1e1487654c90e4c8)), jr_i16(0)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_ENEMY(this, Group__new_2(jr_str(jr_lit(jls_499420ba15ea3a83)), jr_i16(1)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_ENEMY_ON_LEVEL(this, Group__new_2(jr_str(jr_lit(jls_d87ae7f01756071d)), jr_i16(2)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_NONE(this, Group__new_2(jr_str(jr_lit(jls_0a7765916a9afae1)), jr_i16(3)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_GOOD_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_GOOD(this)]))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_ENEMY_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_ENEMY(this)]))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_ENEMY_ON_LEVEL_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_ENEMY(this), BasicGroupFactory__uget_ENEMY_ON_LEVEL(this)]))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BasicGroupFactory__uset_NONE_ARRAY(this, jr_arrayOfL([BasicGroupFactory__uget_NONE(this)]))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure BasicGroupFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return BasicGroupFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return BasicGroupFactory__initFields(this)
    return 0
 end
 procedure BasicGroupFactory__new_0()
    local this
-   BasicGroupFactory__clinit()
-   this := jnew(jcid_BasicGroupFactory, jsize_BasicGroupFactory)
-   BasicGroupFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    BasicGroupFactory__clinit()
+    this := jnew(jcid_BasicGroupFactory, jsize_BasicGroupFactory)
+    BasicGroupFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure BasicGroupFactory__s_getInstance_0()
-   BasicGroupFactory__clinit()
-   if (BasicGroupFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
-      BasicGroupFactory__sset_instance(BasicGroupFactory__new_0())
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return BasicGroupFactory__sget_instance()
-   return 0
+    BasicGroupFactory__clinit()
+        if (BasicGroupFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
+            BasicGroupFactory__sset_instance(BasicGroupFactory__new_0())
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        return BasicGroupFactory__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

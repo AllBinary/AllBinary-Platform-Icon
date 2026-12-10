@@ -19,11 +19,11 @@
 # jabstract PickupCompositeInterface setPickupBehavior_1
 # jglobal PickupCompositeInterface__sinit 0
 procedure PickupCompositeInterface__clinit()
-   if (PickupCompositeInterface__sinit ~= 0) then {
-      return 0
-   }
-   PickupCompositeInterface__sinit := 1
-   return 0
+    if (PickupCompositeInterface__sinit ~= 0) then {
+        return 0
+    }
+    PickupCompositeInterface__sinit := 1
+    return 0
    return 0
 end
 

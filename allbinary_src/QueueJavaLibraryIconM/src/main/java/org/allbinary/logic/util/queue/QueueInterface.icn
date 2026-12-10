@@ -20,11 +20,11 @@
 # jabstract QueueInterface remove_0
 # jglobal QueueInterface__sinit 0
 procedure QueueInterface__clinit()
-   if (QueueInterface__sinit ~= 0) then {
-      return 0
-   }
-   QueueInterface__sinit := 1
-   return 0
+    if (QueueInterface__sinit ~= 0) then {
+        return 0
+    }
+    QueueInterface__sinit := 1
+    return 0
    return 0
 end
 

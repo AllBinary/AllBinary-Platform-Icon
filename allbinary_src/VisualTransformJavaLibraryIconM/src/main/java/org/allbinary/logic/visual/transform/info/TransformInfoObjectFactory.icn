@@ -19,184 +19,184 @@
 # jglobal TransformInfoObjectFactory__sinit 0
 # jglobal TransformInfoObjectFactory__sv_instance 0
 procedure TransformInfoObjectFactory__sget_instance()
-   TransformInfoObjectFactory__clinit()
-   return TransformInfoObjectFactory__sv_instance
+    TransformInfoObjectFactory__clinit()
+    return TransformInfoObjectFactory__sv_instance
    return 0
 end
 procedure TransformInfoObjectFactory__sset_instance(v)
-   TransformInfoObjectFactory__clinit()
-   TransformInfoObjectFactory__sv_instance := v
-   return v
+    TransformInfoObjectFactory__clinit()
+    TransformInfoObjectFactory__sv_instance := v
+    return v
    return 0
 end
 procedure TransformInfoObjectFactory__clinit()
-   if (TransformInfoObjectFactory__sinit ~= 0) then {
-      return 0
-   }
-   TransformInfoObjectFactory__sinit := 1
-   Object__clinit()
-   TransformInfoObjectFactory__sv_instance := TransformInfoObjectFactory__new_0()
-   return 0
+    if (TransformInfoObjectFactory__sinit ~= 0) then {
+        return 0
+    }
+    TransformInfoObjectFactory__sinit := 1
+    Object__clinit()
+    TransformInfoObjectFactory__sv_instance := TransformInfoObjectFactory__new_0()
+    return 0
    return 0
 end
 procedure TransformInfoObjectFactory__initFields(this)
-   TransformInfoObjectFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    TransformInfoObjectFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure TransformInfoObjectFactory__s_getInstance_0()
-   TransformInfoObjectFactory__clinit()
-   return TransformInfoObjectFactory__sget_instance()
-   return 0
+    TransformInfoObjectFactory__clinit()
+        return TransformInfoObjectFactory__sget_instance()
+    return 0
    return 0
 end
 procedure TransformInfoObjectFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TransformInfoObjectFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TransformInfoObjectFactory__initFields(this)
+    return 0
    return 0
 end
 procedure TransformInfoObjectFactory__new_0()
    local this
-   TransformInfoObjectFactory__clinit()
-   this := jnew(jcid_TransformInfoObjectFactory, jsize_TransformInfoObjectFactory)
-   TransformInfoObjectFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TransformInfoObjectFactory__clinit()
+    this := jnew(jcid_TransformInfoObjectFactory, jsize_TransformInfoObjectFactory)
+    TransformInfoObjectFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TransformInfoObjectFactory__m_getInstance_2__pOO(this, p_abeClientInformation, p_transformInfoInterface)
    local l_abeClientInformation, l_transformInfoInterface, l_commonStrings, l_params, l_classes, l_anyType, l_stringBuffer, l_e, l_error
-   l_abeClientInformation := p_abeClientInformation
-   l_transformInfoInterface := p_transformInfoInterface
-   repeat {
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         l_commonStrings := CommonStrings__s_getInstance_0()
-         if (jexc ~= 0) then {
+    l_abeClientInformation := p_abeClientInformation
+    l_transformInfoInterface := p_transformInfoInterface
+        repeat {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                l_commonStrings := CommonStrings__s_getInstance_0()
+                if (jexc ~= 0) then {
+                    break
+                }
+                jm_putF_3__hSOS(TransformInfoObjectFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6a2594fd2c79e580)), jm_getName_0(l_transformInfoInterface)), this, jgetf_GET_INSTANCE(l_commonStrings))
+                if (jexc ~= 0) then {
+                    break
+                }
+            }
+            l_params := jr_newArray(1)
+            if (jexc ~= 0) then {
+                break
+            }
+            l_classes := jr_newArray(1)
+            if (jexc ~= 0) then {
+                break
+            }
+            jr_aset(l_classes, 0, jr_str(jr_lit(jls_08d31f9eeb86d56d)))
+            if (jexc ~= 0) then {
+                break
+            }
+            jr_aset(l_params, 0, l_transformInfoInterface)
+            if (jexc ~= 0) then {
+                break
+            }
+            l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
+            if (jexc ~= 0) then {
+                break
+            }
+            if (l_anyType = 0) then {
+                if (l_transformInfoInterface ~= 0) then {
+                    l_stringBuffer := StringMaker__new_0()
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_678ad4b23ef7a60e)))
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_transformInfoInterface))
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6553c298aead3e6f)))
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getObjectFile_0(l_transformInfoInterface))
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                    jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                } else {
+                    jthrow(Exception__new_1(jr_str(jr_lit(jls_0122521eb444e561))))
+                    if (jexc ~= 0) then {
+                        break
+                    }
+                }
+            }
+            return l_anyType
             break
-         }
-         jm_putF_3__hSOS(TransformInfoObjectFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6a2594fd2c79e580)), jm_getName_0(l_transformInfoInterface)), this, jgetf_GET_INSTANCE(l_commonStrings))
-         if (jexc ~= 0) then {
-            break
-         }
-      }
-      l_params := jr_newArray(1)
-      if (jexc ~= 0) then {
-         break
-      }
-      l_classes := jr_newArray(1)
-      if (jexc ~= 0) then {
-         break
-      }
-      jr_aset(l_classes, 0, jr_str(jr_lit(jls_08d31f9eeb86d56d)))
-      if (jexc ~= 0) then {
-         break
-      }
-      jr_aset(l_params, 0, l_transformInfoInterface)
-      if (jexc ~= 0) then {
-         break
-      }
-      l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
-      if (jexc ~= 0) then {
-         break
-      }
-      if (l_anyType = 0) then {
-         if (l_transformInfoInterface ~= 0) then {
-            l_stringBuffer := StringMaker__new_0()
-            if (jexc ~= 0) then {
-               break
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_LicensingException)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            l_error := jr_str(jr_lit(jls_7f2f4d2e94904c14))
+            if (l_transformInfoInterface ~= 0) then {
+                l_error := jr_concat(l_error, jm_getName_0(l_transformInfoInterface))
+                if (jexc ~= 0) then {
+                    return 0
+                }
             }
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_678ad4b23ef7a60e)))
-            if (jexc ~= 0) then {
-               break
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                l_commonStrings := CommonStrings__s_getInstance_0()
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                jm_put_4__hSOSU(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+                if (jexc ~= 0) then {
+                    return 0
+                }
             }
-            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_transformInfoInterface))
+            jthrow(l_e)
             if (jexc ~= 0) then {
-               break
+                return 0
             }
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6553c298aead3e6f)))
+        } else if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            l_error := jr_str(jr_lit(jls_7f2f4d2e94904c14))
+            if (l_transformInfoInterface ~= 0) then {
+                l_error := jr_concat(l_error, jm_getName_0(l_transformInfoInterface))
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            }
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                l_commonStrings := CommonStrings__s_getInstance_0()
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                jm_put_4__hSOSU(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            }
+            jthrow(l_e)
             if (jexc ~= 0) then {
-               break
+                return 0
             }
-            jm_append_1__hS(l_stringBuffer, jm_getObjectFile_0(l_transformInfoInterface))
-            if (jexc ~= 0) then {
-               break
-            }
-            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
-            if (jexc ~= 0) then {
-               break
-            }
-         } else {
-            jthrow(Exception__new_1(jr_str(jr_lit(jls_0122521eb444e561))))
-            if (jexc ~= 0) then {
-               break
-            }
-         }
-      }
-      return l_anyType
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_LicensingException)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      l_error := jr_str(jr_lit(jls_7f2f4d2e94904c14))
-      if (l_transformInfoInterface ~= 0) then {
-         l_error := jr_concat(l_error, jm_getName_0(l_transformInfoInterface))
-         if (jexc ~= 0) then {
+        }
+        if (jexc ~= 0) then {
             return 0
-         }
-      }
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         l_commonStrings := CommonStrings__s_getInstance_0()
-         if (jexc ~= 0) then {
-            return 0
-         }
-         jm_put_4__hSOSU(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-         if (jexc ~= 0) then {
-            return 0
-         }
-      }
-      jthrow(l_e)
-      if (jexc ~= 0) then {
-         return 0
-      }
-   } else if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      l_error := jr_str(jr_lit(jls_7f2f4d2e94904c14))
-      if (l_transformInfoInterface ~= 0) then {
-         l_error := jr_concat(l_error, jm_getName_0(l_transformInfoInterface))
-         if (jexc ~= 0) then {
-            return 0
-         }
-      }
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         l_commonStrings := CommonStrings__s_getInstance_0()
-         if (jexc ~= 0) then {
-            return 0
-         }
-         jm_put_4__hSOSU(TransformInfoObjectFactory__uget_logUtil(this), l_error, this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-         if (jexc ~= 0) then {
-            return 0
-         }
-      }
-      jthrow(l_e)
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+        }
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

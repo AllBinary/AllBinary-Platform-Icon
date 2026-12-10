@@ -44,11 +44,11 @@
 # jabstract OrderHistoryInterface getPaymentMethod_0
 # jglobal OrderHistoryInterface__sinit 0
 procedure OrderHistoryInterface__clinit()
-   if (OrderHistoryInterface__sinit ~= 0) then {
-      return 0
-   }
-   OrderHistoryInterface__sinit := 1
-   return 0
+    if (OrderHistoryInterface__sinit ~= 0) then {
+        return 0
+    }
+    OrderHistoryInterface__sinit := 1
+    return 0
    return 0
 end
 

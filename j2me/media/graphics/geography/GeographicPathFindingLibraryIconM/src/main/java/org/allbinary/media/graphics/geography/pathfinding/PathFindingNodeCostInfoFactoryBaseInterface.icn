@@ -19,11 +19,11 @@
 # jabstract PathFindingNodeCostInfoFactoryBaseInterface getTotalCost_3
 # jglobal PathFindingNodeCostInfoFactoryBaseInterface__sinit 0
 procedure PathFindingNodeCostInfoFactoryBaseInterface__clinit()
-   if (PathFindingNodeCostInfoFactoryBaseInterface__sinit ~= 0) then {
-      return 0
-   }
-   PathFindingNodeCostInfoFactoryBaseInterface__sinit := 1
-   return 0
+    if (PathFindingNodeCostInfoFactoryBaseInterface__sinit ~= 0) then {
+        return 0
+    }
+    PathFindingNodeCostInfoFactoryBaseInterface__sinit := 1
+    return 0
    return 0
 end
 

@@ -18,42 +18,42 @@
 # jfield NativeLibraryClassLoader message
 # jglobal NativeLibraryClassLoader__sinit 0
 procedure NativeLibraryClassLoader__clinit()
-   if (NativeLibraryClassLoader__sinit ~= 0) then {
-      return 0
-   }
-   NativeLibraryClassLoader__sinit := 1
-   ClassLoader__clinit()
-   return 0
+    if (NativeLibraryClassLoader__sinit ~= 0) then {
+        return 0
+    }
+    NativeLibraryClassLoader__sinit := 1
+    ClassLoader__clinit()
+    return 0
    return 0
 end
 procedure NativeLibraryClassLoader__initFields(this)
-   NativeLibraryClassLoader__uset_message(this, jr_str(jr_lit(jls_116f47ace1f3169c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    NativeLibraryClassLoader__uset_message(this, jr_str(jr_lit(jls_116f47ace1f3169c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure NativeLibraryClassLoader__init_1(this, p_parent)
    local l_parent
-   l_parent := p_parent
-   ClassLoader__init_1(this, l_parent)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   NativeLibraryClassLoader__initFields(this)
-   return 0
+    l_parent := p_parent
+        ClassLoader__init_1(this, l_parent)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        NativeLibraryClassLoader__initFields(this)
+    return 0
    return 0
 end
 procedure NativeLibraryClassLoader__new_1(p_parent)
    local this
-   NativeLibraryClassLoader__clinit()
-   this := jnew(jcid_NativeLibraryClassLoader, jsize_NativeLibraryClassLoader)
-   NativeLibraryClassLoader__init_1(this, p_parent)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    NativeLibraryClassLoader__clinit()
+    this := jnew(jcid_NativeLibraryClassLoader, jsize_NativeLibraryClassLoader)
+    NativeLibraryClassLoader__init_1(this, p_parent)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

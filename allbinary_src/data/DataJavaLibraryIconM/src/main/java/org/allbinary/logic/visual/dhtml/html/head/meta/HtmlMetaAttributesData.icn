@@ -19,62 +19,62 @@
 # jglobal HtmlMetaAttributesData__sinit 0
 # jglobal HtmlMetaAttributesData__sv_instance 0
 procedure HtmlMetaAttributesData__sget_instance()
-   HtmlMetaAttributesData__clinit()
-   return HtmlMetaAttributesData__sv_instance
+    HtmlMetaAttributesData__clinit()
+    return HtmlMetaAttributesData__sv_instance
    return 0
 end
 procedure HtmlMetaAttributesData__sset_instance(v)
-   HtmlMetaAttributesData__clinit()
-   HtmlMetaAttributesData__sv_instance := v
-   return v
+    HtmlMetaAttributesData__clinit()
+    HtmlMetaAttributesData__sv_instance := v
+    return v
    return 0
 end
 procedure HtmlMetaAttributesData__clinit()
-   if (HtmlMetaAttributesData__sinit ~= 0) then {
-      return 0
-   }
-   HtmlMetaAttributesData__sinit := 1
-   Object__clinit()
-   HtmlMetaAttributesData__sv_instance := HtmlMetaAttributesData__new_0()
-   return 0
+    if (HtmlMetaAttributesData__sinit ~= 0) then {
+        return 0
+    }
+    HtmlMetaAttributesData__sinit := 1
+    Object__clinit()
+    HtmlMetaAttributesData__sv_instance := HtmlMetaAttributesData__new_0()
+    return 0
    return 0
 end
 procedure HtmlMetaAttributesData__initFields(this)
-   HtmlMetaAttributesData__uset_NAME_VALUE(this, jr_str(jr_lit(jls_6d3180078c082563)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlMetaAttributesData__uset_HTTP_EQUIV_VALUE(this, jr_str(jr_lit(jls_13948d22f11db969)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    HtmlMetaAttributesData__uset_NAME_VALUE(this, jr_str(jr_lit(jls_6d3180078c082563)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlMetaAttributesData__uset_HTTP_EQUIV_VALUE(this, jr_str(jr_lit(jls_13948d22f11db969)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure HtmlMetaAttributesData__s_getInstance_0()
-   HtmlMetaAttributesData__clinit()
-   return HtmlMetaAttributesData__sget_instance()
-   return 0
+    HtmlMetaAttributesData__clinit()
+        return HtmlMetaAttributesData__sget_instance()
+    return 0
    return 0
 end
 procedure HtmlMetaAttributesData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   HtmlMetaAttributesData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    HtmlMetaAttributesData__initFields(this)
+    return 0
    return 0
 end
 procedure HtmlMetaAttributesData__new_0()
    local this
-   HtmlMetaAttributesData__clinit()
-   this := jnew(jcid_HtmlMetaAttributesData, jsize_HtmlMetaAttributesData)
-   HtmlMetaAttributesData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    HtmlMetaAttributesData__clinit()
+    this := jnew(jcid_HtmlMetaAttributesData, jsize_HtmlMetaAttributesData)
+    HtmlMetaAttributesData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

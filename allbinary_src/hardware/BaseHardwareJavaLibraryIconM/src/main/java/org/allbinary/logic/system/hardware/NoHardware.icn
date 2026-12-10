@@ -18,79 +18,79 @@
 # jglobal NoHardware__sinit 0
 # jglobal NoHardware__sv_instance 0
 procedure NoHardware__sget_instance()
-   NoHardware__clinit()
-   return NoHardware__sv_instance
+    NoHardware__clinit()
+    return NoHardware__sv_instance
    return 0
 end
 procedure NoHardware__sset_instance(v)
-   NoHardware__clinit()
-   NoHardware__sv_instance := v
-   return v
+    NoHardware__clinit()
+    NoHardware__sv_instance := v
+    return v
    return 0
 end
 procedure NoHardware__clinit()
-   if (NoHardware__sinit ~= 0) then {
-      return 0
-   }
-   NoHardware__sinit := 1
-   Object__clinit()
-   NoHardware__sv_instance := NoHardware__new_0()
-   return 0
+    if (NoHardware__sinit ~= 0) then {
+        return 0
+    }
+    NoHardware__sinit := 1
+    Object__clinit()
+    NoHardware__sv_instance := NoHardware__new_0()
+    return 0
    return 0
 end
 procedure NoHardware__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure NoHardware__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return NoHardware__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return NoHardware__initFields(this)
    return 0
 end
 procedure NoHardware__new_0()
    local this
-   NoHardware__clinit()
-   this := jnew(jcid_NoHardware, jsize_NoHardware)
-   NoHardware__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    NoHardware__clinit()
+    this := jnew(jcid_NoHardware, jsize_NoHardware)
+    NoHardware__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure NoHardware__s_getInstance_0()
-   NoHardware__clinit()
-   return NoHardware__sget_instance()
-   return 0
+    NoHardware__clinit()
+        return NoHardware__sget_instance()
+    return 0
    return 0
 end
 procedure NoHardware__m_getComponent_1__pI(this, p_index)
    local l_index
-   l_index := p_index
-   return NoHardwareComponent__s_getInstance_0()
-   return 0
+    l_index := p_index
+        return NoHardwareComponent__s_getInstance_0()
+    return 0
    return 0
 end
 procedure NoHardware__m_toString_0(this)
-   return jr_str(jr_lit(jls_fec765d995532428))
-   return 0
+        return jr_str(jr_lit(jls_fec765d995532428))
+    return 0
    return 0
 end
 procedure NoHardware__m_compareTo_1__pO(this, p_hardwareInterface)
    local l_hardwareInterface
-   l_hardwareInterface := p_hardwareInterface
-   return 1
-   return 0
+    l_hardwareInterface := p_hardwareInterface
+        return 1
+    return 0
    return 0
 end
 procedure NoHardware__m_difference_1__pO(this, p_hardwareInterface)
    local l_hardwareInterface
-   l_hardwareInterface := p_hardwareInterface
-   return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
-   return 0
+    l_hardwareInterface := p_hardwareInterface
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

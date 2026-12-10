@@ -19,78 +19,78 @@
 # jglobal StoreFrontOrdersHistoryStatisticsData__sinit 0
 # jglobal StoreFrontOrdersHistoryStatisticsData__sv_instance 0
 procedure StoreFrontOrdersHistoryStatisticsData__sget_instance()
-   StoreFrontOrdersHistoryStatisticsData__clinit()
-   return StoreFrontOrdersHistoryStatisticsData__sv_instance
+    StoreFrontOrdersHistoryStatisticsData__clinit()
+    return StoreFrontOrdersHistoryStatisticsData__sv_instance
    return 0
 end
 procedure StoreFrontOrdersHistoryStatisticsData__sset_instance(v)
-   StoreFrontOrdersHistoryStatisticsData__clinit()
-   StoreFrontOrdersHistoryStatisticsData__sv_instance := v
-   return v
+    StoreFrontOrdersHistoryStatisticsData__clinit()
+    StoreFrontOrdersHistoryStatisticsData__sv_instance := v
+    return v
    return 0
 end
 procedure StoreFrontOrdersHistoryStatisticsData__clinit()
-   if (StoreFrontOrdersHistoryStatisticsData__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__sinit := 1
-   Object__clinit()
-   StoreFrontOrdersHistoryStatisticsData__sv_instance := StoreFrontOrdersHistoryStatisticsData__new_0()
-   return 0
+    if (StoreFrontOrdersHistoryStatisticsData__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__sinit := 1
+    Object__clinit()
+    StoreFrontOrdersHistoryStatisticsData__sv_instance := StoreFrontOrdersHistoryStatisticsData__new_0()
+    return 0
    return 0
 end
 procedure StoreFrontOrdersHistoryStatisticsData__initFields(this)
-   StoreFrontOrdersHistoryStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_1b0e70ed66a3ffc1)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__uset_NUMBEROFORDERS(this, jr_str(jr_lit(jls_04256b19010c8797)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__uset_SUBTOTAL(this, jr_str(jr_lit(jls_df0888e84f71c175)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__uset_SHIPPINGCOST(this, jr_str(jr_lit(jls_2fb47115cd55132b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__uset_TAXES(this, jr_str(jr_lit(jls_3bc0b02ea86e95d4)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__uset_TOTAL(this, jr_str(jr_lit(jls_faee8de79f2d51cd)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    StoreFrontOrdersHistoryStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_1b0e70ed66a3ffc1)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_NUMBEROFORDERS(this, jr_str(jr_lit(jls_04256b19010c8797)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SUBTOTAL(this, jr_str(jr_lit(jls_df0888e84f71c175)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_SHIPPINGCOST(this, jr_str(jr_lit(jls_2fb47115cd55132b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TAXES(this, jr_str(jr_lit(jls_3bc0b02ea86e95d4)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__uset_TOTAL(this, jr_str(jr_lit(jls_faee8de79f2d51cd)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()
-   StoreFrontOrdersHistoryStatisticsData__clinit()
-   return StoreFrontOrdersHistoryStatisticsData__sget_instance()
-   return 0
+    StoreFrontOrdersHistoryStatisticsData__clinit()
+        return StoreFrontOrdersHistoryStatisticsData__sget_instance()
+    return 0
    return 0
 end
 procedure StoreFrontOrdersHistoryStatisticsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontOrdersHistoryStatisticsData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontOrdersHistoryStatisticsData__initFields(this)
+    return 0
    return 0
 end
 procedure StoreFrontOrdersHistoryStatisticsData__new_0()
    local this
-   StoreFrontOrdersHistoryStatisticsData__clinit()
-   this := jnew(jcid_StoreFrontOrdersHistoryStatisticsData, jsize_StoreFrontOrdersHistoryStatisticsData)
-   StoreFrontOrdersHistoryStatisticsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    StoreFrontOrdersHistoryStatisticsData__clinit()
+    this := jnew(jcid_StoreFrontOrdersHistoryStatisticsData, jsize_StoreFrontOrdersHistoryStatisticsData)
+    StoreFrontOrdersHistoryStatisticsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

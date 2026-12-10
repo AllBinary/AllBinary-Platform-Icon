@@ -19,64 +19,64 @@
 # jglobal Visitor__sinit 0
 # jglobal Visitor__sv_instance 0
 procedure Visitor__sget_instance()
-   Visitor__clinit()
-   return Visitor__sv_instance
+    Visitor__clinit()
+    return Visitor__sv_instance
    return 0
 end
 procedure Visitor__sset_instance(v)
-   Visitor__clinit()
-   Visitor__sv_instance := v
-   return v
+    Visitor__clinit()
+    Visitor__sv_instance := v
+    return v
    return 0
 end
 procedure Visitor__clinit()
-   if (Visitor__sinit ~= 0) then {
-      return 0
-   }
-   Visitor__sinit := 1
-   Object__clinit()
-   Visitor__sv_instance := Visitor__new_0()
-   return 0
+    if (Visitor__sinit ~= 0) then {
+        return 0
+    }
+    Visitor__sinit := 1
+    Object__clinit()
+    Visitor__sv_instance := Visitor__new_0()
+    return 0
    return 0
 end
 procedure Visitor__initFields(this)
-   Visitor__uset_nullUtil(this, NullUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    Visitor__uset_nullUtil(this, NullUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure Visitor__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return Visitor__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return Visitor__initFields(this)
    return 0
 end
 procedure Visitor__new_0()
    local this
-   Visitor__clinit()
-   this := jnew(jcid_Visitor, jsize_Visitor)
-   Visitor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    Visitor__clinit()
+    this := jnew(jcid_Visitor, jsize_Visitor)
+    Visitor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure Visitor__m_visit_1__pO(this, p_anyType)
    local l_anyType
-   l_anyType := p_anyType
-   return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))
-   return 0
+    l_anyType := p_anyType
+        return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))
+    return 0
    return 0
 end
 procedure Visitor__s_getInstance_0()
-   Visitor__clinit()
-   return Visitor__sget_instance()
-   return 0
+    Visitor__clinit()
+        return Visitor__sget_instance()
+    return 0
    return 0
 end
 

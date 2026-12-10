@@ -18,77 +18,77 @@
 # jfield CacheType vendor type
 # jglobal CacheType__sinit 0
 procedure CacheType__clinit()
-   if (CacheType__sinit ~= 0) then {
-      return 0
-   }
-   CacheType__sinit := 1
-   Object__clinit()
-   return 0
+    if (CacheType__sinit ~= 0) then {
+        return 0
+    }
+    CacheType__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure CacheType__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure CacheType__init_2(this, p_vendor, p_type)
    local l_vendor, l_type
-   l_vendor := p_vendor
-   l_type := p_type
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CacheType__initFields(this)
-   CacheType__uset_vendor(this, l_vendor)
-   CacheType__uset_type(this, l_type)
-   return 0
+    l_vendor := p_vendor
+    l_type := p_type
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CacheType__initFields(this)
+        CacheType__uset_vendor(this, l_vendor)
+        CacheType__uset_type(this, l_type)
+    return 0
    return 0
 end
 procedure CacheType__new_2(p_vendor, p_type)
    local this
-   CacheType__clinit()
-   this := jnew(jcid_CacheType, jsize_CacheType)
-   CacheType__init_2(this, p_vendor, p_type)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    CacheType__clinit()
+    this := jnew(jcid_CacheType, jsize_CacheType)
+    CacheType__init_2(this, p_vendor, p_type)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure CacheType__m_getVendor_0(this)
-   return CacheType__uget_vendor(this)
-   return 0
+        return CacheType__uget_vendor(this)
+    return 0
    return 0
 end
 procedure CacheType__m_getType_0(this)
-   return CacheType__uget_type(this)
-   return 0
+        return CacheType__uget_type(this)
+    return 0
    return 0
 end
 procedure CacheType__m_toString_0(this)
    local l_stringBuffer
-   l_stringBuffer := StringMaker__new_0()
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fd3a0b9b387cdf1c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0af29f8e15d2fad5)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return jm_toString_0(l_stringBuffer)
-   return 0
+        l_stringBuffer := StringMaker__new_0()
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fd3a0b9b387cdf1c)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0af29f8e15d2fad5)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        return jm_toString_0(l_stringBuffer)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

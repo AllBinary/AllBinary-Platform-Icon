@@ -19,69 +19,69 @@
 # jglobal ShaderStrings__sinit 0
 # jglobal ShaderStrings__sv_instance 0
 procedure ShaderStrings__sget_instance()
-   ShaderStrings__clinit()
-   return ShaderStrings__sv_instance
+    ShaderStrings__clinit()
+    return ShaderStrings__sv_instance
    return 0
 end
 procedure ShaderStrings__sset_instance(v)
-   ShaderStrings__clinit()
-   ShaderStrings__sv_instance := v
-   return v
+    ShaderStrings__clinit()
+    ShaderStrings__sv_instance := v
+    return v
    return 0
 end
 procedure ShaderStrings__clinit()
-   if (ShaderStrings__sinit ~= 0) then {
-      return 0
-   }
-   ShaderStrings__sinit := 1
-   Object__clinit()
-   ShaderStrings__sv_instance := ShaderStrings__new_0()
-   return 0
+    if (ShaderStrings__sinit ~= 0) then {
+        return 0
+    }
+    ShaderStrings__sinit := 1
+    Object__clinit()
+    ShaderStrings__sv_instance := ShaderStrings__new_0()
+    return 0
    return 0
 end
 procedure ShaderStrings__initFields(this)
-   ShaderStrings__uset_NO_PROGRAM_HANDLE(this, jr_str(jr_lit(jls_7a5ccd097f10bc15)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShaderStrings__uset_UNIFORM_BLOCK_HANDLE(this, jr_str(jr_lit(jls_0813a41ee0ff3a0a)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShaderStrings__uset_UNIFORM_HANDLE(this, jr_str(jr_lit(jls_9d288ce1d40a81a0)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ShaderStrings__uset_UNIFORM_ATTRIBUTE_HANDLE(this, jr_str(jr_lit(jls_656b6b8ebab18099)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ShaderStrings__uset_NO_PROGRAM_HANDLE(this, jr_str(jr_lit(jls_7a5ccd097f10bc15)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShaderStrings__uset_UNIFORM_BLOCK_HANDLE(this, jr_str(jr_lit(jls_0813a41ee0ff3a0a)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShaderStrings__uset_UNIFORM_HANDLE(this, jr_str(jr_lit(jls_9d288ce1d40a81a0)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ShaderStrings__uset_UNIFORM_ATTRIBUTE_HANDLE(this, jr_str(jr_lit(jls_656b6b8ebab18099)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ShaderStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return ShaderStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return ShaderStrings__initFields(this)
    return 0
 end
 procedure ShaderStrings__new_0()
    local this
-   ShaderStrings__clinit()
-   this := jnew(jcid_ShaderStrings, jsize_ShaderStrings)
-   ShaderStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ShaderStrings__clinit()
+    this := jnew(jcid_ShaderStrings, jsize_ShaderStrings)
+    ShaderStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ShaderStrings__s_getInstance_0()
-   ShaderStrings__clinit()
-   return ShaderStrings__sget_instance()
-   return 0
+    ShaderStrings__clinit()
+        return ShaderStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

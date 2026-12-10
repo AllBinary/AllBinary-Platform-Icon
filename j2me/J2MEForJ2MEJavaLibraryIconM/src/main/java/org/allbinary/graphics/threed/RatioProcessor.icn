@@ -17,43 +17,43 @@
 # jclass RatioProcessor extends Object
 # jglobal RatioProcessor__sinit 0
 procedure RatioProcessor__clinit()
-   if (RatioProcessor__sinit ~= 0) then {
-      return 0
-   }
-   RatioProcessor__sinit := 1
-   Object__clinit()
-   return 0
+    if (RatioProcessor__sinit ~= 0) then {
+        return 0
+    }
+    RatioProcessor__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure RatioProcessor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure RatioProcessor__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return RatioProcessor__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return RatioProcessor__initFields(this)
    return 0
 end
 procedure RatioProcessor__new_0()
    local this
-   RatioProcessor__clinit()
-   this := jnew(jcid_RatioProcessor, jsize_RatioProcessor)
-   RatioProcessor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    RatioProcessor__clinit()
+    this := jnew(jcid_RatioProcessor, jsize_RatioProcessor)
+    RatioProcessor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure RatioProcessor__m_setCustom_3__pIID(this, p_width, p_height, p_ratio)
    local l_width, l_height, l_ratio
-   l_width := p_width
-   l_height := p_height
-   l_ratio := p_ratio
-   return 0
+    l_width := p_width
+    l_height := p_height
+    l_ratio := p_ratio
+    return 0
    return 0
 end
 

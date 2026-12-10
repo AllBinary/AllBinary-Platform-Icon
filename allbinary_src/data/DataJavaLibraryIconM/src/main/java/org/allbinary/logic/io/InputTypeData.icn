@@ -19,58 +19,58 @@
 # jglobal InputTypeData__sinit 0
 # jglobal InputTypeData__sv_instance 0
 procedure InputTypeData__sget_instance()
-   InputTypeData__clinit()
-   return InputTypeData__sv_instance
+    InputTypeData__clinit()
+    return InputTypeData__sv_instance
    return 0
 end
 procedure InputTypeData__sset_instance(v)
-   InputTypeData__clinit()
-   InputTypeData__sv_instance := v
-   return v
+    InputTypeData__clinit()
+    InputTypeData__sv_instance := v
+    return v
    return 0
 end
 procedure InputTypeData__clinit()
-   if (InputTypeData__sinit ~= 0) then {
-      return 0
-   }
-   InputTypeData__sinit := 1
-   Object__clinit()
-   InputTypeData__sv_instance := InputTypeData__new_0()
-   return 0
+    if (InputTypeData__sinit ~= 0) then {
+        return 0
+    }
+    InputTypeData__sinit := 1
+    Object__clinit()
+    InputTypeData__sv_instance := InputTypeData__new_0()
+    return 0
    return 0
 end
 procedure InputTypeData__initFields(this)
-   InputTypeData__uset_NAME(this, jr_str(jr_lit(jls_1c8a4513d1654610)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    InputTypeData__uset_NAME(this, jr_str(jr_lit(jls_1c8a4513d1654610)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure InputTypeData__s_getInstance_0()
-   InputTypeData__clinit()
-   return InputTypeData__sget_instance()
-   return 0
+    InputTypeData__clinit()
+        return InputTypeData__sget_instance()
+    return 0
    return 0
 end
 procedure InputTypeData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   InputTypeData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    InputTypeData__initFields(this)
+    return 0
    return 0
 end
 procedure InputTypeData__new_0()
    local this
-   InputTypeData__clinit()
-   this := jnew(jcid_InputTypeData, jsize_InputTypeData)
-   InputTypeData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    InputTypeData__clinit()
+    this := jnew(jcid_InputTypeData, jsize_InputTypeData)
+    InputTypeData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

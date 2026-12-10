@@ -18,48 +18,48 @@
 # jglobal TransformTemplateCustomizersData__sinit 0
 # jglobal TransformTemplateCustomizersData__sv_NAME 0
 procedure TransformTemplateCustomizersData__sget_NAME()
-   TransformTemplateCustomizersData__clinit()
-   return TransformTemplateCustomizersData__sv_NAME
+    TransformTemplateCustomizersData__clinit()
+    return TransformTemplateCustomizersData__sv_NAME
    return 0
 end
 procedure TransformTemplateCustomizersData__sset_NAME(v)
-   TransformTemplateCustomizersData__clinit()
-   TransformTemplateCustomizersData__sv_NAME := v
-   return v
+    TransformTemplateCustomizersData__clinit()
+    TransformTemplateCustomizersData__sv_NAME := v
+    return v
    return 0
 end
 procedure TransformTemplateCustomizersData__clinit()
-   if (TransformTemplateCustomizersData__sinit ~= 0) then {
-      return 0
-   }
-   TransformTemplateCustomizersData__sinit := 1
-   Object__clinit()
-   TransformTemplateCustomizersData__sv_NAME := jr_str(jr_lit(jls_43f4e012f1a3db58))
-   return 0
+    if (TransformTemplateCustomizersData__sinit ~= 0) then {
+        return 0
+    }
+    TransformTemplateCustomizersData__sinit := 1
+    Object__clinit()
+    TransformTemplateCustomizersData__sv_NAME := jr_str(jr_lit(jls_43f4e012f1a3db58))
+    return 0
    return 0
 end
 procedure TransformTemplateCustomizersData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TransformTemplateCustomizersData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TransformTemplateCustomizersData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TransformTemplateCustomizersData__initFields(this)
+    return 0
    return 0
 end
 procedure TransformTemplateCustomizersData__new_0()
    local this
-   TransformTemplateCustomizersData__clinit()
-   this := jnew(jcid_TransformTemplateCustomizersData, jsize_TransformTemplateCustomizersData)
-   TransformTemplateCustomizersData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TransformTemplateCustomizersData__clinit()
+    this := jnew(jcid_TransformTemplateCustomizersData, jsize_TransformTemplateCustomizersData)
+    TransformTemplateCustomizersData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

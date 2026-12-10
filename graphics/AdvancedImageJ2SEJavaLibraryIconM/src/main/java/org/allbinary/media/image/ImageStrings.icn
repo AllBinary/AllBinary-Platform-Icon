@@ -19,61 +19,61 @@
 # jglobal ImageStrings__sinit 0
 # jglobal ImageStrings__sv_instance 0
 procedure ImageStrings__sget_instance()
-   ImageStrings__clinit()
-   return ImageStrings__sv_instance
+    ImageStrings__clinit()
+    return ImageStrings__sv_instance
    return 0
 end
 procedure ImageStrings__sset_instance(v)
-   ImageStrings__clinit()
-   ImageStrings__sv_instance := v
-   return v
+    ImageStrings__clinit()
+    ImageStrings__sv_instance := v
+    return v
    return 0
 end
 procedure ImageStrings__clinit()
-   if (ImageStrings__sinit ~= 0) then {
-      return 0
-   }
-   ImageStrings__sinit := 1
-   Object__clinit()
-   ImageStrings__sv_instance := ImageStrings__new_0()
-   return 0
+    if (ImageStrings__sinit ~= 0) then {
+        return 0
+    }
+    ImageStrings__sinit := 1
+    Object__clinit()
+    ImageStrings__sv_instance := ImageStrings__new_0()
+    return 0
    return 0
 end
 procedure ImageStrings__initFields(this)
-   ImageStrings__uset_PNG(this, jr_str(jr_lit(jls_7656fef108bb0aa6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ImageStrings__uset_PNG_EXTENSION(this, jr_str(jr_lit(jls_e0876fdacbeecbc2)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ImageStrings__uset_PNG(this, jr_str(jr_lit(jls_7656fef108bb0aa6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ImageStrings__uset_PNG_EXTENSION(this, jr_str(jr_lit(jls_e0876fdacbeecbc2)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ImageStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return ImageStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return ImageStrings__initFields(this)
    return 0
 end
 procedure ImageStrings__new_0()
    local this
-   ImageStrings__clinit()
-   this := jnew(jcid_ImageStrings, jsize_ImageStrings)
-   ImageStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ImageStrings__clinit()
+    this := jnew(jcid_ImageStrings, jsize_ImageStrings)
+    ImageStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ImageStrings__s_getInstance_0()
-   ImageStrings__clinit()
-   return ImageStrings__sget_instance()
-   return 0
+    ImageStrings__clinit()
+        return ImageStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

@@ -67,11 +67,11 @@
 # jabstract UserInterface isSessionValid_0
 # jglobal UserInterface__sinit 0
 procedure UserInterface__clinit()
-   if (UserInterface__sinit ~= 0) then {
-      return 0
-   }
-   UserInterface__sinit := 1
-   return 0
+    if (UserInterface__sinit ~= 0) then {
+        return 0
+    }
+    UserInterface__sinit := 1
+    return 0
    return 0
 end
 

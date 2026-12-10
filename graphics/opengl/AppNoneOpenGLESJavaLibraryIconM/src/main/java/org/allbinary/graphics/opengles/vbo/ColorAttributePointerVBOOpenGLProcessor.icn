@@ -18,65 +18,65 @@
 # jglobal ColorAttributePointerVBOOpenGLProcessor__sinit 0
 # jglobal ColorAttributePointerVBOOpenGLProcessor__sv_instance 0
 procedure ColorAttributePointerVBOOpenGLProcessor__sget_instance()
-   ColorAttributePointerVBOOpenGLProcessor__clinit()
-   return ColorAttributePointerVBOOpenGLProcessor__sv_instance
+    ColorAttributePointerVBOOpenGLProcessor__clinit()
+    return ColorAttributePointerVBOOpenGLProcessor__sv_instance
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__sset_instance(v)
-   ColorAttributePointerVBOOpenGLProcessor__clinit()
-   ColorAttributePointerVBOOpenGLProcessor__sv_instance := v
-   return v
+    ColorAttributePointerVBOOpenGLProcessor__clinit()
+    ColorAttributePointerVBOOpenGLProcessor__sv_instance := v
+    return v
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__clinit()
-   if (ColorAttributePointerVBOOpenGLProcessor__sinit ~= 0) then {
-      return 0
-   }
-   ColorAttributePointerVBOOpenGLProcessor__sinit := 1
-   ObjectThreedOpenGLProcessor__clinit()
-   ColorAttributePointerVBOOpenGLProcessor__sv_instance := ColorAttributePointerVBOOpenGLProcessor__new_0()
-   return 0
+    if (ColorAttributePointerVBOOpenGLProcessor__sinit ~= 0) then {
+        return 0
+    }
+    ColorAttributePointerVBOOpenGLProcessor__sinit := 1
+    ObjectThreedOpenGLProcessor__clinit()
+    ColorAttributePointerVBOOpenGLProcessor__sv_instance := ColorAttributePointerVBOOpenGLProcessor__new_0()
+    return 0
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__s_getInstance_0()
-   ColorAttributePointerVBOOpenGLProcessor__clinit()
-   return ColorAttributePointerVBOOpenGLProcessor__sget_instance()
-   return 0
+    ColorAttributePointerVBOOpenGLProcessor__clinit()
+        return ColorAttributePointerVBOOpenGLProcessor__sget_instance()
+    return 0
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__init_0(this)
-   ObjectThreedOpenGLProcessor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ColorAttributePointerVBOOpenGLProcessor__initFields(this)
-   return 0
+    ObjectThreedOpenGLProcessor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ColorAttributePointerVBOOpenGLProcessor__initFields(this)
+    return 0
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__new_0()
    local this
-   ColorAttributePointerVBOOpenGLProcessor__clinit()
-   this := jnew(jcid_ColorAttributePointerVBOOpenGLProcessor, jsize_ColorAttributePointerVBOOpenGLProcessor)
-   ColorAttributePointerVBOOpenGLProcessor__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ColorAttributePointerVBOOpenGLProcessor__clinit()
+    this := jnew(jcid_ColorAttributePointerVBOOpenGLProcessor, jsize_ColorAttributePointerVBOOpenGLProcessor)
+    ColorAttributePointerVBOOpenGLProcessor__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ColorAttributePointerVBOOpenGLProcessor__m_process_2__pOO(this, p_gl, p_anyType)
    local l_gl, l_anyType
-   l_gl := p_gl
-   l_anyType := p_anyType
-   jthrow(RuntimeException__new_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_gl := p_gl
+    l_anyType := p_anyType
+        jthrow(RuntimeException__new_0())
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 

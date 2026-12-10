@@ -18,53 +18,53 @@
 # jglobal ScreenCaptureNoneFactory__sinit 0
 # jglobal ScreenCaptureNoneFactory__sv_instance 0
 procedure ScreenCaptureNoneFactory__sget_instance()
-   ScreenCaptureNoneFactory__clinit()
-   return ScreenCaptureNoneFactory__sv_instance
+    ScreenCaptureNoneFactory__clinit()
+    return ScreenCaptureNoneFactory__sv_instance
    return 0
 end
 procedure ScreenCaptureNoneFactory__sset_instance(v)
-   ScreenCaptureNoneFactory__clinit()
-   ScreenCaptureNoneFactory__sv_instance := v
-   return v
+    ScreenCaptureNoneFactory__clinit()
+    ScreenCaptureNoneFactory__sv_instance := v
+    return v
    return 0
 end
 procedure ScreenCaptureNoneFactory__clinit()
-   if (ScreenCaptureNoneFactory__sinit ~= 0) then {
-      return 0
-   }
-   ScreenCaptureNoneFactory__sinit := 1
-   Object__clinit()
-   ScreenCaptureNoneFactory__sv_instance := ScreenCapture__new_0()
-   return 0
+    if (ScreenCaptureNoneFactory__sinit ~= 0) then {
+        return 0
+    }
+    ScreenCaptureNoneFactory__sinit := 1
+    Object__clinit()
+    ScreenCaptureNoneFactory__sv_instance := ScreenCapture__new_0()
+    return 0
    return 0
 end
 procedure ScreenCaptureNoneFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure ScreenCaptureNoneFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return ScreenCaptureNoneFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return ScreenCaptureNoneFactory__initFields(this)
    return 0
 end
 procedure ScreenCaptureNoneFactory__new_0()
    local this
-   ScreenCaptureNoneFactory__clinit()
-   this := jnew(jcid_ScreenCaptureNoneFactory, jsize_ScreenCaptureNoneFactory)
-   ScreenCaptureNoneFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ScreenCaptureNoneFactory__clinit()
+    this := jnew(jcid_ScreenCaptureNoneFactory, jsize_ScreenCaptureNoneFactory)
+    ScreenCaptureNoneFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ScreenCaptureNoneFactory__s_getInstance_0()
-   ScreenCaptureNoneFactory__clinit()
-   return ScreenCaptureNoneFactory__sget_instance()
-   return 0
+    ScreenCaptureNoneFactory__clinit()
+        return ScreenCaptureNoneFactory__sget_instance()
+    return 0
    return 0
 end
 

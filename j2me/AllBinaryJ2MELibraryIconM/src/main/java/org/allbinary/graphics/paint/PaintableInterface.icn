@@ -19,11 +19,11 @@
 # jabstract PaintableInterface paintThreed_1
 # jglobal PaintableInterface__sinit 0
 procedure PaintableInterface__clinit()
-   if (PaintableInterface__sinit ~= 0) then {
-      return 0
-   }
-   PaintableInterface__sinit := 1
-   return 0
+    if (PaintableInterface__sinit ~= 0) then {
+        return 0
+    }
+    PaintableInterface__sinit := 1
+    return 0
    return 0
 end
 

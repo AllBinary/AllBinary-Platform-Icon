@@ -17,38 +17,38 @@
 # jclass PaymentException extends Exception
 # jglobal PaymentException__sinit 0
 procedure PaymentException__clinit()
-   if (PaymentException__sinit ~= 0) then {
-      return 0
-   }
-   PaymentException__sinit := 1
-   Exception__clinit()
-   return 0
+    if (PaymentException__sinit ~= 0) then {
+        return 0
+    }
+    PaymentException__sinit := 1
+    Exception__clinit()
+    return 0
    return 0
 end
 procedure PaymentException__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure PaymentException__init_1(this, p_error)
    local l_error
-   l_error := p_error
-   Exception__init_1(this, l_error)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PaymentException__initFields(this)
-   return 0
+    l_error := p_error
+        Exception__init_1(this, l_error)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        PaymentException__initFields(this)
+    return 0
    return 0
 end
 procedure PaymentException__new_1(p_error)
    local this
-   PaymentException__clinit()
-   this := jnew(jcid_PaymentException, jsize_PaymentException)
-   PaymentException__init_1(this, p_error)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PaymentException__clinit()
+    this := jnew(jcid_PaymentException, jsize_PaymentException)
+    PaymentException__init_1(this, p_error)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 

@@ -18,89 +18,89 @@
 # jglobal InitDbHelperFactory__sinit 0
 # jglobal InitDbHelperFactory__sv_CLASSNAME 0
 procedure InitDbHelperFactory__sget_CLASSNAME()
-   InitDbHelperFactory__clinit()
-   return InitDbHelperFactory__sv_CLASSNAME
+    InitDbHelperFactory__clinit()
+    return InitDbHelperFactory__sv_CLASSNAME
    return 0
 end
 procedure InitDbHelperFactory__sset_CLASSNAME(v)
-   InitDbHelperFactory__clinit()
-   InitDbHelperFactory__sv_CLASSNAME := v
-   return v
+    InitDbHelperFactory__clinit()
+    InitDbHelperFactory__sv_CLASSNAME := v
+    return v
    return 0
 end
 procedure InitDbHelperFactory__clinit()
-   if (InitDbHelperFactory__sinit ~= 0) then {
-      return 0
-   }
-   InitDbHelperFactory__sinit := 1
-   Object__clinit()
-   InitDbHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_c7074cd925792afa))
-   return 0
+    if (InitDbHelperFactory__sinit ~= 0) then {
+        return 0
+    }
+    InitDbHelperFactory__sinit := 1
+    Object__clinit()
+    InitDbHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_c7074cd925792afa))
+    return 0
    return 0
 end
 procedure InitDbHelperFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure InitDbHelperFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   InitDbHelperFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    InitDbHelperFactory__initFields(this)
+    return 0
    return 0
 end
 procedure InitDbHelperFactory__new_0()
    local this
-   InitDbHelperFactory__clinit()
-   this := jnew(jcid_InitDbHelperFactory, jsize_InitDbHelperFactory)
-   InitDbHelperFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    InitDbHelperFactory__clinit()
+    this := jnew(jcid_InitDbHelperFactory, jsize_InitDbHelperFactory)
+    InitDbHelperFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure InitDbHelperFactory__s_getInstance_2__pOO(p_abeClientInformation, p_databaseConnectionInfoInterface)
    local l_abeClientInformation, l_databaseConnectionInfoInterface, l_params, l_classes, l_anyType
-   InitDbHelperFactory__clinit()
-   l_abeClientInformation := p_abeClientInformation
-   l_databaseConnectionInfoInterface := p_databaseConnectionInfoInterface
-   l_params := jr_newArray(1)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   l_classes := jr_newArray(1)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jr_aset(l_classes, 0, jr_str(jr_lit(jls_26bf60d32a95ad30)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jr_aset(l_params, 0, l_databaseConnectionInfoInterface)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return l_anyType
-   return 0
+    InitDbHelperFactory__clinit()
+    l_abeClientInformation := p_abeClientInformation
+    l_databaseConnectionInfoInterface := p_databaseConnectionInfoInterface
+        l_params := jr_newArray(1)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        l_classes := jr_newArray(1)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jr_aset(l_classes, 0, jr_str(jr_lit(jls_26bf60d32a95ad30)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jr_aset(l_params, 0, l_databaseConnectionInfoInterface)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        l_anyType := jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        return l_anyType
+    return 0
    return 0
 end
 procedure InitDbHelperFactory__s_getInstance_1__pO(p_abeClientInformation)
    local l_abeClientInformation, l_anyType
-   InitDbHelperFactory__clinit()
-   l_abeClientInformation := p_abeClientInformation
-   l_anyType := jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), 0, 0)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return l_anyType
-   return 0
+    InitDbHelperFactory__clinit()
+    l_abeClientInformation := p_abeClientInformation
+        l_anyType := jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), 0, 0)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        return l_anyType
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

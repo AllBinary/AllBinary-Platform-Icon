@@ -18,54 +18,54 @@
 # jglobal ExplosionBasicSound__sinit 0
 # jglobal ExplosionBasicSound__sv_soundInterface 0
 procedure ExplosionBasicSound__sget_soundInterface()
-   ExplosionBasicSound__clinit()
-   return ExplosionBasicSound__sv_soundInterface
+    ExplosionBasicSound__clinit()
+    return ExplosionBasicSound__sv_soundInterface
    return 0
 end
 procedure ExplosionBasicSound__sset_soundInterface(v)
-   ExplosionBasicSound__clinit()
-   ExplosionBasicSound__sv_soundInterface := v
-   return v
+    ExplosionBasicSound__clinit()
+    ExplosionBasicSound__sv_soundInterface := v
+    return v
    return 0
 end
 procedure ExplosionBasicSound__clinit()
-   if (ExplosionBasicSound__sinit ~= 0) then {
-      return 0
-   }
-   ExplosionBasicSound__sinit := 1
-   CompositeSound__clinit()
-   ExplosionBasicSound__sv_soundInterface := ExplosionBasicSound__new_0()
-   return 0
+    if (ExplosionBasicSound__sinit ~= 0) then {
+        return 0
+    }
+    ExplosionBasicSound__sinit := 1
+    CompositeSound__clinit()
+    ExplosionBasicSound__sv_soundInterface := ExplosionBasicSound__new_0()
+    return 0
    return 0
 end
 procedure ExplosionBasicSound__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure ExplosionBasicSound__init_0(this)
-   CompositeSound__init_1(this, jr_str(jr_lit(jls_6f0735f1dc859862)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ExplosionBasicSound__initFields(this)
-   return 0
+        CompositeSound__init_1(this, jr_str(jr_lit(jls_6f0735f1dc859862)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        ExplosionBasicSound__initFields(this)
+    return 0
    return 0
 end
 procedure ExplosionBasicSound__new_0()
    local this
-   ExplosionBasicSound__clinit()
-   this := jnew(jcid_ExplosionBasicSound, jsize_ExplosionBasicSound)
-   ExplosionBasicSound__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ExplosionBasicSound__clinit()
+    this := jnew(jcid_ExplosionBasicSound, jsize_ExplosionBasicSound)
+    ExplosionBasicSound__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ExplosionBasicSound__s_getInstance_0()
-   ExplosionBasicSound__clinit()
-   return ExplosionBasicSound__sget_soundInterface()
-   return 0
+    ExplosionBasicSound__clinit()
+        return ExplosionBasicSound__sget_soundInterface()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

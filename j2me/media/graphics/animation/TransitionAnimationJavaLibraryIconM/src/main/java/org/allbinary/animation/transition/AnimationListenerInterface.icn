@@ -20,11 +20,11 @@
 # jabstract AnimationListenerInterface onPlatformAnimationRepeat_0
 # jglobal AnimationListenerInterface__sinit 0
 procedure AnimationListenerInterface__clinit()
-   if (AnimationListenerInterface__sinit ~= 0) then {
-      return 0
-   }
-   AnimationListenerInterface__sinit := 1
-   return 0
+    if (AnimationListenerInterface__sinit ~= 0) then {
+        return 0
+    }
+    AnimationListenerInterface__sinit := 1
+    return 0
    return 0
 end
 

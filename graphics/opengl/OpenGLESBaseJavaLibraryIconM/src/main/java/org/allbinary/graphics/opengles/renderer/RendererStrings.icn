@@ -19,73 +19,73 @@
 # jglobal RendererStrings__sinit 0
 # jglobal RendererStrings__sv_instance 0
 procedure RendererStrings__sget_instance()
-   RendererStrings__clinit()
-   return RendererStrings__sv_instance
+    RendererStrings__clinit()
+    return RendererStrings__sv_instance
    return 0
 end
 procedure RendererStrings__sset_instance(v)
-   RendererStrings__clinit()
-   RendererStrings__sv_instance := v
-   return v
+    RendererStrings__clinit()
+    RendererStrings__sv_instance := v
+    return v
    return 0
 end
 procedure RendererStrings__clinit()
-   if (RendererStrings__sinit ~= 0) then {
-      return 0
-   }
-   RendererStrings__sinit := 1
-   Object__clinit()
-   RendererStrings__sv_instance := RendererStrings__new_0()
-   return 0
+    if (RendererStrings__sinit ~= 0) then {
+        return 0
+    }
+    RendererStrings__sinit := 1
+    Object__clinit()
+    RendererStrings__sv_instance := RendererStrings__new_0()
+    return 0
    return 0
 end
 procedure RendererStrings__initFields(this)
-   RendererStrings__uset_ON_SURFACE_CREATED(this, jr_str(jr_lit(jls_dc7b7a392a98d180)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   RendererStrings__uset_ON_SURFACE_CHANGED(this, jr_str(jr_lit(jls_293324d58fdb65aa)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   RendererStrings__uset_ON_DRAW_FRAME(this, jr_str(jr_lit(jls_0d65ac9cbcdabc5a)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   RendererStrings__uset_ON_DRAW_FRAME_THREED(this, jr_str(jr_lit(jls_236f9632aa6d9017)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   RendererStrings__uset_ON_DRAW_FRAME_2D(this, jr_str(jr_lit(jls_a8b07ad7fc84b214)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    RendererStrings__uset_ON_SURFACE_CREATED(this, jr_str(jr_lit(jls_dc7b7a392a98d180)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    RendererStrings__uset_ON_SURFACE_CHANGED(this, jr_str(jr_lit(jls_293324d58fdb65aa)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    RendererStrings__uset_ON_DRAW_FRAME(this, jr_str(jr_lit(jls_0d65ac9cbcdabc5a)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_THREED(this, jr_str(jr_lit(jls_236f9632aa6d9017)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_2D(this, jr_str(jr_lit(jls_a8b07ad7fc84b214)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure RendererStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return RendererStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return RendererStrings__initFields(this)
    return 0
 end
 procedure RendererStrings__new_0()
    local this
-   RendererStrings__clinit()
-   this := jnew(jcid_RendererStrings, jsize_RendererStrings)
-   RendererStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    RendererStrings__clinit()
+    this := jnew(jcid_RendererStrings, jsize_RendererStrings)
+    RendererStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure RendererStrings__s_getInstance_0()
-   RendererStrings__clinit()
-   return RendererStrings__sget_instance()
-   return 0
+    RendererStrings__clinit()
+        return RendererStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

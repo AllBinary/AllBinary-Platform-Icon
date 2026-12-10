@@ -18,57 +18,57 @@
 # jglobal PlatformBitmapBaseFactory__sinit 0
 # jglobal PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY 0
 procedure PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY()
-   PlatformBitmapBaseFactory__clinit()
-   return PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY
+    PlatformBitmapBaseFactory__clinit()
+    return PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY
    return 0
 end
 procedure PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY(v)
-   PlatformBitmapBaseFactory__clinit()
-   PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY := v
-   return v
+    PlatformBitmapBaseFactory__clinit()
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY := v
+    return v
    return 0
 end
 procedure PlatformBitmapBaseFactory__clinit()
-   if (PlatformBitmapBaseFactory__sinit ~= 0) then {
-      return 0
-   }
-   PlatformBitmapBaseFactory__sinit := 1
-   Object__clinit()
-   PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY := PlatformBitmapBaseFactory__new_0()
-   return 0
+    if (PlatformBitmapBaseFactory__sinit ~= 0) then {
+        return 0
+    }
+    PlatformBitmapBaseFactory__sinit := 1
+    Object__clinit()
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY := PlatformBitmapBaseFactory__new_0()
+    return 0
    return 0
 end
 procedure PlatformBitmapBaseFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure PlatformBitmapBaseFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return PlatformBitmapBaseFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return PlatformBitmapBaseFactory__initFields(this)
    return 0
 end
 procedure PlatformBitmapBaseFactory__new_0()
    local this
-   PlatformBitmapBaseFactory__clinit()
-   this := jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory)
-   PlatformBitmapBaseFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PlatformBitmapBaseFactory__clinit()
+    this := jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory)
+    PlatformBitmapBaseFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure PlatformBitmapBaseFactory__m_createBitmap_1__pO(this, p_image)
    local l_image
-   l_image := p_image
-   jthrow(RuntimeException__new_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_image := p_image
+        jthrow(RuntimeException__new_0())
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 

@@ -29,11 +29,11 @@
 # jabstract VehicleLayerInterface setGeographicMapCellHistoryArray_1
 # jglobal VehicleLayerInterface__sinit 0
 procedure VehicleLayerInterface__clinit()
-   if (VehicleLayerInterface__sinit ~= 0) then {
-      return 0
-   }
-   VehicleLayerInterface__sinit := 1
-   return 0
+    if (VehicleLayerInterface__sinit ~= 0) then {
+        return 0
+    }
+    VehicleLayerInterface__sinit := 1
+    return 0
    return 0
 end
 

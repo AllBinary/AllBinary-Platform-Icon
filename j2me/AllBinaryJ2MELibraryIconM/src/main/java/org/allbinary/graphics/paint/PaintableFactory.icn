@@ -17,40 +17,40 @@
 # jclass PaintableFactory extends Object
 # jglobal PaintableFactory__sinit 0
 procedure PaintableFactory__clinit()
-   if (PaintableFactory__sinit ~= 0) then {
-      return 0
-   }
-   PaintableFactory__sinit := 1
-   Object__clinit()
-   return 0
+    if (PaintableFactory__sinit ~= 0) then {
+        return 0
+    }
+    PaintableFactory__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure PaintableFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure PaintableFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return PaintableFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return PaintableFactory__initFields(this)
    return 0
 end
 procedure PaintableFactory__new_0()
    local this
-   PaintableFactory__clinit()
-   this := jnew(jcid_PaintableFactory, jsize_PaintableFactory)
-   PaintableFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PaintableFactory__clinit()
+    this := jnew(jcid_PaintableFactory, jsize_PaintableFactory)
+    PaintableFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure PaintableFactory__m_getInstance_0(this)
-   return NullPaintable__s_getInstance_0()
-   return 0
+        return NullPaintable__s_getInstance_0()
+    return 0
    return 0
 end
 

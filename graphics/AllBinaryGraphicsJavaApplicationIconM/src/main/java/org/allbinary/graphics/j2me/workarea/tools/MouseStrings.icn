@@ -19,93 +19,93 @@
 # jglobal MouseStrings__sinit 0
 # jglobal MouseStrings__sv_instance 0
 procedure MouseStrings__sget_instance()
-   MouseStrings__clinit()
-   return MouseStrings__sv_instance
+    MouseStrings__clinit()
+    return MouseStrings__sv_instance
    return 0
 end
 procedure MouseStrings__sset_instance(v)
-   MouseStrings__clinit()
-   MouseStrings__sv_instance := v
-   return v
+    MouseStrings__clinit()
+    MouseStrings__sv_instance := v
+    return v
    return 0
 end
 procedure MouseStrings__clinit()
-   if (MouseStrings__sinit ~= 0) then {
-      return 0
-   }
-   MouseStrings__sinit := 1
-   Object__clinit()
-   MouseStrings__sv_instance := MouseStrings__new_0()
-   return 0
+    if (MouseStrings__sinit ~= 0) then {
+        return 0
+    }
+    MouseStrings__sinit := 1
+    Object__clinit()
+    MouseStrings__sv_instance := MouseStrings__new_0()
+    return 0
    return 0
 end
 procedure MouseStrings__initFields(this)
-   MouseStrings__uset_MOUSE_PRESSED(this, jr_str(jr_lit(jls_0c750b8627bfc377)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_RELEASED(this, jr_str(jr_lit(jls_fa7a731e130d1591)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_CLICKED(this, jr_str(jr_lit(jls_857be9b7b4738c6c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_DRAGGED(this, jr_str(jr_lit(jls_7a282d755479c488)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_MOVED(this, jr_str(jr_lit(jls_4caebbe8f440bb3b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_PRESSED_LABEL(this, jr_concat(jr_str(jr_lit(jls_50563e1821490216)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_RELEASED_LABEL(this, jr_concat(jr_str(jr_lit(jls_fd8b13cffdbd4095)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_CLICKED_LABEL(this, jr_concat(jr_str(jr_lit(jls_9ed4c61b5e356384)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_DRAGGED_LABEL(this, jr_concat(jr_str(jr_lit(jls_ce11561862f81714)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MouseStrings__uset_MOUSE_MOVED_LABEL(this, jr_concat(jr_str(jr_lit(jls_4b36add64e7ee376)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    MouseStrings__uset_MOUSE_PRESSED(this, jr_str(jr_lit(jls_0c750b8627bfc377)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_RELEASED(this, jr_str(jr_lit(jls_fa7a731e130d1591)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_CLICKED(this, jr_str(jr_lit(jls_857be9b7b4738c6c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_DRAGGED(this, jr_str(jr_lit(jls_7a282d755479c488)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_MOVED(this, jr_str(jr_lit(jls_4caebbe8f440bb3b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_PRESSED_LABEL(this, jr_concat(jr_str(jr_lit(jls_50563e1821490216)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_RELEASED_LABEL(this, jr_concat(jr_str(jr_lit(jls_fd8b13cffdbd4095)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_CLICKED_LABEL(this, jr_concat(jr_str(jr_lit(jls_9ed4c61b5e356384)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_DRAGGED_LABEL(this, jr_concat(jr_str(jr_lit(jls_ce11561862f81714)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MouseStrings__uset_MOUSE_MOVED_LABEL(this, jr_concat(jr_str(jr_lit(jls_4b36add64e7ee376)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure MouseStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return MouseStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return MouseStrings__initFields(this)
    return 0
 end
 procedure MouseStrings__new_0()
    local this
-   MouseStrings__clinit()
-   this := jnew(jcid_MouseStrings, jsize_MouseStrings)
-   MouseStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    MouseStrings__clinit()
+    this := jnew(jcid_MouseStrings, jsize_MouseStrings)
+    MouseStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure MouseStrings__s_getInstance_0()
-   MouseStrings__clinit()
-   return MouseStrings__sget_instance()
-   return 0
+    MouseStrings__clinit()
+        return MouseStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

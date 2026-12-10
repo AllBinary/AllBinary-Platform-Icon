@@ -19,93 +19,93 @@
 # jglobal GameStrings__sinit 0
 # jglobal GameStrings__sv_instance 0
 procedure GameStrings__sget_instance()
-   GameStrings__clinit()
-   return GameStrings__sv_instance
+    GameStrings__clinit()
+    return GameStrings__sv_instance
    return 0
 end
 procedure GameStrings__sset_instance(v)
-   GameStrings__clinit()
-   GameStrings__sv_instance := v
-   return v
+    GameStrings__clinit()
+    GameStrings__sv_instance := v
+    return v
    return 0
 end
 procedure GameStrings__clinit()
-   if (GameStrings__sinit ~= 0) then {
-      return 0
-   }
-   GameStrings__sinit := 1
-   Object__clinit()
-   GameStrings__sv_instance := GameStrings__new_0()
-   return 0
+    if (GameStrings__sinit ~= 0) then {
+        return 0
+    }
+    GameStrings__sinit := 1
+    Object__clinit()
+    GameStrings__sv_instance := GameStrings__new_0()
+    return 0
    return 0
 end
 procedure GameStrings__initFields(this)
-   GameStrings__uset_PROCESS_TICK(this, jr_str(jr_lit(jls_7aa250d1cde0b946)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_ON_GAME_INITIALIZED(this, jr_str(jr_lit(jls_b86d241cc8034a80)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_UPDATESURFACE(this, jr_str(jr_lit(jls_12d25b884e7c866c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_ON_SET_DISPLAYABLE(this, jr_str(jr_lit(jls_f9e53fe7d6310af1)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_UNPAUSE(this, jr_str(jr_lit(jls_b5e08147607ee06a)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_TOGGLE_MENU(this, jr_str(jr_lit(jls_182cc78998756431)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_SET_GAME_OVER(this, jr_str(jr_lit(jls_5d33235d935bfb90)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_GAME_STATE(this, jr_str(jr_lit(jls_680cbd97a92df578)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_SET_GAME_STATE(this, jr_str(jr_lit(jls_33b5f03079ba4535)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameStrings__uset_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(this, jr_str(jr_lit(jls_feb936e24b6f6493)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GameStrings__uset_PROCESS_TICK(this, jr_str(jr_lit(jls_7aa250d1cde0b946)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_ON_GAME_INITIALIZED(this, jr_str(jr_lit(jls_b86d241cc8034a80)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_UPDATESURFACE(this, jr_str(jr_lit(jls_12d25b884e7c866c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_ON_SET_DISPLAYABLE(this, jr_str(jr_lit(jls_f9e53fe7d6310af1)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_UNPAUSE(this, jr_str(jr_lit(jls_b5e08147607ee06a)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_TOGGLE_MENU(this, jr_str(jr_lit(jls_182cc78998756431)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_SET_GAME_OVER(this, jr_str(jr_lit(jls_5d33235d935bfb90)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_GAME_STATE(this, jr_str(jr_lit(jls_680cbd97a92df578)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_SET_GAME_STATE(this, jr_str(jr_lit(jls_33b5f03079ba4535)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameStrings__uset_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(this, jr_str(jr_lit(jls_feb936e24b6f6493)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GameStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return GameStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return GameStrings__initFields(this)
    return 0
 end
 procedure GameStrings__new_0()
    local this
-   GameStrings__clinit()
-   this := jnew(jcid_GameStrings, jsize_GameStrings)
-   GameStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GameStrings__clinit()
+    this := jnew(jcid_GameStrings, jsize_GameStrings)
+    GameStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure GameStrings__s_getInstance_0()
-   GameStrings__clinit()
-   return GameStrings__sget_instance()
-   return 0
+    GameStrings__clinit()
+        return GameStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

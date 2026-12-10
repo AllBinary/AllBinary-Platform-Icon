@@ -18,11 +18,11 @@
 # jabstract DriverCompositeInterface getDriver_0
 # jglobal DriverCompositeInterface__sinit 0
 procedure DriverCompositeInterface__clinit()
-   if (DriverCompositeInterface__sinit ~= 0) then {
-      return 0
-   }
-   DriverCompositeInterface__sinit := 1
-   return 0
+    if (DriverCompositeInterface__sinit ~= 0) then {
+        return 0
+    }
+    DriverCompositeInterface__sinit := 1
+    return 0
    return 0
 end
 

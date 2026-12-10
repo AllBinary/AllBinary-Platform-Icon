@@ -20,11 +20,11 @@
 # jabstract PermissionItemsEntityInterface update_1
 # jglobal PermissionItemsEntityInterface__sinit 0
 procedure PermissionItemsEntityInterface__clinit()
-   if (PermissionItemsEntityInterface__sinit ~= 0) then {
-      return 0
-   }
-   PermissionItemsEntityInterface__sinit := 1
-   return 0
+    if (PermissionItemsEntityInterface__sinit ~= 0) then {
+        return 0
+    }
+    PermissionItemsEntityInterface__sinit := 1
+    return 0
    return 0
 end
 

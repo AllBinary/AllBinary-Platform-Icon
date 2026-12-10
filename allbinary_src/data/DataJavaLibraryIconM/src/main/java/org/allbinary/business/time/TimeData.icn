@@ -19,66 +19,66 @@
 # jglobal TimeData__sinit 0
 # jglobal TimeData__sv_instance 0
 procedure TimeData__sget_instance()
-   TimeData__clinit()
-   return TimeData__sv_instance
+    TimeData__clinit()
+    return TimeData__sv_instance
    return 0
 end
 procedure TimeData__sset_instance(v)
-   TimeData__clinit()
-   TimeData__sv_instance := v
-   return v
+    TimeData__clinit()
+    TimeData__sv_instance := v
+    return v
    return 0
 end
 procedure TimeData__clinit()
-   if (TimeData__sinit ~= 0) then {
-      return 0
-   }
-   TimeData__sinit := 1
-   Object__clinit()
-   TimeData__sv_instance := TimeData__new_0()
-   return 0
+    if (TimeData__sinit ~= 0) then {
+        return 0
+    }
+    TimeData__sinit := 1
+    Object__clinit()
+    TimeData__sv_instance := TimeData__new_0()
+    return 0
    return 0
 end
 procedure TimeData__initFields(this)
-   TimeData__uset_NAME(this, jr_str(jr_lit(jls_ecaa1ce4686e0441)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TimeData__uset_START(this, jr_str(jr_lit(jls_4f5e39311cc484fc)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TimeData__uset_END(this, jr_str(jr_lit(jls_5af1c3192f18b633)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    TimeData__uset_NAME(this, jr_str(jr_lit(jls_ecaa1ce4686e0441)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TimeData__uset_START(this, jr_str(jr_lit(jls_4f5e39311cc484fc)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TimeData__uset_END(this, jr_str(jr_lit(jls_5af1c3192f18b633)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure TimeData__s_getInstance_0()
-   TimeData__clinit()
-   return TimeData__sget_instance()
-   return 0
+    TimeData__clinit()
+        return TimeData__sget_instance()
+    return 0
    return 0
 end
 procedure TimeData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TimeData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TimeData__initFields(this)
+    return 0
    return 0
 end
 procedure TimeData__new_0()
    local this
-   TimeData__clinit()
-   this := jnew(jcid_TimeData, jsize_TimeData)
-   TimeData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TimeData__clinit()
+    this := jnew(jcid_TimeData, jsize_TimeData)
+    TimeData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

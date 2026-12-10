@@ -17,47 +17,47 @@
 # jclass OnDemandResourcesFactory extends Object
 # jglobal OnDemandResourcesFactory__sinit 0
 procedure OnDemandResourcesFactory__clinit()
-   if (OnDemandResourcesFactory__sinit ~= 0) then {
-      return 0
-   }
-   OnDemandResourcesFactory__sinit := 1
-   Object__clinit()
-   return 0
+    if (OnDemandResourcesFactory__sinit ~= 0) then {
+        return 0
+    }
+    OnDemandResourcesFactory__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure OnDemandResourcesFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure OnDemandResourcesFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return OnDemandResourcesFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return OnDemandResourcesFactory__initFields(this)
    return 0
 end
 procedure OnDemandResourcesFactory__new_0()
    local this
-   OnDemandResourcesFactory__clinit()
-   this := jnew(jcid_OnDemandResourcesFactory, jsize_OnDemandResourcesFactory)
-   OnDemandResourcesFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    OnDemandResourcesFactory__clinit()
+    this := jnew(jcid_OnDemandResourcesFactory, jsize_OnDemandResourcesFactory)
+    OnDemandResourcesFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure OnDemandResourcesFactory__m_size_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure OnDemandResourcesFactory__m_remove_1__pI(this, p_layerId)
    local l_layerId
-   l_layerId := p_layerId
-   return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
-   return 0
+    l_layerId := p_layerId
+        return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
+    return 0
    return 0
 end
 

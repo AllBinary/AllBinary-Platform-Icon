@@ -19,77 +19,77 @@
 # jglobal SoundStrings__sinit 0
 # jglobal SoundStrings__sv_instance 0
 procedure SoundStrings__sget_instance()
-   SoundStrings__clinit()
-   return SoundStrings__sv_instance
+    SoundStrings__clinit()
+    return SoundStrings__sv_instance
    return 0
 end
 procedure SoundStrings__sset_instance(v)
-   SoundStrings__clinit()
-   SoundStrings__sv_instance := v
-   return v
+    SoundStrings__clinit()
+    SoundStrings__sv_instance := v
+    return v
    return 0
 end
 procedure SoundStrings__clinit()
-   if (SoundStrings__sinit ~= 0) then {
-      return 0
-   }
-   SoundStrings__sinit := 1
-   Object__clinit()
-   SoundStrings__sv_instance := SoundStrings__new_0()
-   return 0
+    if (SoundStrings__sinit ~= 0) then {
+        return 0
+    }
+    SoundStrings__sinit := 1
+    Object__clinit()
+    SoundStrings__sv_instance := SoundStrings__new_0()
+    return 0
    return 0
 end
 procedure SoundStrings__initFields(this)
-   SoundStrings__uset_STOP_ALL(this, jr_str(jr_lit(jls_6e14ebc0cad6e3c6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SoundStrings__uset_CLOSE_ALL(this, jr_str(jr_lit(jls_62a5be9542f61e3a)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SoundStrings__uset_SOUND(this, jr_str(jr_lit(jls_492c9cb9bcc44e29)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SoundStrings__uset_INIT_SOUND(this, jr_str(jr_lit(jls_eb1a6a4cd8c771c4)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SoundStrings__uset_STOPPING_SOUND(this, jr_str(jr_lit(jls_f6258d49edf72c65)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   SoundStrings__uset_CLOSING_SOUND(this, jr_str(jr_lit(jls_d3ba507b36575657)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    SoundStrings__uset_STOP_ALL(this, jr_str(jr_lit(jls_6e14ebc0cad6e3c6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SoundStrings__uset_CLOSE_ALL(this, jr_str(jr_lit(jls_62a5be9542f61e3a)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SoundStrings__uset_SOUND(this, jr_str(jr_lit(jls_492c9cb9bcc44e29)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SoundStrings__uset_INIT_SOUND(this, jr_str(jr_lit(jls_eb1a6a4cd8c771c4)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SoundStrings__uset_STOPPING_SOUND(this, jr_str(jr_lit(jls_f6258d49edf72c65)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    SoundStrings__uset_CLOSING_SOUND(this, jr_str(jr_lit(jls_d3ba507b36575657)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure SoundStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return SoundStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return SoundStrings__initFields(this)
    return 0
 end
 procedure SoundStrings__new_0()
    local this
-   SoundStrings__clinit()
-   this := jnew(jcid_SoundStrings, jsize_SoundStrings)
-   SoundStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    SoundStrings__clinit()
+    this := jnew(jcid_SoundStrings, jsize_SoundStrings)
+    SoundStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure SoundStrings__s_getInstance_0()
-   SoundStrings__clinit()
-   return SoundStrings__sget_instance()
-   return 0
+    SoundStrings__clinit()
+        return SoundStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

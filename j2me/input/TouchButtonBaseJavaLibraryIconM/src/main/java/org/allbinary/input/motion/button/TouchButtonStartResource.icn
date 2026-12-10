@@ -18,54 +18,54 @@
 # jglobal TouchButtonStartResource__sinit 0
 # jglobal TouchButtonStartResource__sv_instance 0
 procedure TouchButtonStartResource__sget_instance()
-   TouchButtonStartResource__clinit()
-   return TouchButtonStartResource__sv_instance
+    TouchButtonStartResource__clinit()
+    return TouchButtonStartResource__sv_instance
    return 0
 end
 procedure TouchButtonStartResource__sset_instance(v)
-   TouchButtonStartResource__clinit()
-   TouchButtonStartResource__sv_instance := v
-   return v
+    TouchButtonStartResource__clinit()
+    TouchButtonStartResource__sv_instance := v
+    return v
    return 0
 end
 procedure TouchButtonStartResource__clinit()
-   if (TouchButtonStartResource__sinit ~= 0) then {
-      return 0
-   }
-   TouchButtonStartResource__sinit := 1
-   TouchButtonResource__clinit()
-   TouchButtonStartResource__sv_instance := TouchButtonStartResource__new_0()
-   return 0
+    if (TouchButtonStartResource__sinit ~= 0) then {
+        return 0
+    }
+    TouchButtonStartResource__sinit := 1
+    TouchButtonResource__clinit()
+    TouchButtonStartResource__sv_instance := TouchButtonStartResource__new_0()
+    return 0
    return 0
 end
 procedure TouchButtonStartResource__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TouchButtonStartResource__s_getInstance_0()
-   TouchButtonStartResource__clinit()
-   return TouchButtonStartResource__sget_instance()
-   return 0
+    TouchButtonStartResource__clinit()
+        return TouchButtonStartResource__sget_instance()
+    return 0
    return 0
 end
 procedure TouchButtonStartResource__init_0(this)
-   TouchButtonResource__init_2(this, jr_str(jr_lit(jls_749bcc95e4a0b809)), jr_str(jr_lit(jls_6b456b2de18e4e1b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchButtonStartResource__initFields(this)
-   return 0
+        TouchButtonResource__init_2(this, jr_str(jr_lit(jls_749bcc95e4a0b809)), jr_str(jr_lit(jls_6b456b2de18e4e1b)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TouchButtonStartResource__initFields(this)
+    return 0
    return 0
 end
 procedure TouchButtonStartResource__new_0()
    local this
-   TouchButtonStartResource__clinit()
-   this := jnew(jcid_TouchButtonStartResource, jsize_TouchButtonStartResource)
-   TouchButtonStartResource__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TouchButtonStartResource__clinit()
+    this := jnew(jcid_TouchButtonStartResource, jsize_TouchButtonStartResource)
+    TouchButtonStartResource__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

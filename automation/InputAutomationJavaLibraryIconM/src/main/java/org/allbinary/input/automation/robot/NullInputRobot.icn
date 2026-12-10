@@ -19,221 +19,221 @@
 # jglobal NullInputRobot__sinit 0
 # jglobal NullInputRobot__sv_LIBRARY_NAME 0
 procedure NullInputRobot__sget_LIBRARY_NAME()
-   NullInputRobot__clinit()
-   return NullInputRobot__sv_LIBRARY_NAME
+    NullInputRobot__clinit()
+    return NullInputRobot__sv_LIBRARY_NAME
    return 0
 end
 procedure NullInputRobot__sset_LIBRARY_NAME(v)
-   NullInputRobot__clinit()
-   NullInputRobot__sv_LIBRARY_NAME := v
-   return v
+    NullInputRobot__clinit()
+    NullInputRobot__sv_LIBRARY_NAME := v
+    return v
    return 0
 end
 # jglobal NullInputRobot__sv_NAME 0
 procedure NullInputRobot__sget_NAME()
-   NullInputRobot__clinit()
-   return NullInputRobot__sv_NAME
+    NullInputRobot__clinit()
+    return NullInputRobot__sv_NAME
    return 0
 end
 procedure NullInputRobot__sset_NAME(v)
-   NullInputRobot__clinit()
-   NullInputRobot__sv_NAME := v
-   return v
+    NullInputRobot__clinit()
+    NullInputRobot__sv_NAME := v
+    return v
    return 0
 end
 procedure NullInputRobot__clinit()
-   if (NullInputRobot__sinit ~= 0) then {
-      return 0
-   }
-   NullInputRobot__sinit := 1
-   AbstractInputRobot__clinit()
-   NullInputRobot__sv_LIBRARY_NAME := jr_str(jr_lit(jls_996790c0ce101632))
-   NullInputRobot__sv_NAME := jr_str(jr_lit(jls_0241c3cec8fa543f))
-   return 0
+    if (NullInputRobot__sinit ~= 0) then {
+        return 0
+    }
+    NullInputRobot__sinit := 1
+    AbstractInputRobot__clinit()
+    NullInputRobot__sv_LIBRARY_NAME := jr_str(jr_lit(jls_996790c0ce101632))
+    NullInputRobot__sv_NAME := jr_str(jr_lit(jls_0241c3cec8fa543f))
+    return 0
    return 0
 end
 procedure NullInputRobot__initFields(this)
-   NullInputRobot__uset_logUtil(this, LogUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    NullInputRobot__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure NullInputRobot__init_0(this)
-   AbstractInputRobot__init_1(this, 0)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   NullInputRobot__initFields(this)
-   return 0
+        AbstractInputRobot__init_1(this, 0)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        NullInputRobot__initFields(this)
+    return 0
    return 0
 end
 procedure NullInputRobot__new_0()
    local this
-   NullInputRobot__clinit()
-   this := jnew(jcid_NullInputRobot, jsize_NullInputRobot)
-   NullInputRobot__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    NullInputRobot__clinit()
+    this := jnew(jcid_NullInputRobot, jsize_NullInputRobot)
+    NullInputRobot__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure NullInputRobot__m_getName_0(this)
-   return NullInputRobot__sget_NAME()
-   return 0
+        return NullInputRobot__sget_NAME()
+    return 0
    return 0
 end
 procedure NullInputRobot__m_getHelpSet_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure NullInputRobot__m_getMousePoint_0(this)
-   return PointFactory__s_getInstance_2__hII(0, 0)
-   return 0
+        return PointFactory__s_getInstance_2__hII(0, 0)
+    return 0
    return 0
 end
 procedure NullInputRobot__m_keyPress_1__pO(this, p_keycode)
    local l_keycode
-   l_keycode := p_keycode
-   jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_84c084595a2c1fe7)), jr_strOf(l_keycode)), this, jr_str(jr_lit(jls_9bfb95cc01051286)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_keycode := p_keycode
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_84c084595a2c1fe7)), jr_strOf(l_keycode)), this, jr_str(jr_lit(jls_9bfb95cc01051286)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_keyRelease_1__pO(this, p_keycode)
    local l_keycode
-   l_keycode := p_keycode
-   jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_84c084595a2c1fe7)), jr_strOf(l_keycode)), this, jr_str(jr_lit(jls_821e452561101cf0)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_keycode := p_keycode
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_84c084595a2c1fe7)), jr_strOf(l_keycode)), this, jr_str(jr_lit(jls_821e452561101cf0)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mouseMove_2__pOO(this, p_x, p_y)
    local l_x, l_y
-   l_x := p_x
-   l_y := p_y
-   jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_48e1207d20ba9317)), jr_strOf(l_x)), jr_str(jr_lit(jls_456c9631206d9bd6))), jr_strOf(l_y)), this, jr_str(jr_lit(jls_ea8bd4e85d20abec)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_x := p_x
+    l_y := p_y
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_48e1207d20ba9317)), jr_strOf(l_x)), jr_str(jr_lit(jls_456c9631206d9bd6))), jr_strOf(l_y)), this, jr_str(jr_lit(jls_ea8bd4e85d20abec)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mousePress_1__pO(this, p_buttons)
    local l_buttons
-   l_buttons := p_buttons
-   jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_102154f3dfb27544)), jr_strOf(l_buttons)), this, jr_str(jr_lit(jls_7f50a01efea05e33)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_buttons := p_buttons
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_102154f3dfb27544)), jr_strOf(l_buttons)), this, jr_str(jr_lit(jls_7f50a01efea05e33)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mouseRelease_1__pO(this, p_buttons)
    local l_buttons
-   l_buttons := p_buttons
-   jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_102154f3dfb27544)), jr_strOf(l_buttons)), this, jr_str(jr_lit(jls_b86a1444ae04c5cc)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_buttons := p_buttons
+        jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_102154f3dfb27544)), jr_strOf(l_buttons)), this, jr_str(jr_lit(jls_b86a1444ae04c5cc)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_createScreenCapture_1__pO(this, p_screenRect)
    local l_screenRect
-   l_screenRect := p_screenRect
-   return 0
-   return 0
+    l_screenRect := p_screenRect
+        return 0
+    return 0
    return 0
 end
 procedure NullInputRobot__m_delay_1__pO(this, p_ms)
    local l_ms
-   l_ms := p_ms
-   return 0
+    l_ms := p_ms
+    return 0
    return 0
 end
 procedure NullInputRobot__m_getAutoDelay_0(this)
-   return (-1)
-   return 0
+        return (-1)
+    return 0
    return 0
 end
 procedure NullInputRobot__m_getPixelColor_2__pOO(this, p_x, p_y)
    local l_x, l_y
-   l_x := p_x
-   l_y := p_y
-   return 0
-   return 0
+    l_x := p_x
+    l_y := p_y
+        return 0
+    return 0
    return 0
 end
 procedure NullInputRobot__m_isAutoWaitForIdle_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mouseWheel_1__pO(this, p_wheelAmt)
    local l_wheelAmt
-   l_wheelAmt := p_wheelAmt
-   return 0
+    l_wheelAmt := p_wheelAmt
+    return 0
    return 0
 end
 procedure NullInputRobot__m_setAutoDelay_1__pO(this, p_ms)
    local l_ms
-   l_ms := p_ms
-   return 0
+    l_ms := p_ms
+    return 0
    return 0
 end
 procedure NullInputRobot__m_setAutoWaitForIdle_1__pZ(this, p_isOn)
    local l_isOn
-   l_isOn := p_isOn
-   return 0
+    l_isOn := p_isOn
+    return 0
    return 0
 end
 procedure NullInputRobot__m_toString_0(this)
-   return jr_str(jr_lit(jls_5ea5937b81a7944b))
-   return 0
+        return jr_str(jr_lit(jls_5ea5937b81a7944b))
+    return 0
    return 0
 end
 procedure NullInputRobot__m_waitForIdle_0(this)
-   return 0
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mouseMove_1__pO(this, p_point)
    local l_point
-   l_point := p_point
-   AbstractInputRobot__m_mouseMove_1__hO(this, l_point)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_point := p_point
+        AbstractInputRobot__m_mouseMove_1__hO(this, l_point)
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mouseMoveToTarget_1__pO(this, p_rectangle)
    local l_rectangle
-   l_rectangle := p_rectangle
-   AbstractInputRobot__m_mouseMoveToTarget_1__hO(this, l_rectangle)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_rectangle := p_rectangle
+        AbstractInputRobot__m_mouseMoveToTarget_1__hO(this, l_rectangle)
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure NullInputRobot__m_mouseMoveToTarget_3__pOOO(this, p_rectangle, p_x, p_y)
    local l_rectangle, l_x, l_y
-   l_rectangle := p_rectangle
-   l_x := p_x
-   l_y := p_y
-   AbstractInputRobot__m_mouseMoveToTarget_3__hOOO(this, l_rectangle, l_x, l_y)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_rectangle := p_rectangle
+    l_x := p_x
+    l_y := p_y
+        AbstractInputRobot__m_mouseMoveToTarget_3__hOOO(this, l_rectangle, l_x, l_y)
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

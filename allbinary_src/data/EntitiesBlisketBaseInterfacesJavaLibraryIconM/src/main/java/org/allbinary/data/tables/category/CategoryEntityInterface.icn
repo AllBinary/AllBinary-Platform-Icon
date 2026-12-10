@@ -20,11 +20,11 @@
 # jabstract CategoryEntityInterface update_1
 # jglobal CategoryEntityInterface__sinit 0
 procedure CategoryEntityInterface__clinit()
-   if (CategoryEntityInterface__sinit ~= 0) then {
-      return 0
-   }
-   CategoryEntityInterface__sinit := 1
-   return 0
+    if (CategoryEntityInterface__sinit ~= 0) then {
+        return 0
+    }
+    CategoryEntityInterface__sinit := 1
+    return 0
    return 0
 end
 

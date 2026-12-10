@@ -18,69 +18,69 @@
 # jglobal QuoteHelperFactory__sinit 0
 # jglobal QuoteHelperFactory__sv_CLASSNAME 0
 procedure QuoteHelperFactory__sget_CLASSNAME()
-   QuoteHelperFactory__clinit()
-   return QuoteHelperFactory__sv_CLASSNAME
+    QuoteHelperFactory__clinit()
+    return QuoteHelperFactory__sv_CLASSNAME
    return 0
 end
 procedure QuoteHelperFactory__sset_CLASSNAME(v)
-   QuoteHelperFactory__clinit()
-   QuoteHelperFactory__sv_CLASSNAME := v
-   return v
+    QuoteHelperFactory__clinit()
+    QuoteHelperFactory__sv_CLASSNAME := v
+    return v
    return 0
 end
 # jglobal QuoteHelperFactory__sv_FACTORYNAME 0
 procedure QuoteHelperFactory__sget_FACTORYNAME()
-   QuoteHelperFactory__clinit()
-   return QuoteHelperFactory__sv_FACTORYNAME
+    QuoteHelperFactory__clinit()
+    return QuoteHelperFactory__sv_FACTORYNAME
    return 0
 end
 procedure QuoteHelperFactory__sset_FACTORYNAME(v)
-   QuoteHelperFactory__clinit()
-   QuoteHelperFactory__sv_FACTORYNAME := v
-   return v
+    QuoteHelperFactory__clinit()
+    QuoteHelperFactory__sv_FACTORYNAME := v
+    return v
    return 0
 end
 procedure QuoteHelperFactory__clinit()
-   if (QuoteHelperFactory__sinit ~= 0) then {
-      return 0
-   }
-   QuoteHelperFactory__sinit := 1
-   Object__clinit()
-   QuoteHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_62c3b51971247739))
-   QuoteHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_74eb5a11d588e947))
-   return 0
+    if (QuoteHelperFactory__sinit ~= 0) then {
+        return 0
+    }
+    QuoteHelperFactory__sinit := 1
+    Object__clinit()
+    QuoteHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_62c3b51971247739))
+    QuoteHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_74eb5a11d588e947))
+    return 0
    return 0
 end
 procedure QuoteHelperFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure QuoteHelperFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   QuoteHelperFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    QuoteHelperFactory__initFields(this)
+    return 0
    return 0
 end
 procedure QuoteHelperFactory__new_0()
    local this
-   QuoteHelperFactory__clinit()
-   this := jnew(jcid_QuoteHelperFactory, jsize_QuoteHelperFactory)
-   QuoteHelperFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    QuoteHelperFactory__clinit()
+    this := jnew(jcid_QuoteHelperFactory, jsize_QuoteHelperFactory)
+    QuoteHelperFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure QuoteHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
    local l_hashMap, l_pageContext
-   l_hashMap := p_hashMap
-   l_pageContext := p_pageContext
-   return HelperFactory__s_getInstance_4__hSSOO(QuoteHelperFactory__uget_FACTORYNAME(this), QuoteHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
-   return 0
+    l_hashMap := p_hashMap
+    l_pageContext := p_pageContext
+        return HelperFactory__s_getInstance_4__hSSOO(QuoteHelperFactory__uget_FACTORYNAME(this), QuoteHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

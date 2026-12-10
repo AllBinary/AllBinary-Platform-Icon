@@ -26,11 +26,11 @@
 # jabstract CpuInterface compareTo_1
 # jglobal CpuInterface__sinit 0
 procedure CpuInterface__clinit()
-   if (CpuInterface__sinit ~= 0) then {
-      return 0
-   }
-   CpuInterface__sinit := 1
-   return 0
+    if (CpuInterface__sinit ~= 0) then {
+        return 0
+    }
+    CpuInterface__sinit := 1
+    return 0
    return 0
 end
 

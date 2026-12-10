@@ -18,48 +18,48 @@
 # jglobal MESSAGES__sinit 0
 # jglobal MESSAGES__sv_CONTACTADMIN 0
 procedure MESSAGES__sget_CONTACTADMIN()
-   MESSAGES__clinit()
-   return MESSAGES__sv_CONTACTADMIN
+    MESSAGES__clinit()
+    return MESSAGES__sv_CONTACTADMIN
    return 0
 end
 procedure MESSAGES__sset_CONTACTADMIN(v)
-   MESSAGES__clinit()
-   MESSAGES__sv_CONTACTADMIN := v
-   return v
+    MESSAGES__clinit()
+    MESSAGES__sv_CONTACTADMIN := v
+    return v
    return 0
 end
 procedure MESSAGES__clinit()
-   if (MESSAGES__sinit ~= 0) then {
-      return 0
-   }
-   MESSAGES__sinit := 1
-   Object__clinit()
-   MESSAGES__sv_CONTACTADMIN := jr_str(jr_lit(jls_398f2bdae55b1769))
-   return 0
+    if (MESSAGES__sinit ~= 0) then {
+        return 0
+    }
+    MESSAGES__sinit := 1
+    Object__clinit()
+    MESSAGES__sv_CONTACTADMIN := jr_str(jr_lit(jls_398f2bdae55b1769))
+    return 0
    return 0
 end
 procedure MESSAGES__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure MESSAGES__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MESSAGES__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MESSAGES__initFields(this)
+    return 0
    return 0
 end
 procedure MESSAGES__new_0()
    local this
-   MESSAGES__clinit()
-   this := jnew(jcid_MESSAGES, jsize_MESSAGES)
-   MESSAGES__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    MESSAGES__clinit()
+    this := jnew(jcid_MESSAGES, jsize_MESSAGES)
+    MESSAGES__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

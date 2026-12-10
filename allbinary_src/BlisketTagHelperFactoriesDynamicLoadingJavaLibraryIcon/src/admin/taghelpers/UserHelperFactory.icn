@@ -18,69 +18,69 @@
 # jglobal UserHelperFactory__sinit 0
 # jglobal UserHelperFactory__sv_CLASSNAME 0
 procedure UserHelperFactory__sget_CLASSNAME()
-   UserHelperFactory__clinit()
-   return UserHelperFactory__sv_CLASSNAME
+    UserHelperFactory__clinit()
+    return UserHelperFactory__sv_CLASSNAME
    return 0
 end
 procedure UserHelperFactory__sset_CLASSNAME(v)
-   UserHelperFactory__clinit()
-   UserHelperFactory__sv_CLASSNAME := v
-   return v
+    UserHelperFactory__clinit()
+    UserHelperFactory__sv_CLASSNAME := v
+    return v
    return 0
 end
 # jglobal UserHelperFactory__sv_FACTORYNAME 0
 procedure UserHelperFactory__sget_FACTORYNAME()
-   UserHelperFactory__clinit()
-   return UserHelperFactory__sv_FACTORYNAME
+    UserHelperFactory__clinit()
+    return UserHelperFactory__sv_FACTORYNAME
    return 0
 end
 procedure UserHelperFactory__sset_FACTORYNAME(v)
-   UserHelperFactory__clinit()
-   UserHelperFactory__sv_FACTORYNAME := v
-   return v
+    UserHelperFactory__clinit()
+    UserHelperFactory__sv_FACTORYNAME := v
+    return v
    return 0
 end
 procedure UserHelperFactory__clinit()
-   if (UserHelperFactory__sinit ~= 0) then {
-      return 0
-   }
-   UserHelperFactory__sinit := 1
-   Object__clinit()
-   UserHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_cbacafc2dfaf4d2d))
-   UserHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_b844e845525b45f2))
-   return 0
+    if (UserHelperFactory__sinit ~= 0) then {
+        return 0
+    }
+    UserHelperFactory__sinit := 1
+    Object__clinit()
+    UserHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_cbacafc2dfaf4d2d))
+    UserHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_b844e845525b45f2))
+    return 0
    return 0
 end
 procedure UserHelperFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure UserHelperFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   UserHelperFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    UserHelperFactory__initFields(this)
+    return 0
    return 0
 end
 procedure UserHelperFactory__new_0()
    local this
-   UserHelperFactory__clinit()
-   this := jnew(jcid_UserHelperFactory, jsize_UserHelperFactory)
-   UserHelperFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    UserHelperFactory__clinit()
+    this := jnew(jcid_UserHelperFactory, jsize_UserHelperFactory)
+    UserHelperFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure UserHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
    local l_hashMap, l_pageContext
-   l_hashMap := p_hashMap
-   l_pageContext := p_pageContext
-   return HelperFactory__s_getInstance_4__hSSOO(UserHelperFactory__uget_FACTORYNAME(this), UserHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
-   return 0
+    l_hashMap := p_hashMap
+    l_pageContext := p_pageContext
+        return HelperFactory__s_getInstance_4__hSSOO(UserHelperFactory__uget_FACTORYNAME(this), UserHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

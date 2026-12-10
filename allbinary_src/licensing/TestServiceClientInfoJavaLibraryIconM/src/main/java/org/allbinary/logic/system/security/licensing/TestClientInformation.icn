@@ -17,36 +17,36 @@
 # jclass TestClientInformation extends AbeClientInformation
 # jglobal TestClientInformation__sinit 0
 procedure TestClientInformation__clinit()
-   if (TestClientInformation__sinit ~= 0) then {
-      return 0
-   }
-   TestClientInformation__sinit := 1
-   AbeClientInformation__clinit()
-   return 0
+    if (TestClientInformation__sinit ~= 0) then {
+        return 0
+    }
+    TestClientInformation__sinit := 1
+    AbeClientInformation__clinit()
+    return 0
    return 0
 end
 procedure TestClientInformation__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TestClientInformation__init_0(this)
-   AbeClientInformation__init_4(this, jr_str(jr_lit(jls_426bb9addb22d32f)), jr_str(jr_lit(jls_e9b7a6b370d950e1)), jr_str(jr_lit(jls_e1d2f0a70f0249d5)), jr_str(jr_lit(jls_8984bcfaae60008e)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TestClientInformation__initFields(this)
-   return 0
+        AbeClientInformation__init_4(this, jr_str(jr_lit(jls_426bb9addb22d32f)), jr_str(jr_lit(jls_e9b7a6b370d950e1)), jr_str(jr_lit(jls_e1d2f0a70f0249d5)), jr_str(jr_lit(jls_8984bcfaae60008e)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TestClientInformation__initFields(this)
+    return 0
    return 0
 end
 procedure TestClientInformation__new_0()
    local this
-   TestClientInformation__clinit()
-   this := jnew(jcid_TestClientInformation, jsize_TestClientInformation)
-   TestClientInformation__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TestClientInformation__clinit()
+    this := jnew(jcid_TestClientInformation, jsize_TestClientInformation)
+    TestClientInformation__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

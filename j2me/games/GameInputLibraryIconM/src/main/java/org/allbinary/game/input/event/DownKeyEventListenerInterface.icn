@@ -19,11 +19,11 @@
 # jabstract DownKeyEventListenerInterface onDownKey_1
 # jglobal DownKeyEventListenerInterface__sinit 0
 procedure DownKeyEventListenerInterface__clinit()
-   if (DownKeyEventListenerInterface__sinit ~= 0) then {
-      return 0
-   }
-   DownKeyEventListenerInterface__sinit := 1
-   return 0
+    if (DownKeyEventListenerInterface__sinit ~= 0) then {
+        return 0
+    }
+    DownKeyEventListenerInterface__sinit := 1
+    return 0
    return 0
 end
 

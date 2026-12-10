@@ -19,11 +19,11 @@
 # jabstract AnimationInterface paintThreedXYZ_4
 # jglobal AnimationInterface__sinit 0
 procedure AnimationInterface__clinit()
-   if (AnimationInterface__sinit ~= 0) then {
-      return 0
-   }
-   AnimationInterface__sinit := 1
-   return 0
+    if (AnimationInterface__sinit ~= 0) then {
+        return 0
+    }
+    AnimationInterface__sinit := 1
+    return 0
    return 0
 end
 

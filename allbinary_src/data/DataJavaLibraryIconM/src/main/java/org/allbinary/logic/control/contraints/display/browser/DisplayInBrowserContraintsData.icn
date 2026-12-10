@@ -18,100 +18,100 @@
 # jglobal DisplayInBrowserContraintsData__sinit 0
 # jglobal DisplayInBrowserContraintsData__sv_NAME 0
 procedure DisplayInBrowserContraintsData__sget_NAME()
-   DisplayInBrowserContraintsData__clinit()
-   return DisplayInBrowserContraintsData__sv_NAME
+    DisplayInBrowserContraintsData__clinit()
+    return DisplayInBrowserContraintsData__sv_NAME
    return 0
 end
 procedure DisplayInBrowserContraintsData__sset_NAME(v)
-   DisplayInBrowserContraintsData__clinit()
-   DisplayInBrowserContraintsData__sv_NAME := v
-   return v
+    DisplayInBrowserContraintsData__clinit()
+    DisplayInBrowserContraintsData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal DisplayInBrowserContraintsData__sv_FRAMEABLE 0
 procedure DisplayInBrowserContraintsData__sget_FRAMEABLE()
-   DisplayInBrowserContraintsData__clinit()
-   return DisplayInBrowserContraintsData__sv_FRAMEABLE
+    DisplayInBrowserContraintsData__clinit()
+    return DisplayInBrowserContraintsData__sv_FRAMEABLE
    return 0
 end
 procedure DisplayInBrowserContraintsData__sset_FRAMEABLE(v)
-   DisplayInBrowserContraintsData__clinit()
-   DisplayInBrowserContraintsData__sv_FRAMEABLE := v
-   return v
+    DisplayInBrowserContraintsData__clinit()
+    DisplayInBrowserContraintsData__sv_FRAMEABLE := v
+    return v
    return 0
 end
 # jglobal DisplayInBrowserContraintsData__sv_MOUNTABLE 0
 procedure DisplayInBrowserContraintsData__sget_MOUNTABLE()
-   DisplayInBrowserContraintsData__clinit()
-   return DisplayInBrowserContraintsData__sv_MOUNTABLE
+    DisplayInBrowserContraintsData__clinit()
+    return DisplayInBrowserContraintsData__sv_MOUNTABLE
    return 0
 end
 procedure DisplayInBrowserContraintsData__sset_MOUNTABLE(v)
-   DisplayInBrowserContraintsData__clinit()
-   DisplayInBrowserContraintsData__sv_MOUNTABLE := v
-   return v
+    DisplayInBrowserContraintsData__clinit()
+    DisplayInBrowserContraintsData__sv_MOUNTABLE := v
+    return v
    return 0
 end
 # jglobal DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE 0
 procedure DisplayInBrowserContraintsData__sget_QUICKFRAMEABLE()
-   DisplayInBrowserContraintsData__clinit()
-   return DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE
+    DisplayInBrowserContraintsData__clinit()
+    return DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE
    return 0
 end
 procedure DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE(v)
-   DisplayInBrowserContraintsData__clinit()
-   DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE := v
-   return v
+    DisplayInBrowserContraintsData__clinit()
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE := v
+    return v
    return 0
 end
 # jglobal DisplayInBrowserContraintsData__sv_MOUNTABLELINK 0
 procedure DisplayInBrowserContraintsData__sget_MOUNTABLELINK()
-   DisplayInBrowserContraintsData__clinit()
-   return DisplayInBrowserContraintsData__sv_MOUNTABLELINK
+    DisplayInBrowserContraintsData__clinit()
+    return DisplayInBrowserContraintsData__sv_MOUNTABLELINK
    return 0
 end
 procedure DisplayInBrowserContraintsData__sset_MOUNTABLELINK(v)
-   DisplayInBrowserContraintsData__clinit()
-   DisplayInBrowserContraintsData__sv_MOUNTABLELINK := v
-   return v
+    DisplayInBrowserContraintsData__clinit()
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK := v
+    return v
    return 0
 end
 procedure DisplayInBrowserContraintsData__clinit()
-   if (DisplayInBrowserContraintsData__sinit ~= 0) then {
-      return 0
-   }
-   DisplayInBrowserContraintsData__sinit := 1
-   Object__clinit()
-   DisplayInBrowserContraintsData__sv_NAME := jr_str(jr_lit(jls_4ddf917e376f3ff0))
-   DisplayInBrowserContraintsData__sv_FRAMEABLE := jr_str(jr_lit(jls_a290883f32015ba3))
-   DisplayInBrowserContraintsData__sv_MOUNTABLE := jr_str(jr_lit(jls_11a8078a511465f4))
-   DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE := jr_str(jr_lit(jls_7605e9dfd0338135))
-   DisplayInBrowserContraintsData__sv_MOUNTABLELINK := jr_str(jr_lit(jls_05337ff3d4803744))
-   return 0
+    if (DisplayInBrowserContraintsData__sinit ~= 0) then {
+        return 0
+    }
+    DisplayInBrowserContraintsData__sinit := 1
+    Object__clinit()
+    DisplayInBrowserContraintsData__sv_NAME := jr_str(jr_lit(jls_4ddf917e376f3ff0))
+    DisplayInBrowserContraintsData__sv_FRAMEABLE := jr_str(jr_lit(jls_a290883f32015ba3))
+    DisplayInBrowserContraintsData__sv_MOUNTABLE := jr_str(jr_lit(jls_11a8078a511465f4))
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE := jr_str(jr_lit(jls_7605e9dfd0338135))
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK := jr_str(jr_lit(jls_05337ff3d4803744))
+    return 0
    return 0
 end
 procedure DisplayInBrowserContraintsData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure DisplayInBrowserContraintsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   DisplayInBrowserContraintsData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    DisplayInBrowserContraintsData__initFields(this)
+    return 0
    return 0
 end
 procedure DisplayInBrowserContraintsData__new_0()
    local this
-   DisplayInBrowserContraintsData__clinit()
-   this := jnew(jcid_DisplayInBrowserContraintsData, jsize_DisplayInBrowserContraintsData)
-   DisplayInBrowserContraintsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    DisplayInBrowserContraintsData__clinit()
+    this := jnew(jcid_DisplayInBrowserContraintsData, jsize_DisplayInBrowserContraintsData)
+    DisplayInBrowserContraintsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

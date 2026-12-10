@@ -19,118 +19,118 @@
 # jglobal AbeClientInformationData__sinit 0
 # jglobal AbeClientInformationData__sv_instance 0
 procedure AbeClientInformationData__sget_instance()
-   AbeClientInformationData__clinit()
-   return AbeClientInformationData__sv_instance
+    AbeClientInformationData__clinit()
+    return AbeClientInformationData__sv_instance
    return 0
 end
 procedure AbeClientInformationData__sset_instance(v)
-   AbeClientInformationData__clinit()
-   AbeClientInformationData__sv_instance := v
-   return v
+    AbeClientInformationData__clinit()
+    AbeClientInformationData__sv_instance := v
+    return v
    return 0
 end
 procedure AbeClientInformationData__clinit()
-   if (AbeClientInformationData__sinit ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__sinit := 1
-   Object__clinit()
-   AbeClientInformationData__sv_instance := AbeClientInformationData__new_0()
-   return 0
+    if (AbeClientInformationData__sinit ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__sinit := 1
+    Object__clinit()
+    AbeClientInformationData__sv_instance := AbeClientInformationData__new_0()
+    return 0
    return 0
 end
 procedure AbeClientInformationData__initFields(this)
-   AbeClientInformationData__uset_KEY(this, jr_str(jr_lit(jls_da297f776a979678)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_NAME(this, jr_str(jr_lit(jls_935d7d391118d1e1)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_VERSION(this, jr_str(jr_lit(jls_3b75274f203ac863)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_SPECIALNAME(this, jr_str(jr_lit(jls_0bd9adccc5fa52a6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_LICENSEID(this, jr_str(jr_lit(jls_ca36af36c4c8a271)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_LICENSE_TYPE(this, jr_str(jr_lit(jls_507ee1f84b756249)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_PREVIOUSLICENSEID(this, jr_str(jr_lit(jls_dcc0b8a4f8979244)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_OSNAME(this, jr_str(jr_lit(jls_2ed18dea6f8b8bc6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_OSARCH(this, jr_str(jr_lit(jls_3cc75a72da28f813)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_OSVERSION(this, jr_str(jr_lit(jls_65d7bc1faa19384d)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_OS(this, jr_str(jr_lit(jls_27eab087ca5e24f9)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_HARDWARE(this, jr_str(jr_lit(jls_96d8ef75bc60621b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_LICENSESERVERS(this, jr_str(jr_lit(jls_4a62ca45b4208c50)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_NEWLICENSE(this, jr_str(jr_lit(jls_ae62ccdaa2bdcae0)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_ISNEW(this, jr_str(jr_lit(jls_09579843eade15dc)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__uset_SPECIAL(this, jr_str(jr_lit(jls_b4451f5b7390883c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    AbeClientInformationData__uset_KEY(this, jr_str(jr_lit(jls_da297f776a979678)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_NAME(this, jr_str(jr_lit(jls_935d7d391118d1e1)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_VERSION(this, jr_str(jr_lit(jls_3b75274f203ac863)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_SPECIALNAME(this, jr_str(jr_lit(jls_0bd9adccc5fa52a6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_LICENSEID(this, jr_str(jr_lit(jls_ca36af36c4c8a271)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_LICENSE_TYPE(this, jr_str(jr_lit(jls_507ee1f84b756249)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_PREVIOUSLICENSEID(this, jr_str(jr_lit(jls_dcc0b8a4f8979244)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_OSNAME(this, jr_str(jr_lit(jls_2ed18dea6f8b8bc6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_OSARCH(this, jr_str(jr_lit(jls_3cc75a72da28f813)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_OSVERSION(this, jr_str(jr_lit(jls_65d7bc1faa19384d)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_OS(this, jr_str(jr_lit(jls_27eab087ca5e24f9)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_HARDWARE(this, jr_str(jr_lit(jls_96d8ef75bc60621b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_LICENSESERVERS(this, jr_str(jr_lit(jls_4a62ca45b4208c50)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_NEWLICENSE(this, jr_str(jr_lit(jls_ae62ccdaa2bdcae0)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_ISNEW(this, jr_str(jr_lit(jls_09579843eade15dc)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__uset_SPECIAL(this, jr_str(jr_lit(jls_b4451f5b7390883c)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure AbeClientInformationData__s_getInstance_0()
-   AbeClientInformationData__clinit()
-   return AbeClientInformationData__sget_instance()
-   return 0
+    AbeClientInformationData__clinit()
+        return AbeClientInformationData__sget_instance()
+    return 0
    return 0
 end
 procedure AbeClientInformationData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbeClientInformationData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AbeClientInformationData__initFields(this)
+    return 0
    return 0
 end
 procedure AbeClientInformationData__new_0()
    local this
-   AbeClientInformationData__clinit()
-   this := jnew(jcid_AbeClientInformationData, jsize_AbeClientInformationData)
-   AbeClientInformationData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    AbeClientInformationData__clinit()
+    this := jnew(jcid_AbeClientInformationData, jsize_AbeClientInformationData)
+    AbeClientInformationData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

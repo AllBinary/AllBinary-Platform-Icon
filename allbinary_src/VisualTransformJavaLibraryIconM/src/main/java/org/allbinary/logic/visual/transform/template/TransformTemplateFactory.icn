@@ -19,97 +19,97 @@
 # jglobal TransformTemplateFactory__sinit 0
 # jglobal TransformTemplateFactory__sv_instance 0
 procedure TransformTemplateFactory__sget_instance()
-   TransformTemplateFactory__clinit()
-   return TransformTemplateFactory__sv_instance
+    TransformTemplateFactory__clinit()
+    return TransformTemplateFactory__sv_instance
    return 0
 end
 procedure TransformTemplateFactory__sset_instance(v)
-   TransformTemplateFactory__clinit()
-   TransformTemplateFactory__sv_instance := v
-   return v
+    TransformTemplateFactory__clinit()
+    TransformTemplateFactory__sv_instance := v
+    return v
    return 0
 end
 procedure TransformTemplateFactory__clinit()
-   if (TransformTemplateFactory__sinit ~= 0) then {
-      return 0
-   }
-   TransformTemplateFactory__sinit := 1
-   Object__clinit()
-   TransformTemplateFactory__sv_instance := TransformTemplateFactory__new_0()
-   return 0
+    if (TransformTemplateFactory__sinit ~= 0) then {
+        return 0
+    }
+    TransformTemplateFactory__sinit := 1
+    Object__clinit()
+    TransformTemplateFactory__sv_instance := TransformTemplateFactory__new_0()
+    return 0
    return 0
 end
 procedure TransformTemplateFactory__initFields(this)
-   TransformTemplateFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    TransformTemplateFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure TransformTemplateFactory__s_getInstance_0()
-   TransformTemplateFactory__clinit()
-   return TransformTemplateFactory__sget_instance()
-   return 0
+    TransformTemplateFactory__clinit()
+        return TransformTemplateFactory__sget_instance()
+    return 0
    return 0
 end
 procedure TransformTemplateFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TransformTemplateFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TransformTemplateFactory__initFields(this)
+    return 0
    return 0
 end
 procedure TransformTemplateFactory__new_0()
    local this
-   TransformTemplateFactory__clinit()
-   this := jnew(jcid_TransformTemplateFactory, jsize_TransformTemplateFactory)
-   TransformTemplateFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TransformTemplateFactory__clinit()
+    this := jnew(jcid_TransformTemplateFactory, jsize_TransformTemplateFactory)
+    TransformTemplateFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TransformTemplateFactory__m_getInstance_4__pOSOO(this, p_abeClientInformation, p_templateName, p_propertiesHashMap, p_pageContext)
    local l_abeClientInformation, l_templateName, l_propertiesHashMap, l_pageContext, l_transformInfoEntity, l_transformInfoInterface, l_e, l_error
-   l_abeClientInformation := p_abeClientInformation
-   l_templateName := p_templateName
-   l_propertiesHashMap := p_propertiesHashMap
-   l_pageContext := p_pageContext
-   repeat {
-      l_transformInfoEntity := TransformInfoEntityBuilder__s_getInstance_0()
-      if (jexc ~= 0) then {
-         break
-      }
-      l_transformInfoInterface := jm_get_3__hSOO(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext)
-      if (jexc ~= 0) then {
-         break
-      }
-      return jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      l_error := jr_str(jr_lit(jls_bd12bf20f9f21ceb))
-      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
-         jm_put_4__hSOSU(TransformTemplateFactory__uget_logUtil(this), jr_concat(jr_concat(l_error, l_templateName), jr_str(jr_lit(jls_cf9e900e1816773d))), this, jr_str(jr_lit(jls_e0f2c16c6a453e32)), l_e)
-         if (jexc ~= 0) then {
+    l_abeClientInformation := p_abeClientInformation
+    l_templateName := p_templateName
+    l_propertiesHashMap := p_propertiesHashMap
+    l_pageContext := p_pageContext
+        repeat {
+            l_transformInfoEntity := TransformInfoEntityBuilder__s_getInstance_0()
+            if (jexc ~= 0) then {
+                break
+            }
+            l_transformInfoInterface := jm_get_3__hSOO(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+            break
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            l_error := jr_str(jr_lit(jls_bd12bf20f9f21ceb))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+                jm_put_4__hSOSU(TransformTemplateFactory__uget_logUtil(this), jr_concat(jr_concat(l_error, l_templateName), jr_str(jr_lit(jls_cf9e900e1816773d))), this, jr_str(jr_lit(jls_e0f2c16c6a453e32)), l_e)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            }
+            jthrow(l_e)
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        if (jexc ~= 0) then {
             return 0
-         }
-      }
-      jthrow(l_e)
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+        }
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

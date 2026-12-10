@@ -21,11 +21,11 @@
 # jabstract DirectionalInterface adjustFrame_1
 # jglobal DirectionalInterface__sinit 0
 procedure DirectionalInterface__clinit()
-   if (DirectionalInterface__sinit ~= 0) then {
-      return 0
-   }
-   DirectionalInterface__sinit := 1
-   return 0
+    if (DirectionalInterface__sinit ~= 0) then {
+        return 0
+    }
+    DirectionalInterface__sinit := 1
+    return 0
    return 0
 end
 

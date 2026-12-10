@@ -18,61 +18,61 @@
 # jglobal TaxData__sinit 0
 # jglobal TaxData__sv_NAME 0
 procedure TaxData__sget_NAME()
-   TaxData__clinit()
-   return TaxData__sv_NAME
+    TaxData__clinit()
+    return TaxData__sv_NAME
    return 0
 end
 procedure TaxData__sset_NAME(v)
-   TaxData__clinit()
-   TaxData__sv_NAME := v
-   return v
+    TaxData__clinit()
+    TaxData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal TaxData__sv_RATE 0
 procedure TaxData__sget_RATE()
-   TaxData__clinit()
-   return TaxData__sv_RATE
+    TaxData__clinit()
+    return TaxData__sv_RATE
    return 0
 end
 procedure TaxData__sset_RATE(v)
-   TaxData__clinit()
-   TaxData__sv_RATE := v
-   return v
+    TaxData__clinit()
+    TaxData__sv_RATE := v
+    return v
    return 0
 end
 procedure TaxData__clinit()
-   if (TaxData__sinit ~= 0) then {
-      return 0
-   }
-   TaxData__sinit := 1
-   Object__clinit()
-   TaxData__sv_NAME := jr_str(jr_lit(jls_1bc24591cecb9666))
-   TaxData__sv_RATE := jr_str(jr_lit(jls_873f9b43ca274821))
-   return 0
+    if (TaxData__sinit ~= 0) then {
+        return 0
+    }
+    TaxData__sinit := 1
+    Object__clinit()
+    TaxData__sv_NAME := jr_str(jr_lit(jls_1bc24591cecb9666))
+    TaxData__sv_RATE := jr_str(jr_lit(jls_873f9b43ca274821))
+    return 0
    return 0
 end
 procedure TaxData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TaxData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TaxData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TaxData__initFields(this)
+    return 0
    return 0
 end
 procedure TaxData__new_0()
    local this
-   TaxData__clinit()
-   this := jnew(jcid_TaxData, jsize_TaxData)
-   TaxData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TaxData__clinit()
+    this := jnew(jcid_TaxData, jsize_TaxData)
+    TaxData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

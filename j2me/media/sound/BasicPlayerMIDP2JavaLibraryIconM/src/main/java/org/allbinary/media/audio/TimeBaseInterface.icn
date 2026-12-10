@@ -19,11 +19,11 @@
 # jabstract TimeBaseInterface setTimeBase_1
 # jglobal TimeBaseInterface__sinit 0
 procedure TimeBaseInterface__clinit()
-   if (TimeBaseInterface__sinit ~= 0) then {
-      return 0
-   }
-   TimeBaseInterface__sinit := 1
-   return 0
+    if (TimeBaseInterface__sinit ~= 0) then {
+        return 0
+    }
+    TimeBaseInterface__sinit := 1
+    return 0
    return 0
 end
 

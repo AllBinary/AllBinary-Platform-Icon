@@ -19,135 +19,135 @@
 # jglobal OpenGLCapabilities__sinit 0
 # jglobal OpenGLCapabilities__sv_instance 0
 procedure OpenGLCapabilities__sget_instance()
-   OpenGLCapabilities__clinit()
-   return OpenGLCapabilities__sv_instance
+    OpenGLCapabilities__clinit()
+    return OpenGLCapabilities__sv_instance
    return 0
 end
 procedure OpenGLCapabilities__sset_instance(v)
-   OpenGLCapabilities__clinit()
-   OpenGLCapabilities__sv_instance := v
-   return v
+    OpenGLCapabilities__clinit()
+    OpenGLCapabilities__sv_instance := v
+    return v
    return 0
 end
 procedure OpenGLCapabilities__clinit()
-   if (OpenGLCapabilities__sinit ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__sinit := 1
-   Object__clinit()
-   OpenGLCapabilities__sv_instance := OpenGLCapabilities__new_0()
-   return 0
+    if (OpenGLCapabilities__sinit ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__sinit := 1
+    Object__clinit()
+    OpenGLCapabilities__sv_instance := OpenGLCapabilities__new_0()
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__initFields(this)
-   OpenGLCapabilities__uset_CUSTOM_GL_SURFACE_VIEW(this, 1)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_1_0(this, jr_str(jr_lit(jls_5b636640afa5aa68)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_1_1(this, jr_str(jr_lit(jls_a1ef1692795cc0bf)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_2_0(this, jr_str(jr_lit(jls_7dd77b763caadff6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_3_0(this, jr_str(jr_lit(jls_35df230b8e7b7b09)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_3_1(this, jr_str(jr_lit(jls_f3965c1a540ff099)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_3_2(this, jr_str(jr_lit(jls_2b3fc55dbd3066bb)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_VERSION_HIGHER_THAN_EXISTS(this, jr_str(jr_lit(jls_79c28f309d386b23)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_glVersion(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_shaderVersion(this, 0)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_glInstanceVersion(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__uset_maxTextureSize(this, 64)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    OpenGLCapabilities__uset_CUSTOM_GL_SURFACE_VIEW(this, 1)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_1_0(this, jr_str(jr_lit(jls_5b636640afa5aa68)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_1_1(this, jr_str(jr_lit(jls_a1ef1692795cc0bf)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_2_0(this, jr_str(jr_lit(jls_7dd77b763caadff6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_3_0(this, jr_str(jr_lit(jls_35df230b8e7b7b09)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_3_1(this, jr_str(jr_lit(jls_f3965c1a540ff099)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_3_2(this, jr_str(jr_lit(jls_2b3fc55dbd3066bb)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_VERSION_HIGHER_THAN_EXISTS(this, jr_str(jr_lit(jls_79c28f309d386b23)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_glVersion(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_shaderVersion(this, 0)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_glInstanceVersion(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__uset_maxTextureSize(this, 64)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__s_getInstance_0()
-   OpenGLCapabilities__clinit()
-   return OpenGLCapabilities__sget_instance()
-   return 0
+    OpenGLCapabilities__clinit()
+        return OpenGLCapabilities__sget_instance()
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   OpenGLCapabilities__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    OpenGLCapabilities__initFields(this)
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__new_0()
    local this
-   OpenGLCapabilities__clinit()
-   this := jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities)
-   OpenGLCapabilities__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    OpenGLCapabilities__clinit()
+    this := jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities)
+    OpenGLCapabilities__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure OpenGLCapabilities__m_isInitialized_0(this)
-   return 1
-   return 0
+        return 1
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
    local l_gl
-   l_gl := p_gl
-   return 0
+    l_gl := p_gl
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__m_isGlExtensionDrawTexture_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__m_getGlVersion_0(this)
-   return OpenGLCapabilities__uget_glVersion(this)
-   return 0
+        return OpenGLCapabilities__uget_glVersion(this)
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__m_isVertexBufferObjectSupport_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure OpenGLCapabilities__m_isTextureSizeValid_1__pI(this, p_widthAndHeight)
    local l_widthAndHeight
-   l_widthAndHeight := p_widthAndHeight
-   return 1
-   return 0
+    l_widthAndHeight := p_widthAndHeight
+        return 1
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

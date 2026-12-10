@@ -18,113 +18,113 @@
 # jglobal NameSpaceRequestParamData__sinit 0
 # jglobal NameSpaceRequestParamData__sv_NAME 0
 procedure NameSpaceRequestParamData__sget_NAME()
-   NameSpaceRequestParamData__clinit()
-   return NameSpaceRequestParamData__sv_NAME
+    NameSpaceRequestParamData__clinit()
+    return NameSpaceRequestParamData__sv_NAME
    return 0
 end
 procedure NameSpaceRequestParamData__sset_NAME(v)
-   NameSpaceRequestParamData__clinit()
-   NameSpaceRequestParamData__sv_NAME := v
-   return v
+    NameSpaceRequestParamData__clinit()
+    NameSpaceRequestParamData__sv_NAME := v
+    return v
    return 0
 end
 # jglobal NameSpaceRequestParamData__sv_VALUE 0
 procedure NameSpaceRequestParamData__sget_VALUE()
-   NameSpaceRequestParamData__clinit()
-   return NameSpaceRequestParamData__sv_VALUE
+    NameSpaceRequestParamData__clinit()
+    return NameSpaceRequestParamData__sv_VALUE
    return 0
 end
 procedure NameSpaceRequestParamData__sset_VALUE(v)
-   NameSpaceRequestParamData__clinit()
-   NameSpaceRequestParamData__sv_VALUE := v
-   return v
+    NameSpaceRequestParamData__clinit()
+    NameSpaceRequestParamData__sv_VALUE := v
+    return v
    return 0
 end
 # jglobal NameSpaceRequestParamData__sv_PROPERTIES 0
 procedure NameSpaceRequestParamData__sget_PROPERTIES()
-   NameSpaceRequestParamData__clinit()
-   return NameSpaceRequestParamData__sv_PROPERTIES
+    NameSpaceRequestParamData__clinit()
+    return NameSpaceRequestParamData__sv_PROPERTIES
    return 0
 end
 procedure NameSpaceRequestParamData__sset_PROPERTIES(v)
-   NameSpaceRequestParamData__clinit()
-   NameSpaceRequestParamData__sv_PROPERTIES := v
-   return v
+    NameSpaceRequestParamData__clinit()
+    NameSpaceRequestParamData__sv_PROPERTIES := v
+    return v
    return 0
 end
 # jglobal NameSpaceRequestParamData__sv_SEP 0
 procedure NameSpaceRequestParamData__sget_SEP()
-   NameSpaceRequestParamData__clinit()
-   return NameSpaceRequestParamData__sv_SEP
+    NameSpaceRequestParamData__clinit()
+    return NameSpaceRequestParamData__sv_SEP
    return 0
 end
 procedure NameSpaceRequestParamData__sset_SEP(v)
-   NameSpaceRequestParamData__clinit()
-   NameSpaceRequestParamData__sv_SEP := v
-   return v
+    NameSpaceRequestParamData__clinit()
+    NameSpaceRequestParamData__sv_SEP := v
+    return v
    return 0
 end
 # jglobal NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR 0
 procedure NameSpaceRequestParamData__sget_PROPERTIESSEPARATOR()
-   NameSpaceRequestParamData__clinit()
-   return NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR
+    NameSpaceRequestParamData__clinit()
+    return NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR
    return 0
 end
 procedure NameSpaceRequestParamData__sset_PROPERTIESSEPARATOR(v)
-   NameSpaceRequestParamData__clinit()
-   NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR := v
-   return v
+    NameSpaceRequestParamData__clinit()
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR := v
+    return v
    return 0
 end
 # jglobal NameSpaceRequestParamData__sv_DOCUMENT 0
 procedure NameSpaceRequestParamData__sget_DOCUMENT()
-   NameSpaceRequestParamData__clinit()
-   return NameSpaceRequestParamData__sv_DOCUMENT
+    NameSpaceRequestParamData__clinit()
+    return NameSpaceRequestParamData__sv_DOCUMENT
    return 0
 end
 procedure NameSpaceRequestParamData__sset_DOCUMENT(v)
-   NameSpaceRequestParamData__clinit()
-   NameSpaceRequestParamData__sv_DOCUMENT := v
-   return v
+    NameSpaceRequestParamData__clinit()
+    NameSpaceRequestParamData__sv_DOCUMENT := v
+    return v
    return 0
 end
 procedure NameSpaceRequestParamData__clinit()
-   if (NameSpaceRequestParamData__sinit ~= 0) then {
-      return 0
-   }
-   NameSpaceRequestParamData__sinit := 1
-   Object__clinit()
-   NameSpaceRequestParamData__sv_NAME := jr_str(jr_lit(jls_aeb9006294a78d39))
-   NameSpaceRequestParamData__sv_VALUE := jr_str(jr_lit(jls_c5da34d2984e87e6))
-   NameSpaceRequestParamData__sv_PROPERTIES := jr_str(jr_lit(jls_11c357e09ea8c4cd))
-   NameSpaceRequestParamData__sv_SEP := jr_str(jr_lit(jls_cbfaabffe8e1237b))
-   NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR := jr_str(jr_lit(jls_b85e9920c860c0da))
-   NameSpaceRequestParamData__sv_DOCUMENT := jr_str(jr_lit(jls_9ac37fbfb3ae1fdb))
-   return 0
+    if (NameSpaceRequestParamData__sinit ~= 0) then {
+        return 0
+    }
+    NameSpaceRequestParamData__sinit := 1
+    Object__clinit()
+    NameSpaceRequestParamData__sv_NAME := jr_str(jr_lit(jls_aeb9006294a78d39))
+    NameSpaceRequestParamData__sv_VALUE := jr_str(jr_lit(jls_c5da34d2984e87e6))
+    NameSpaceRequestParamData__sv_PROPERTIES := jr_str(jr_lit(jls_11c357e09ea8c4cd))
+    NameSpaceRequestParamData__sv_SEP := jr_str(jr_lit(jls_cbfaabffe8e1237b))
+    NameSpaceRequestParamData__sv_PROPERTIESSEPARATOR := jr_str(jr_lit(jls_b85e9920c860c0da))
+    NameSpaceRequestParamData__sv_DOCUMENT := jr_str(jr_lit(jls_9ac37fbfb3ae1fdb))
+    return 0
    return 0
 end
 procedure NameSpaceRequestParamData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure NameSpaceRequestParamData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   NameSpaceRequestParamData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    NameSpaceRequestParamData__initFields(this)
+    return 0
    return 0
 end
 procedure NameSpaceRequestParamData__new_0()
    local this
-   NameSpaceRequestParamData__clinit()
-   this := jnew(jcid_NameSpaceRequestParamData, jsize_NameSpaceRequestParamData)
-   NameSpaceRequestParamData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    NameSpaceRequestParamData__clinit()
+    this := jnew(jcid_NameSpaceRequestParamData, jsize_NameSpaceRequestParamData)
+    NameSpaceRequestParamData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

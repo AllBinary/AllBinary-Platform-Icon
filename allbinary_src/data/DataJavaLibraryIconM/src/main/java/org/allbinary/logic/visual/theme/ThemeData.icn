@@ -19,70 +19,70 @@
 # jglobal ThemeData__sinit 0
 # jglobal ThemeData__sv_instance 0
 procedure ThemeData__sget_instance()
-   ThemeData__clinit()
-   return ThemeData__sv_instance
+    ThemeData__clinit()
+    return ThemeData__sv_instance
    return 0
 end
 procedure ThemeData__sset_instance(v)
-   ThemeData__clinit()
-   ThemeData__sv_instance := v
-   return v
+    ThemeData__clinit()
+    ThemeData__sv_instance := v
+    return v
    return 0
 end
 procedure ThemeData__clinit()
-   if (ThemeData__sinit ~= 0) then {
-      return 0
-   }
-   ThemeData__sinit := 1
-   Object__clinit()
-   ThemeData__sv_instance := ThemeData__new_0()
-   return 0
+    if (ThemeData__sinit ~= 0) then {
+        return 0
+    }
+    ThemeData__sinit := 1
+    Object__clinit()
+    ThemeData__sv_instance := ThemeData__new_0()
+    return 0
    return 0
 end
 procedure ThemeData__initFields(this)
-   ThemeData__uset_NAME(this, jr_str(jr_lit(jls_d3ef010bf6caacda)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ThemeData__uset_PATH(this, jr_str(jr_lit(jls_f2860f8a8e8b0e46)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ThemeData__uset_PREVIEW_IMAGE_NAME(this, jr_str(jr_lit(jls_5e91f60aaddc7d31)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ThemeData__uset_PREVIEW_IMAGE_PATH(this, jr_str(jr_lit(jls_68acd7dda8cb94bc)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ThemeData__uset_NAME(this, jr_str(jr_lit(jls_d3ef010bf6caacda)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ThemeData__uset_PATH(this, jr_str(jr_lit(jls_f2860f8a8e8b0e46)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ThemeData__uset_PREVIEW_IMAGE_NAME(this, jr_str(jr_lit(jls_5e91f60aaddc7d31)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ThemeData__uset_PREVIEW_IMAGE_PATH(this, jr_str(jr_lit(jls_68acd7dda8cb94bc)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ThemeData__s_getInstance_0()
-   ThemeData__clinit()
-   return ThemeData__sget_instance()
-   return 0
+    ThemeData__clinit()
+        return ThemeData__sget_instance()
+    return 0
    return 0
 end
 procedure ThemeData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   ThemeData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    ThemeData__initFields(this)
+    return 0
    return 0
 end
 procedure ThemeData__new_0()
    local this
-   ThemeData__clinit()
-   this := jnew(jcid_ThemeData, jsize_ThemeData)
-   ThemeData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ThemeData__clinit()
+    this := jnew(jcid_ThemeData, jsize_ThemeData)
+    ThemeData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

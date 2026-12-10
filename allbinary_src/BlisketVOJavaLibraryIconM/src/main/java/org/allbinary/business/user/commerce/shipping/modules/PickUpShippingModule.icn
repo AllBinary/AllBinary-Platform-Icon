@@ -18,65 +18,65 @@
 # jfield PickUpShippingModule commonStrings name description
 # jglobal PickUpShippingModule__sinit 0
 procedure PickUpShippingModule__clinit()
-   if (PickUpShippingModule__sinit ~= 0) then {
-      return 0
-   }
-   PickUpShippingModule__sinit := 1
-   Object__clinit()
-   return 0
+    if (PickUpShippingModule__sinit ~= 0) then {
+        return 0
+    }
+    PickUpShippingModule__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure PickUpShippingModule__initFields(this)
-   PickUpShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PickUpShippingModule__uset_name(this, jr_str(jr_lit(jls_8e214b0efce5fe03)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PickUpShippingModule__uset_description(this, jr_str(jr_lit(jls_b6585223f54b9261)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    PickUpShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PickUpShippingModule__uset_name(this, jr_str(jr_lit(jls_8e214b0efce5fe03)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PickUpShippingModule__uset_description(this, jr_str(jr_lit(jls_b6585223f54b9261)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure PickUpShippingModule__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PickUpShippingModule__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PickUpShippingModule__initFields(this)
+    return 0
    return 0
 end
 procedure PickUpShippingModule__new_0()
    local this
-   PickUpShippingModule__clinit()
-   this := jnew(jcid_PickUpShippingModule, jsize_PickUpShippingModule)
-   PickUpShippingModule__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PickUpShippingModule__clinit()
+    this := jnew(jcid_PickUpShippingModule, jsize_PickUpShippingModule)
+    PickUpShippingModule__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure PickUpShippingModule__m_getCost_1__pO(this, p_order)
    local l_order
-   l_order := p_order
-   return Money__new_0()
-   return 0
+    l_order := p_order
+        return Money__new_0()
+    return 0
    return 0
 end
 procedure PickUpShippingModule__m_getDescription_0(this)
-   return PickUpShippingModule__uget_description(this)
-   return 0
+        return PickUpShippingModule__uget_description(this)
+    return 0
    return 0
 end
 procedure PickUpShippingModule__m_getName_0(this)
-   return PickUpShippingModule__uget_name(this)
-   return 0
+        return PickUpShippingModule__uget_name(this)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

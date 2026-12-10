@@ -18,48 +18,48 @@
 # jglobal GenericProfileData__sinit 0
 # jglobal GenericProfileData__sv_NAME 0
 procedure GenericProfileData__sget_NAME()
-   GenericProfileData__clinit()
-   return GenericProfileData__sv_NAME
+    GenericProfileData__clinit()
+    return GenericProfileData__sv_NAME
    return 0
 end
 procedure GenericProfileData__sset_NAME(v)
-   GenericProfileData__clinit()
-   GenericProfileData__sv_NAME := v
-   return v
+    GenericProfileData__clinit()
+    GenericProfileData__sv_NAME := v
+    return v
    return 0
 end
 procedure GenericProfileData__clinit()
-   if (GenericProfileData__sinit ~= 0) then {
-      return 0
-   }
-   GenericProfileData__sinit := 1
-   Object__clinit()
-   GenericProfileData__sv_NAME := jr_str(jr_lit(jls_d1ccda1508b4b616))
-   return 0
+    if (GenericProfileData__sinit ~= 0) then {
+        return 0
+    }
+    GenericProfileData__sinit := 1
+    Object__clinit()
+    GenericProfileData__sv_NAME := jr_str(jr_lit(jls_d1ccda1508b4b616))
+    return 0
    return 0
 end
 procedure GenericProfileData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure GenericProfileData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GenericProfileData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GenericProfileData__initFields(this)
+    return 0
    return 0
 end
 procedure GenericProfileData__new_0()
    local this
-   GenericProfileData__clinit()
-   this := jnew(jcid_GenericProfileData, jsize_GenericProfileData)
-   GenericProfileData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GenericProfileData__clinit()
+    this := jnew(jcid_GenericProfileData, jsize_GenericProfileData)
+    GenericProfileData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

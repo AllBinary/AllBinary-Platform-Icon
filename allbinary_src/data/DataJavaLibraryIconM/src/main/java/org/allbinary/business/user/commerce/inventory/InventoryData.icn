@@ -18,47 +18,47 @@
 # jglobal InventoryData__sinit 0
 # jglobal InventoryData__sv_INVENTORY 0
 procedure InventoryData__sget_INVENTORY()
-   InventoryData__clinit()
-   return InventoryData__sv_INVENTORY
+    InventoryData__clinit()
+    return InventoryData__sv_INVENTORY
    return 0
 end
 procedure InventoryData__sset_INVENTORY(v)
-   InventoryData__clinit()
-   InventoryData__sv_INVENTORY := v
-   return v
+    InventoryData__clinit()
+    InventoryData__sv_INVENTORY := v
+    return v
    return 0
 end
 procedure InventoryData__clinit()
-   if (InventoryData__sinit ~= 0) then {
-      return 0
-   }
-   InventoryData__sinit := 1
-   Object__clinit()
-   InventoryData__sv_INVENTORY := jr_str(jr_lit(jls_ad145ee41467bbd1))
-   return 0
+    if (InventoryData__sinit ~= 0) then {
+        return 0
+    }
+    InventoryData__sinit := 1
+    Object__clinit()
+    InventoryData__sv_INVENTORY := jr_str(jr_lit(jls_ad145ee41467bbd1))
+    return 0
    return 0
 end
 procedure InventoryData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure InventoryData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return InventoryData__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return InventoryData__initFields(this)
    return 0
 end
 procedure InventoryData__new_0()
    local this
-   InventoryData__clinit()
-   this := jnew(jcid_InventoryData, jsize_InventoryData)
-   InventoryData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    InventoryData__clinit()
+    this := jnew(jcid_InventoryData, jsize_InventoryData)
+    InventoryData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

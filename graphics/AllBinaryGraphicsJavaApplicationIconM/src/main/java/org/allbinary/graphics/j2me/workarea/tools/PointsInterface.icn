@@ -19,11 +19,11 @@
 # jabstract PointsInterface addPoints_1
 # jglobal PointsInterface__sinit 0
 procedure PointsInterface__clinit()
-   if (PointsInterface__sinit ~= 0) then {
-      return 0
-   }
-   PointsInterface__sinit := 1
-   return 0
+    if (PointsInterface__sinit ~= 0) then {
+        return 0
+    }
+    PointsInterface__sinit := 1
+    return 0
    return 0
 end
 

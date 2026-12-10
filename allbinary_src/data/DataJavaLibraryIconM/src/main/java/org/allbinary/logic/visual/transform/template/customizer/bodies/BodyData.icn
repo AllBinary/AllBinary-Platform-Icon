@@ -19,66 +19,66 @@
 # jglobal BodyData__sinit 0
 # jglobal BodyData__sv_instance 0
 procedure BodyData__sget_instance()
-   BodyData__clinit()
-   return BodyData__sv_instance
+    BodyData__clinit()
+    return BodyData__sv_instance
    return 0
 end
 procedure BodyData__sset_instance(v)
-   BodyData__clinit()
-   BodyData__sv_instance := v
-   return v
+    BodyData__clinit()
+    BodyData__sv_instance := v
+    return v
    return 0
 end
 procedure BodyData__clinit()
-   if (BodyData__sinit ~= 0) then {
-      return 0
-   }
-   BodyData__sinit := 1
-   Object__clinit()
-   BodyData__sv_instance := BodyData__new_0()
-   return 0
+    if (BodyData__sinit ~= 0) then {
+        return 0
+    }
+    BodyData__sinit := 1
+    Object__clinit()
+    BodyData__sv_instance := BodyData__new_0()
+    return 0
    return 0
 end
 procedure BodyData__initFields(this)
-   BodyData__uset_NAME(this, jr_str(jr_lit(jls_5dc3927619e7ac40)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BodyData__uset_VIEWNAMEKEY(this, jr_str(jr_lit(jls_480d753369c210de)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BodyData__uset_MIN(this, 0)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    BodyData__uset_NAME(this, jr_str(jr_lit(jls_5dc3927619e7ac40)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BodyData__uset_VIEWNAMEKEY(this, jr_str(jr_lit(jls_480d753369c210de)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BodyData__uset_MIN(this, 0)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure BodyData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   BodyData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    BodyData__initFields(this)
+    return 0
    return 0
 end
 procedure BodyData__new_0()
    local this
-   BodyData__clinit()
-   this := jnew(jcid_BodyData, jsize_BodyData)
-   BodyData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    BodyData__clinit()
+    this := jnew(jcid_BodyData, jsize_BodyData)
+    BodyData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure BodyData__s_getInstance_0()
-   BodyData__clinit()
-   return BodyData__sget_instance()
-   return 0
+    BodyData__clinit()
+        return BodyData__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

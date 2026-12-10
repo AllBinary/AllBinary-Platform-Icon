@@ -17,36 +17,36 @@
 # jclass AbFileItemFactory extends DefaultFileItemFactory
 # jglobal AbFileItemFactory__sinit 0
 procedure AbFileItemFactory__clinit()
-   if (AbFileItemFactory__sinit ~= 0) then {
-      return 0
-   }
-   AbFileItemFactory__sinit := 1
-   DefaultFileItemFactory__clinit()
-   return 0
+    if (AbFileItemFactory__sinit ~= 0) then {
+        return 0
+    }
+    AbFileItemFactory__sinit := 1
+    DefaultFileItemFactory__clinit()
+    return 0
    return 0
 end
 procedure AbFileItemFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure AbFileItemFactory__init_0(this)
-   DefaultFileItemFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AbFileItemFactory__initFields(this)
-   return 0
+        DefaultFileItemFactory__init_0(this)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        AbFileItemFactory__initFields(this)
+    return 0
    return 0
 end
 procedure AbFileItemFactory__new_0()
    local this
-   AbFileItemFactory__clinit()
-   this := jnew(jcid_AbFileItemFactory, jsize_AbFileItemFactory)
-   AbFileItemFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    AbFileItemFactory__clinit()
+    this := jnew(jcid_AbFileItemFactory, jsize_AbFileItemFactory)
+    AbFileItemFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 

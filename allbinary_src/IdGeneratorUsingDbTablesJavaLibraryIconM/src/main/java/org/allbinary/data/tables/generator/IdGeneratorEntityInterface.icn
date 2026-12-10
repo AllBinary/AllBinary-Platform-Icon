@@ -21,11 +21,11 @@
 # jabstract IdGeneratorEntityInterface update_1
 # jglobal IdGeneratorEntityInterface__sinit 0
 procedure IdGeneratorEntityInterface__clinit()
-   if (IdGeneratorEntityInterface__sinit ~= 0) then {
-      return 0
-   }
-   IdGeneratorEntityInterface__sinit := 1
-   return 0
+    if (IdGeneratorEntityInterface__sinit ~= 0) then {
+        return 0
+    }
+    IdGeneratorEntityInterface__sinit := 1
+    return 0
    return 0
 end
 

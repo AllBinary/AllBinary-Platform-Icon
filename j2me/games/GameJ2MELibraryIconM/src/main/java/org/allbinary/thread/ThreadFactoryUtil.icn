@@ -19,134 +19,134 @@
 # jglobal ThreadFactoryUtil__sinit 0
 # jglobal ThreadFactoryUtil__sv_instance 0
 procedure ThreadFactoryUtil__sget_instance()
-   ThreadFactoryUtil__clinit()
-   return ThreadFactoryUtil__sv_instance
+    ThreadFactoryUtil__clinit()
+    return ThreadFactoryUtil__sv_instance
    return 0
 end
 procedure ThreadFactoryUtil__sset_instance(v)
-   ThreadFactoryUtil__clinit()
-   ThreadFactoryUtil__sv_instance := v
-   return v
+    ThreadFactoryUtil__clinit()
+    ThreadFactoryUtil__sv_instance := v
+    return v
    return 0
 end
 procedure ThreadFactoryUtil__clinit()
-   if (ThreadFactoryUtil__sinit ~= 0) then {
-      return 0
-   }
-   ThreadFactoryUtil__sinit := 1
-   Object__clinit()
-   ThreadFactoryUtil__sv_instance := ThreadFactoryUtil__new_0()
-   return 0
+    if (ThreadFactoryUtil__sinit ~= 0) then {
+        return 0
+    }
+    ThreadFactoryUtil__sinit := 1
+    Object__clinit()
+    ThreadFactoryUtil__sv_instance := ThreadFactoryUtil__new_0()
+    return 0
    return 0
 end
 procedure ThreadFactoryUtil__initFields(this)
-   ThreadFactoryUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    ThreadFactoryUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure ThreadFactoryUtil__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return ThreadFactoryUtil__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return ThreadFactoryUtil__initFields(this)
    return 0
 end
 procedure ThreadFactoryUtil__new_0()
    local this
-   ThreadFactoryUtil__clinit()
-   this := jnew(jcid_ThreadFactoryUtil, jsize_ThreadFactoryUtil)
-   ThreadFactoryUtil__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    ThreadFactoryUtil__clinit()
+    this := jnew(jcid_ThreadFactoryUtil, jsize_ThreadFactoryUtil)
+    ThreadFactoryUtil__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure ThreadFactoryUtil__s_getInstance_0()
-   ThreadFactoryUtil__clinit()
-   return ThreadFactoryUtil__sget_instance()
-   return 0
+    ThreadFactoryUtil__clinit()
+        return ThreadFactoryUtil__sget_instance()
+    return 0
    return 0
 end
 procedure ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this, p_runnable)
    local l_runnable
-   l_runnable := p_runnable
-   return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
-   return 0
+    l_runnable := p_runnable
+        return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+    return 0
    return 0
 end
 procedure ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this, p_runnable)
    local l_runnable
-   l_runnable := p_runnable
-   return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
-   return 0
+    l_runnable := p_runnable
+        return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+    return 0
    return 0
 end
 procedure ThreadFactoryUtil__m_getInstanceType_2__pOI(this, p_runnable, p_type)
    local l_runnable, l_type, l_commonStrings, l_demoGameSingleThreadStartRunnable, l_primaryThreadPool, l_thread
-   l_runnable := p_runnable
-   l_type := p_type
-   l_commonStrings := CommonStrings__s_getInstance_0()
-   if (jexc ~= 0) then {
-      return 0
-   }
-   if (J2MEUtil__s_isHTML_0() ~= 0) then {
-      if (if (l_type = DemoCanvas__sget_TYPE()) then &null else (l_type = AllBinaryGameCanvas__sget_TYPE())) then {
-         l_demoGameSingleThreadStartRunnable := RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable)
-         if (jexc ~= 0) then {
+    l_runnable := p_runnable
+    l_type := p_type
+        l_commonStrings := CommonStrings__s_getInstance_0()
+        if (jexc ~= 0) then {
             return 0
-         }
-         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f3b8e0761c17e851))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
-         if (jexc ~= 0) then {
+        }
+        if (J2MEUtil__s_isHTML_0() ~= 0) then {
+            if (if (l_type = DemoCanvas__sget_TYPE()) then &null else (l_type = AllBinaryGameCanvas__sget_TYPE())) then {
+                l_demoGameSingleThreadStartRunnable := RunnableCanvasSingleThreadStartRunnable__new_1(l_runnable)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f3b8e0761c17e851))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                l_primaryThreadPool := PrimaryThreadPool__s_getInstance_0()
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            } else {
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5d7dbc3ff0239ef0))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                l_primaryThreadPool := PrimaryThreadPool__s_getInstance_0()
+                if (jexc ~= 0) then {
+                    return 0
+                }
+                jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+                if (jexc ~= 0) then {
+                    return 0
+                }
+            }
+        }
+        l_thread := Thread__new_2(l_runnable, jm_toString_0(l_runnable))
+        if (jexc ~= 0) then {
             return 0
-         }
-         l_primaryThreadPool := PrimaryThreadPool__s_getInstance_0()
-         if (jexc ~= 0) then {
+        }
+        jm_putF_3__hSOS(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings))
+        if (jexc ~= 0) then {
             return 0
-         }
-         jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
-         if (jexc ~= 0) then {
-            return 0
-         }
-      } else {
-         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5d7dbc3ff0239ef0))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
-         if (jexc ~= 0) then {
-            return 0
-         }
-         l_primaryThreadPool := PrimaryThreadPool__s_getInstance_0()
-         if (jexc ~= 0) then {
-            return 0
-         }
-         jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
-         if (jexc ~= 0) then {
-            return 0
-         }
-      }
-   }
-   l_thread := Thread__new_2(l_runnable, jm_toString_0(l_runnable))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   jm_putF_3__hSOS(ThreadFactoryUtil__uget_logUtil(this), jm_toString_0(l_thread), this, jgetf_CONSTRUCTOR(l_commonStrings))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return l_thread
-   return 0
+        }
+        return l_thread
+    return 0
    return 0
 end
 procedure ThreadFactoryUtil__m_start_1__pO(this, p_thread)
    local l_thread
-   l_thread := p_thread
-   jm_start_0(l_thread)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_thread := p_thread
+        jm_start_0(l_thread)
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

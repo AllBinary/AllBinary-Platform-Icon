@@ -20,11 +20,11 @@
 # jabstract PriorityRunnable reset_0
 # jglobal PriorityRunnable__sinit 0
 procedure PriorityRunnable__clinit()
-   if (PriorityRunnable__sinit ~= 0) then {
-      return 0
-   }
-   PriorityRunnable__sinit := 1
-   return 0
+    if (PriorityRunnable__sinit ~= 0) then {
+        return 0
+    }
+    PriorityRunnable__sinit := 1
+    return 0
    return 0
 end
 

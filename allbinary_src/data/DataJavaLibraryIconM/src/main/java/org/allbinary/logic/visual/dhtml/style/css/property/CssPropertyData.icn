@@ -19,62 +19,62 @@
 # jglobal CssPropertyData__sinit 0
 # jglobal CssPropertyData__sv_instance 0
 procedure CssPropertyData__sget_instance()
-   CssPropertyData__clinit()
-   return CssPropertyData__sv_instance
+    CssPropertyData__clinit()
+    return CssPropertyData__sv_instance
    return 0
 end
 procedure CssPropertyData__sset_instance(v)
-   CssPropertyData__clinit()
-   CssPropertyData__sv_instance := v
-   return v
+    CssPropertyData__clinit()
+    CssPropertyData__sv_instance := v
+    return v
    return 0
 end
 procedure CssPropertyData__clinit()
-   if (CssPropertyData__sinit ~= 0) then {
-      return 0
-   }
-   CssPropertyData__sinit := 1
-   Object__clinit()
-   CssPropertyData__sv_instance := CssPropertyData__new_0()
-   return 0
+    if (CssPropertyData__sinit ~= 0) then {
+        return 0
+    }
+    CssPropertyData__sinit := 1
+    Object__clinit()
+    CssPropertyData__sv_instance := CssPropertyData__new_0()
+    return 0
    return 0
 end
 procedure CssPropertyData__initFields(this)
-   CssPropertyData__uset_NAME(this, jr_str(jr_lit(jls_543f69fb3a161e80)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CssPropertyData__uset_VALUES(this, jr_str(jr_lit(jls_6a7ce031d8f8b640)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    CssPropertyData__uset_NAME(this, jr_str(jr_lit(jls_543f69fb3a161e80)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CssPropertyData__uset_VALUES(this, jr_str(jr_lit(jls_6a7ce031d8f8b640)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure CssPropertyData__s_getInstance_0()
-   CssPropertyData__clinit()
-   return CssPropertyData__sget_instance()
-   return 0
+    CssPropertyData__clinit()
+        return CssPropertyData__sget_instance()
+    return 0
    return 0
 end
 procedure CssPropertyData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   CssPropertyData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    CssPropertyData__initFields(this)
+    return 0
    return 0
 end
 procedure CssPropertyData__new_0()
    local this
-   CssPropertyData__clinit()
-   this := jnew(jcid_CssPropertyData, jsize_CssPropertyData)
-   CssPropertyData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    CssPropertyData__clinit()
+    this := jnew(jcid_CssPropertyData, jsize_CssPropertyData)
+    CssPropertyData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

@@ -19,155 +19,155 @@
 # jglobal GameKeyFactory__sinit 0
 # jglobal GameKeyFactory__sv_instance 0
 procedure GameKeyFactory__sget_instance()
-   GameKeyFactory__clinit()
-   return GameKeyFactory__sv_instance
+    GameKeyFactory__clinit()
+    return GameKeyFactory__sv_instance
    return 0
 end
 procedure GameKeyFactory__sset_instance(v)
-   GameKeyFactory__clinit()
-   GameKeyFactory__sv_instance := v
-   return v
+    GameKeyFactory__clinit()
+    GameKeyFactory__sv_instance := v
+    return v
    return 0
 end
 procedure GameKeyFactory__clinit()
-   if (GameKeyFactory__sinit ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__sinit := 1
-   Object__clinit()
-   GameKeyFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-   return 0
+    if (GameKeyFactory__sinit ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__sinit := 1
+    Object__clinit()
+    GameKeyFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
    return 0
 end
 procedure GameKeyFactory__initFields(this)
-   GameKeyFactory__uset_NONE(this, GameKey__new_2(ji((jgetf_MAX(InputFactory__s_getInstance_0()) - 1)), jr_str(jr_lit(jls_94b29531397ac579))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_UP(this, GameKey__new_2(Canvas__sget_UP(), jgetf_UP(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_DOWN(this, GameKey__new_2(Canvas__sget_DOWN(), jgetf_DOWN(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_LEFT(this, GameKey__new_2(Canvas__sget_LEFT(), jgetf_LEFT(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_RIGHT(this, GameKey__new_2(Canvas__sget_RIGHT(), jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_POUND(this, GameKey__new_2(Canvas__sget_KEY_POUND(), jr_str(jr_lit(jls_3bf2d85fe8f56734))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_STAR(this, GameKey__new_2(Canvas__sget_KEY_STAR(), jr_str(jr_lit(jls_2a92e4e05241a37e))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM0(this, GameKey__new_2(Canvas__sget_KEY_NUM0(), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM1(this, GameKey__new_2(Canvas__sget_KEY_NUM1(), jgetf_ONE(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM2(this, GameKey__new_2(Canvas__sget_KEY_NUM2(), jgetf_TWO(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM3(this, GameKey__new_2(Canvas__sget_KEY_NUM3(), jgetf_THREE(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM4(this, GameKey__new_2(Canvas__sget_KEY_NUM4(), jgetf_FOUR(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM5(this, GameKey__new_2(Canvas__sget_KEY_NUM5(), jgetf_FIVE(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM6(this, GameKey__new_2(Canvas__sget_KEY_NUM6(), jgetf_SIX(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM7(this, GameKey__new_2(Canvas__sget_KEY_NUM7(), jgetf_SEVEN(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM8(this, GameKey__new_2(Canvas__sget_KEY_NUM8(), jgetf_EIGHT(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_KEY_NUM9(this, GameKey__new_2(Canvas__sget_KEY_NUM9(), jgetf_NINE(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_GAME_A(this, GameKey__new_2(Canvas__sget_GAME_A(), jr_str(jr_lit(jls_f50334e9f13eb984))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_GAME_B(this, GameKey__new_2(Canvas__sget_GAME_B(), jr_str(jr_lit(jls_c7e87cae5b800b43))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_GAME_C(this, GameKey__new_2(Canvas__sget_GAME_C(), jr_str(jr_lit(jls_03da64ac094fc211))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_GAME_D(this, GameKey__new_2(Canvas__sget_GAME_D(), jr_str(jr_lit(jls_32d493a6dee00b56))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_FIRE(this, GameKey__new_2(Canvas__sget_FIRE(), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_LEVEL_DOWN(this, GameKey__new_2(ji((Canvas__sget_KEY_NUM9() + 1)), jr_str(jr_lit(jls_653191e3c2d5a75d))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   GameKeyFactory__uset_LEVEL_UP(this, GameKey__new_2(ji((Canvas__sget_KEY_NUM9() + 2)), jr_str(jr_lit(jls_6b6f656867a594e2))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    GameKeyFactory__uset_NONE(this, GameKey__new_2(ji((jgetf_MAX(InputFactory__s_getInstance_0()) - 1)), jr_str(jr_lit(jls_94b29531397ac579))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_UP(this, GameKey__new_2(Canvas__sget_UP(), jgetf_UP(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_DOWN(this, GameKey__new_2(Canvas__sget_DOWN(), jgetf_DOWN(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_LEFT(this, GameKey__new_2(Canvas__sget_LEFT(), jgetf_LEFT(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_RIGHT(this, GameKey__new_2(Canvas__sget_RIGHT(), jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_POUND(this, GameKey__new_2(Canvas__sget_KEY_POUND(), jr_str(jr_lit(jls_3bf2d85fe8f56734))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_STAR(this, GameKey__new_2(Canvas__sget_KEY_STAR(), jr_str(jr_lit(jls_2a92e4e05241a37e))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM0(this, GameKey__new_2(Canvas__sget_KEY_NUM0(), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM1(this, GameKey__new_2(Canvas__sget_KEY_NUM1(), jgetf_ONE(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM2(this, GameKey__new_2(Canvas__sget_KEY_NUM2(), jgetf_TWO(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM3(this, GameKey__new_2(Canvas__sget_KEY_NUM3(), jgetf_THREE(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM4(this, GameKey__new_2(Canvas__sget_KEY_NUM4(), jgetf_FOUR(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM5(this, GameKey__new_2(Canvas__sget_KEY_NUM5(), jgetf_FIVE(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM6(this, GameKey__new_2(Canvas__sget_KEY_NUM6(), jgetf_SIX(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM7(this, GameKey__new_2(Canvas__sget_KEY_NUM7(), jgetf_SEVEN(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM8(this, GameKey__new_2(Canvas__sget_KEY_NUM8(), jgetf_EIGHT(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_KEY_NUM9(this, GameKey__new_2(Canvas__sget_KEY_NUM9(), jgetf_NINE(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_GAME_A(this, GameKey__new_2(Canvas__sget_GAME_A(), jr_str(jr_lit(jls_f50334e9f13eb984))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_GAME_B(this, GameKey__new_2(Canvas__sget_GAME_B(), jr_str(jr_lit(jls_c7e87cae5b800b43))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_GAME_C(this, GameKey__new_2(Canvas__sget_GAME_C(), jr_str(jr_lit(jls_03da64ac094fc211))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_GAME_D(this, GameKey__new_2(Canvas__sget_GAME_D(), jr_str(jr_lit(jls_32d493a6dee00b56))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_FIRE(this, GameKey__new_2(Canvas__sget_FIRE(), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_LEVEL_DOWN(this, GameKey__new_2(ji((Canvas__sget_KEY_NUM9() + 1)), jr_str(jr_lit(jls_653191e3c2d5a75d))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    GameKeyFactory__uset_LEVEL_UP(this, GameKey__new_2(ji((Canvas__sget_KEY_NUM9() + 2)), jr_str(jr_lit(jls_6b6f656867a594e2))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure GameKeyFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return GameKeyFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return GameKeyFactory__initFields(this)
    return 0
 end
 procedure GameKeyFactory__new_0()
    local this
-   GameKeyFactory__clinit()
-   this := jnew(jcid_GameKeyFactory, jsize_GameKeyFactory)
-   GameKeyFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    GameKeyFactory__clinit()
+    this := jnew(jcid_GameKeyFactory, jsize_GameKeyFactory)
+    GameKeyFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure GameKeyFactory__s_getInstance_0()
-   GameKeyFactory__clinit()
-   if (GameKeyFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
-      GameKeyFactory__sset_instance(GameKeyFactory__new_0())
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return GameKeyFactory__sget_instance()
-   return 0
+    GameKeyFactory__clinit()
+        if (GameKeyFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
+            GameKeyFactory__sset_instance(GameKeyFactory__new_0())
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        return GameKeyFactory__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

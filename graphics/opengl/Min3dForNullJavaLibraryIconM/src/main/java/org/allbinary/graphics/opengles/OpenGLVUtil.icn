@@ -18,53 +18,53 @@
 # jglobal OpenGLVUtil__sinit 0
 # jglobal OpenGLVUtil__sv_instance 0
 procedure OpenGLVUtil__sget_instance()
-   OpenGLVUtil__clinit()
-   return OpenGLVUtil__sv_instance
+    OpenGLVUtil__clinit()
+    return OpenGLVUtil__sv_instance
    return 0
 end
 procedure OpenGLVUtil__sset_instance(v)
-   OpenGLVUtil__clinit()
-   OpenGLVUtil__sv_instance := v
-   return v
+    OpenGLVUtil__clinit()
+    OpenGLVUtil__sv_instance := v
+    return v
    return 0
 end
 procedure OpenGLVUtil__clinit()
-   if (OpenGLVUtil__sinit ~= 0) then {
-      return 0
-   }
-   OpenGLVUtil__sinit := 1
-   OpenGLVUtilBase__clinit()
-   OpenGLVUtil__sv_instance := OpenGLVUtil__new_0()
-   return 0
+    if (OpenGLVUtil__sinit ~= 0) then {
+        return 0
+    }
+    OpenGLVUtil__sinit := 1
+    OpenGLVUtilBase__clinit()
+    OpenGLVUtil__sv_instance := OpenGLVUtil__new_0()
+    return 0
    return 0
 end
 procedure OpenGLVUtil__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure OpenGLVUtil__init_0(this)
-   OpenGLVUtilBase__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return OpenGLVUtil__initFields(this)
+    OpenGLVUtilBase__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return OpenGLVUtil__initFields(this)
    return 0
 end
 procedure OpenGLVUtil__new_0()
    local this
-   OpenGLVUtil__clinit()
-   this := jnew(jcid_OpenGLVUtil, jsize_OpenGLVUtil)
-   OpenGLVUtil__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    OpenGLVUtil__clinit()
+    this := jnew(jcid_OpenGLVUtil, jsize_OpenGLVUtil)
+    OpenGLVUtil__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure OpenGLVUtil__s_getInstance_0()
-   OpenGLVUtil__clinit()
-   return OpenGLVUtil__sget_instance()
-   return 0
+    OpenGLVUtil__clinit()
+        return OpenGLVUtil__sget_instance()
+    return 0
    return 0
 end
 

@@ -18,48 +18,48 @@
 # jglobal PaymentGatewaysData__sinit 0
 # jglobal PaymentGatewaysData__sv_NAME 0
 procedure PaymentGatewaysData__sget_NAME()
-   PaymentGatewaysData__clinit()
-   return PaymentGatewaysData__sv_NAME
+    PaymentGatewaysData__clinit()
+    return PaymentGatewaysData__sv_NAME
    return 0
 end
 procedure PaymentGatewaysData__sset_NAME(v)
-   PaymentGatewaysData__clinit()
-   PaymentGatewaysData__sv_NAME := v
-   return v
+    PaymentGatewaysData__clinit()
+    PaymentGatewaysData__sv_NAME := v
+    return v
    return 0
 end
 procedure PaymentGatewaysData__clinit()
-   if (PaymentGatewaysData__sinit ~= 0) then {
-      return 0
-   }
-   PaymentGatewaysData__sinit := 1
-   Object__clinit()
-   PaymentGatewaysData__sv_NAME := jr_str(jr_lit(jls_81a25a176154d395))
-   return 0
+    if (PaymentGatewaysData__sinit ~= 0) then {
+        return 0
+    }
+    PaymentGatewaysData__sinit := 1
+    Object__clinit()
+    PaymentGatewaysData__sv_NAME := jr_str(jr_lit(jls_81a25a176154d395))
+    return 0
    return 0
 end
 procedure PaymentGatewaysData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure PaymentGatewaysData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PaymentGatewaysData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PaymentGatewaysData__initFields(this)
+    return 0
    return 0
 end
 procedure PaymentGatewaysData__new_0()
    local this
-   PaymentGatewaysData__clinit()
-   this := jnew(jcid_PaymentGatewaysData, jsize_PaymentGatewaysData)
-   PaymentGatewaysData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PaymentGatewaysData__clinit()
+    this := jnew(jcid_PaymentGatewaysData, jsize_PaymentGatewaysData)
+    PaymentGatewaysData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

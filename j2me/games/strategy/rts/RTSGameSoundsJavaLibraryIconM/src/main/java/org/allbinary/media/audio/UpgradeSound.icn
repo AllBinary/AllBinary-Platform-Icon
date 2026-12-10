@@ -17,54 +17,54 @@
 # jglobal UpgradeSound__sinit 0
 # jglobal UpgradeSound__sv_soundInterface 0
 procedure UpgradeSound__sget_soundInterface()
-   UpgradeSound__clinit()
-   return UpgradeSound__sv_soundInterface
+    UpgradeSound__clinit()
+    return UpgradeSound__sv_soundInterface
    return 0
 end
 procedure UpgradeSound__sset_soundInterface(v)
-   UpgradeSound__clinit()
-   UpgradeSound__sv_soundInterface := v
-   return v
+    UpgradeSound__clinit()
+    UpgradeSound__sv_soundInterface := v
+    return v
    return 0
 end
 procedure UpgradeSound__clinit()
-   if (UpgradeSound__sinit ~= 0) then {
-      return 0
-   }
-   UpgradeSound__sinit := 1
-   CompositeSound__clinit()
-   UpgradeSound__sv_soundInterface := UpgradeSound__new_0()
-   return 0
+    if (UpgradeSound__sinit ~= 0) then {
+        return 0
+    }
+    UpgradeSound__sinit := 1
+    CompositeSound__clinit()
+    UpgradeSound__sv_soundInterface := UpgradeSound__new_0()
+    return 0
    return 0
 end
 procedure UpgradeSound__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure UpgradeSound__init_0(this)
-   CompositeSound__init_1(this, jr_str(jr_lit(jls_c45a72a43405436c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   UpgradeSound__initFields(this)
-   return 0
+        CompositeSound__init_1(this, jr_str(jr_lit(jls_c45a72a43405436c)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        UpgradeSound__initFields(this)
+    return 0
    return 0
 end
 procedure UpgradeSound__new_0()
    local this
-   UpgradeSound__clinit()
-   this := jnew(jcid_UpgradeSound, jsize_UpgradeSound)
-   UpgradeSound__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    UpgradeSound__clinit()
+    this := jnew(jcid_UpgradeSound, jsize_UpgradeSound)
+    UpgradeSound__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure UpgradeSound__s_getInstance_0()
-   UpgradeSound__clinit()
-   return UpgradeSound__sget_soundInterface()
-   return 0
+    UpgradeSound__clinit()
+        return UpgradeSound__sget_soundInterface()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

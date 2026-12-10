@@ -19,85 +19,85 @@
 # jglobal URIResolverStrings__sinit 0
 # jglobal URIResolverStrings__sv_instance 0
 procedure URIResolverStrings__sget_instance()
-   URIResolverStrings__clinit()
-   return URIResolverStrings__sv_instance
+    URIResolverStrings__clinit()
+    return URIResolverStrings__sv_instance
    return 0
 end
 procedure URIResolverStrings__sset_instance(v)
-   URIResolverStrings__clinit()
-   URIResolverStrings__sv_instance := v
-   return v
+    URIResolverStrings__clinit()
+    URIResolverStrings__sv_instance := v
+    return v
    return 0
 end
 procedure URIResolverStrings__clinit()
-   if (URIResolverStrings__sinit ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__sinit := 1
-   Object__clinit()
-   URIResolverStrings__sv_instance := URIResolverStrings__new_0()
-   return 0
+    if (URIResolverStrings__sinit ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__sinit := 1
+    Object__clinit()
+    URIResolverStrings__sv_instance := URIResolverStrings__new_0()
+    return 0
    return 0
 end
 procedure URIResolverStrings__initFields(this)
-   URIResolverStrings__uset_IMPORT_URL(this, jr_str(jr_lit(jls_aa572c83b5faa587)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_ATTEMPT(this, jr_str(jr_lit(jls_a2a310b2b22306fd)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_BASE(this, jr_str(jr_lit(jls_813dc56a88f233c6)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_NEW_PATH(this, jr_str(jr_lit(jls_5c0749498f5a08ca)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_NOTE(this, jr_str(jr_lit(jls_1ed8ba155e2b75ad)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_URL_GLOBAL(this, jr_str(jr_lit(jls_e51e9e03e1fd119b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_REQUIRED_EXTENSION(this, jr_str(jr_lit(jls_59eda9f1c83a7b52)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   URIResolverStrings__uset_RESOLVE(this, jr_str(jr_lit(jls_e34470b0a4bd38c9)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    URIResolverStrings__uset_IMPORT_URL(this, jr_str(jr_lit(jls_aa572c83b5faa587)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_ATTEMPT(this, jr_str(jr_lit(jls_a2a310b2b22306fd)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_BASE(this, jr_str(jr_lit(jls_813dc56a88f233c6)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_NEW_PATH(this, jr_str(jr_lit(jls_5c0749498f5a08ca)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_NOTE(this, jr_str(jr_lit(jls_1ed8ba155e2b75ad)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_URL_GLOBAL(this, jr_str(jr_lit(jls_e51e9e03e1fd119b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_REQUIRED_EXTENSION(this, jr_str(jr_lit(jls_59eda9f1c83a7b52)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    URIResolverStrings__uset_RESOLVE(this, jr_str(jr_lit(jls_e34470b0a4bd38c9)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure URIResolverStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return URIResolverStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return URIResolverStrings__initFields(this)
    return 0
 end
 procedure URIResolverStrings__new_0()
    local this
-   URIResolverStrings__clinit()
-   this := jnew(jcid_URIResolverStrings, jsize_URIResolverStrings)
-   URIResolverStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    URIResolverStrings__clinit()
+    this := jnew(jcid_URIResolverStrings, jsize_URIResolverStrings)
+    URIResolverStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure URIResolverStrings__s_getInstance_0()
-   URIResolverStrings__clinit()
-   return URIResolverStrings__sget_instance()
-   return 0
+    URIResolverStrings__clinit()
+        return URIResolverStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

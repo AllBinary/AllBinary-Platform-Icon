@@ -19,69 +19,69 @@
 # jglobal LicenseLoadingTypeFactory__sinit 0
 # jglobal LicenseLoadingTypeFactory__sv_instance 0
 procedure LicenseLoadingTypeFactory__sget_instance()
-   LicenseLoadingTypeFactory__clinit()
-   return LicenseLoadingTypeFactory__sv_instance
+    LicenseLoadingTypeFactory__clinit()
+    return LicenseLoadingTypeFactory__sv_instance
    return 0
 end
 procedure LicenseLoadingTypeFactory__sset_instance(v)
-   LicenseLoadingTypeFactory__clinit()
-   LicenseLoadingTypeFactory__sv_instance := v
-   return v
+    LicenseLoadingTypeFactory__clinit()
+    LicenseLoadingTypeFactory__sv_instance := v
+    return v
    return 0
 end
 procedure LicenseLoadingTypeFactory__clinit()
-   if (LicenseLoadingTypeFactory__sinit ~= 0) then {
-      return 0
-   }
-   LicenseLoadingTypeFactory__sinit := 1
-   Object__clinit()
-   LicenseLoadingTypeFactory__sv_instance := LicenseLoadingTypeFactory__new_0()
-   return 0
+    if (LicenseLoadingTypeFactory__sinit ~= 0) then {
+        return 0
+    }
+    LicenseLoadingTypeFactory__sinit := 1
+    Object__clinit()
+    LicenseLoadingTypeFactory__sv_instance := LicenseLoadingTypeFactory__new_0()
+    return 0
    return 0
 end
 procedure LicenseLoadingTypeFactory__initFields(this)
-   LicenseLoadingTypeFactory__uset_INITIAL_LOADING(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_95eafab8573abfd2))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   LicenseLoadingTypeFactory__uset_GAME_START(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_577c666e61e42cb2))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   LicenseLoadingTypeFactory__uset_LOGIN(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_bc3f7c5629c67ddb))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   LicenseLoadingTypeFactory__uset_OTHER(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_7663aba90128d737))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    LicenseLoadingTypeFactory__uset_INITIAL_LOADING(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_95eafab8573abfd2))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    LicenseLoadingTypeFactory__uset_GAME_START(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_577c666e61e42cb2))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    LicenseLoadingTypeFactory__uset_LOGIN(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_bc3f7c5629c67ddb))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    LicenseLoadingTypeFactory__uset_OTHER(this, LicenseLoadingType__new_1(jr_str(jr_lit(jls_7663aba90128d737))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure LicenseLoadingTypeFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return LicenseLoadingTypeFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return LicenseLoadingTypeFactory__initFields(this)
    return 0
 end
 procedure LicenseLoadingTypeFactory__new_0()
    local this
-   LicenseLoadingTypeFactory__clinit()
-   this := jnew(jcid_LicenseLoadingTypeFactory, jsize_LicenseLoadingTypeFactory)
-   LicenseLoadingTypeFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    LicenseLoadingTypeFactory__clinit()
+    this := jnew(jcid_LicenseLoadingTypeFactory, jsize_LicenseLoadingTypeFactory)
+    LicenseLoadingTypeFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure LicenseLoadingTypeFactory__s_getIntance_0()
-   LicenseLoadingTypeFactory__clinit()
-   return LicenseLoadingTypeFactory__sget_instance()
-   return 0
+    LicenseLoadingTypeFactory__clinit()
+        return LicenseLoadingTypeFactory__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

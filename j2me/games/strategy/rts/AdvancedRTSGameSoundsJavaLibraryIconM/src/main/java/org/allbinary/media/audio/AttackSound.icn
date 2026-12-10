@@ -17,54 +17,54 @@
 # jglobal AttackSound__sinit 0
 # jglobal AttackSound__sv_soundInterface 0
 procedure AttackSound__sget_soundInterface()
-   AttackSound__clinit()
-   return AttackSound__sv_soundInterface
+    AttackSound__clinit()
+    return AttackSound__sv_soundInterface
    return 0
 end
 procedure AttackSound__sset_soundInterface(v)
-   AttackSound__clinit()
-   AttackSound__sv_soundInterface := v
-   return v
+    AttackSound__clinit()
+    AttackSound__sv_soundInterface := v
+    return v
    return 0
 end
 procedure AttackSound__clinit()
-   if (AttackSound__sinit ~= 0) then {
-      return 0
-   }
-   AttackSound__sinit := 1
-   CompositeSound__clinit()
-   AttackSound__sv_soundInterface := AttackSound__new_0()
-   return 0
+    if (AttackSound__sinit ~= 0) then {
+        return 0
+    }
+    AttackSound__sinit := 1
+    CompositeSound__clinit()
+    AttackSound__sv_soundInterface := AttackSound__new_0()
+    return 0
    return 0
 end
 procedure AttackSound__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure AttackSound__init_0(this)
-   CompositeSound__init_1(this, jr_str(jr_lit(jls_4008e151f1220347)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AttackSound__initFields(this)
-   return 0
+        CompositeSound__init_1(this, jr_str(jr_lit(jls_4008e151f1220347)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        AttackSound__initFields(this)
+    return 0
    return 0
 end
 procedure AttackSound__new_0()
    local this
-   AttackSound__clinit()
-   this := jnew(jcid_AttackSound, jsize_AttackSound)
-   AttackSound__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    AttackSound__clinit()
+    this := jnew(jcid_AttackSound, jsize_AttackSound)
+    AttackSound__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure AttackSound__s_getInstance_0()
-   AttackSound__clinit()
-   return AttackSound__sget_soundInterface()
-   return 0
+    AttackSound__clinit()
+        return AttackSound__sget_soundInterface()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

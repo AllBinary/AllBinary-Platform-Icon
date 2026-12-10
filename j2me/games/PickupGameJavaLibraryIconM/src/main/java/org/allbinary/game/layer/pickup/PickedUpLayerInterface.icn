@@ -19,11 +19,11 @@
 # jabstract PickedUpLayerInterface setPickedUp_0
 # jglobal PickedUpLayerInterface__sinit 0
 procedure PickedUpLayerInterface__clinit()
-   if (PickedUpLayerInterface__sinit ~= 0) then {
-      return 0
-   }
-   PickedUpLayerInterface__sinit := 1
-   return 0
+    if (PickedUpLayerInterface__sinit ~= 0) then {
+        return 0
+    }
+    PickedUpLayerInterface__sinit := 1
+    return 0
    return 0
 end
 

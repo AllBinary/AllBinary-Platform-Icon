@@ -17,38 +17,38 @@
 # jclass InputAutomationModuleServiceConsumer extends InputAutomationServiceConsumer
 # jglobal InputAutomationModuleServiceConsumer__sinit 0
 procedure InputAutomationModuleServiceConsumer__clinit()
-   if (InputAutomationModuleServiceConsumer__sinit ~= 0) then {
-      return 0
-   }
-   InputAutomationModuleServiceConsumer__sinit := 1
-   InputAutomationServiceConsumer__clinit()
-   return 0
+    if (InputAutomationModuleServiceConsumer__sinit ~= 0) then {
+        return 0
+    }
+    InputAutomationModuleServiceConsumer__sinit := 1
+    InputAutomationServiceConsumer__clinit()
+    return 0
    return 0
 end
 procedure InputAutomationModuleServiceConsumer__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure InputAutomationModuleServiceConsumer__init_1(this, p_bundleContext)
    local l_bundleContext
-   l_bundleContext := p_bundleContext
-   InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jr_lit(jls_19a3e0313bafdc4f))), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   InputAutomationModuleServiceConsumer__initFields(this)
-   return 0
+    l_bundleContext := p_bundleContext
+        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jr_lit(jls_19a3e0313bafdc4f))), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0())
+        if (jexc ~= 0) then {
+            return 0
+        }
+        InputAutomationModuleServiceConsumer__initFields(this)
+    return 0
    return 0
 end
 procedure InputAutomationModuleServiceConsumer__new_1(p_bundleContext)
    local this
-   InputAutomationModuleServiceConsumer__clinit()
-   this := jnew(jcid_InputAutomationModuleServiceConsumer, jsize_InputAutomationModuleServiceConsumer)
-   InputAutomationModuleServiceConsumer__init_1(this, p_bundleContext)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    InputAutomationModuleServiceConsumer__clinit()
+    this := jnew(jcid_InputAutomationModuleServiceConsumer, jsize_InputAutomationModuleServiceConsumer)
+    InputAutomationModuleServiceConsumer__init_1(this, p_bundleContext)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

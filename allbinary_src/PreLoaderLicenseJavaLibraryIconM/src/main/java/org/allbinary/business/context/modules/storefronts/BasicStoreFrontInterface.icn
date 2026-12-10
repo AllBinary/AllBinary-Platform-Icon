@@ -49,11 +49,11 @@
 # jabstract BasicStoreFrontInterface getLastModified_0
 # jglobal BasicStoreFrontInterface__sinit 0
 procedure BasicStoreFrontInterface__clinit()
-   if (BasicStoreFrontInterface__sinit ~= 0) then {
-      return 0
-   }
-   BasicStoreFrontInterface__sinit := 1
-   return 0
+    if (BasicStoreFrontInterface__sinit ~= 0) then {
+        return 0
+    }
+    BasicStoreFrontInterface__sinit := 1
+    return 0
    return 0
 end
 

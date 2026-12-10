@@ -18,48 +18,48 @@
 # jglobal MultipartRequestParamsData__sinit 0
 # jglobal MultipartRequestParamsData__sv_HASHMAP 0
 procedure MultipartRequestParamsData__sget_HASHMAP()
-   MultipartRequestParamsData__clinit()
-   return MultipartRequestParamsData__sv_HASHMAP
+    MultipartRequestParamsData__clinit()
+    return MultipartRequestParamsData__sv_HASHMAP
    return 0
 end
 procedure MultipartRequestParamsData__sset_HASHMAP(v)
-   MultipartRequestParamsData__clinit()
-   MultipartRequestParamsData__sv_HASHMAP := v
-   return v
+    MultipartRequestParamsData__clinit()
+    MultipartRequestParamsData__sv_HASHMAP := v
+    return v
    return 0
 end
 procedure MultipartRequestParamsData__clinit()
-   if (MultipartRequestParamsData__sinit ~= 0) then {
-      return 0
-   }
-   MultipartRequestParamsData__sinit := 1
-   Object__clinit()
-   MultipartRequestParamsData__sv_HASHMAP := jr_str(jr_lit(jls_1fb8359ef07e8a76))
-   return 0
+    if (MultipartRequestParamsData__sinit ~= 0) then {
+        return 0
+    }
+    MultipartRequestParamsData__sinit := 1
+    Object__clinit()
+    MultipartRequestParamsData__sv_HASHMAP := jr_str(jr_lit(jls_1fb8359ef07e8a76))
+    return 0
    return 0
 end
 procedure MultipartRequestParamsData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure MultipartRequestParamsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   MultipartRequestParamsData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    MultipartRequestParamsData__initFields(this)
+    return 0
    return 0
 end
 procedure MultipartRequestParamsData__new_0()
    local this
-   MultipartRequestParamsData__clinit()
-   this := jnew(jcid_MultipartRequestParamsData, jsize_MultipartRequestParamsData)
-   MultipartRequestParamsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    MultipartRequestParamsData__clinit()
+    this := jnew(jcid_MultipartRequestParamsData, jsize_MultipartRequestParamsData)
+    MultipartRequestParamsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

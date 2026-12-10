@@ -23,11 +23,11 @@
 # jabstract TransformInfoEntityInterface update_1
 # jglobal TransformInfoEntityInterface__sinit 0
 procedure TransformInfoEntityInterface__clinit()
-   if (TransformInfoEntityInterface__sinit ~= 0) then {
-      return 0
-   }
-   TransformInfoEntityInterface__sinit := 1
-   return 0
+    if (TransformInfoEntityInterface__sinit ~= 0) then {
+        return 0
+    }
+    TransformInfoEntityInterface__sinit := 1
+    return 0
    return 0
 end
 

@@ -19,11 +19,11 @@
 # jabstract TransactionEntityInterface add_3
 # jglobal TransactionEntityInterface__sinit 0
 procedure TransactionEntityInterface__clinit()
-   if (TransactionEntityInterface__sinit ~= 0) then {
-      return 0
-   }
-   TransactionEntityInterface__sinit := 1
-   return 0
+    if (TransactionEntityInterface__sinit ~= 0) then {
+        return 0
+    }
+    TransactionEntityInterface__sinit := 1
+    return 0
    return 0
 end
 

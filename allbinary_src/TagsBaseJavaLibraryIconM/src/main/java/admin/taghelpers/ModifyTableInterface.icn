@@ -20,11 +20,11 @@
 # jabstract ModifyTableInterface update_0
 # jglobal ModifyTableInterface__sinit 0
 procedure ModifyTableInterface__clinit()
-   if (ModifyTableInterface__sinit ~= 0) then {
-      return 0
-   }
-   ModifyTableInterface__sinit := 1
-   return 0
+    if (ModifyTableInterface__sinit ~= 0) then {
+        return 0
+    }
+    ModifyTableInterface__sinit := 1
+    return 0
    return 0
 end
 

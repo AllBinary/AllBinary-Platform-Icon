@@ -18,54 +18,54 @@
 # jglobal TouchButtonDowngradeResource__sinit 0
 # jglobal TouchButtonDowngradeResource__sv_instance 0
 procedure TouchButtonDowngradeResource__sget_instance()
-   TouchButtonDowngradeResource__clinit()
-   return TouchButtonDowngradeResource__sv_instance
+    TouchButtonDowngradeResource__clinit()
+    return TouchButtonDowngradeResource__sv_instance
    return 0
 end
 procedure TouchButtonDowngradeResource__sset_instance(v)
-   TouchButtonDowngradeResource__clinit()
-   TouchButtonDowngradeResource__sv_instance := v
-   return v
+    TouchButtonDowngradeResource__clinit()
+    TouchButtonDowngradeResource__sv_instance := v
+    return v
    return 0
 end
 procedure TouchButtonDowngradeResource__clinit()
-   if (TouchButtonDowngradeResource__sinit ~= 0) then {
-      return 0
-   }
-   TouchButtonDowngradeResource__sinit := 1
-   TouchButtonResource__clinit()
-   TouchButtonDowngradeResource__sv_instance := TouchButtonDowngradeResource__new_0()
-   return 0
+    if (TouchButtonDowngradeResource__sinit ~= 0) then {
+        return 0
+    }
+    TouchButtonDowngradeResource__sinit := 1
+    TouchButtonResource__clinit()
+    TouchButtonDowngradeResource__sv_instance := TouchButtonDowngradeResource__new_0()
+    return 0
    return 0
 end
 procedure TouchButtonDowngradeResource__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure TouchButtonDowngradeResource__s_getInstance_0()
-   TouchButtonDowngradeResource__clinit()
-   return TouchButtonDowngradeResource__sget_instance()
-   return 0
+    TouchButtonDowngradeResource__clinit()
+        return TouchButtonDowngradeResource__sget_instance()
+    return 0
    return 0
 end
 procedure TouchButtonDowngradeResource__init_0(this)
-   TouchButtonResource__init_2(this, jr_str(jr_lit(jls_07c5e16268b40af6)), jr_str(jr_lit(jls_984f1ad70884355c)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchButtonDowngradeResource__initFields(this)
-   return 0
+        TouchButtonResource__init_2(this, jr_str(jr_lit(jls_07c5e16268b40af6)), jr_str(jr_lit(jls_984f1ad70884355c)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+        TouchButtonDowngradeResource__initFields(this)
+    return 0
    return 0
 end
 procedure TouchButtonDowngradeResource__new_0()
    local this
-   TouchButtonDowngradeResource__clinit()
-   this := jnew(jcid_TouchButtonDowngradeResource, jsize_TouchButtonDowngradeResource)
-   TouchButtonDowngradeResource__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TouchButtonDowngradeResource__clinit()
+    this := jnew(jcid_TouchButtonDowngradeResource, jsize_TouchButtonDowngradeResource)
+    TouchButtonDowngradeResource__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

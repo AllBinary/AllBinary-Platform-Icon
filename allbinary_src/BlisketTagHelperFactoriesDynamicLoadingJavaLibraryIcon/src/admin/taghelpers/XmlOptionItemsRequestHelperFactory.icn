@@ -18,69 +18,69 @@
 # jglobal XmlOptionItemsRequestHelperFactory__sinit 0
 # jglobal XmlOptionItemsRequestHelperFactory__sv_CLASSNAME 0
 procedure XmlOptionItemsRequestHelperFactory__sget_CLASSNAME()
-   XmlOptionItemsRequestHelperFactory__clinit()
-   return XmlOptionItemsRequestHelperFactory__sv_CLASSNAME
+    XmlOptionItemsRequestHelperFactory__clinit()
+    return XmlOptionItemsRequestHelperFactory__sv_CLASSNAME
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__sset_CLASSNAME(v)
-   XmlOptionItemsRequestHelperFactory__clinit()
-   XmlOptionItemsRequestHelperFactory__sv_CLASSNAME := v
-   return v
+    XmlOptionItemsRequestHelperFactory__clinit()
+    XmlOptionItemsRequestHelperFactory__sv_CLASSNAME := v
+    return v
    return 0
 end
 # jglobal XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME 0
 procedure XmlOptionItemsRequestHelperFactory__sget_FACTORYNAME()
-   XmlOptionItemsRequestHelperFactory__clinit()
-   return XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME
+    XmlOptionItemsRequestHelperFactory__clinit()
+    return XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__sset_FACTORYNAME(v)
-   XmlOptionItemsRequestHelperFactory__clinit()
-   XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME := v
-   return v
+    XmlOptionItemsRequestHelperFactory__clinit()
+    XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME := v
+    return v
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__clinit()
-   if (XmlOptionItemsRequestHelperFactory__sinit ~= 0) then {
-      return 0
-   }
-   XmlOptionItemsRequestHelperFactory__sinit := 1
-   Object__clinit()
-   XmlOptionItemsRequestHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_381b5a27d33fc2e3))
-   XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_d8323a09c67ecec6))
-   return 0
+    if (XmlOptionItemsRequestHelperFactory__sinit ~= 0) then {
+        return 0
+    }
+    XmlOptionItemsRequestHelperFactory__sinit := 1
+    Object__clinit()
+    XmlOptionItemsRequestHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_381b5a27d33fc2e3))
+    XmlOptionItemsRequestHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_d8323a09c67ecec6))
+    return 0
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   XmlOptionItemsRequestHelperFactory__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    XmlOptionItemsRequestHelperFactory__initFields(this)
+    return 0
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__new_0()
    local this
-   XmlOptionItemsRequestHelperFactory__clinit()
-   this := jnew(jcid_XmlOptionItemsRequestHelperFactory, jsize_XmlOptionItemsRequestHelperFactory)
-   XmlOptionItemsRequestHelperFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    XmlOptionItemsRequestHelperFactory__clinit()
+    this := jnew(jcid_XmlOptionItemsRequestHelperFactory, jsize_XmlOptionItemsRequestHelperFactory)
+    XmlOptionItemsRequestHelperFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure XmlOptionItemsRequestHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
    local l_hashMap, l_pageContext
-   l_hashMap := p_hashMap
-   l_pageContext := p_pageContext
-   return HelperFactory__s_getInstance_4__hSSOO(XmlOptionItemsRequestHelperFactory__uget_FACTORYNAME(this), XmlOptionItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
-   return 0
+    l_hashMap := p_hashMap
+    l_pageContext := p_pageContext
+        return HelperFactory__s_getInstance_4__hSSOO(XmlOptionItemsRequestHelperFactory__uget_FACTORYNAME(this), XmlOptionItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

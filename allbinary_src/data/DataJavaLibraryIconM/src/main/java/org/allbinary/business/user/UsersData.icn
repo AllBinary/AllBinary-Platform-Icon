@@ -18,48 +18,48 @@
 # jglobal UsersData__sinit 0
 # jglobal UsersData__sv_NAME 0
 procedure UsersData__sget_NAME()
-   UsersData__clinit()
-   return UsersData__sv_NAME
+    UsersData__clinit()
+    return UsersData__sv_NAME
    return 0
 end
 procedure UsersData__sset_NAME(v)
-   UsersData__clinit()
-   UsersData__sv_NAME := v
-   return v
+    UsersData__clinit()
+    UsersData__sv_NAME := v
+    return v
    return 0
 end
 procedure UsersData__clinit()
-   if (UsersData__sinit ~= 0) then {
-      return 0
-   }
-   UsersData__sinit := 1
-   Object__clinit()
-   UsersData__sv_NAME := jr_str(jr_lit(jls_52640263bbf72d2f))
-   return 0
+    if (UsersData__sinit ~= 0) then {
+        return 0
+    }
+    UsersData__sinit := 1
+    Object__clinit()
+    UsersData__sv_NAME := jr_str(jr_lit(jls_52640263bbf72d2f))
+    return 0
    return 0
 end
 procedure UsersData__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure UsersData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   UsersData__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    UsersData__initFields(this)
+    return 0
    return 0
 end
 procedure UsersData__new_0()
    local this
-   UsersData__clinit()
-   this := jnew(jcid_UsersData, jsize_UsersData)
-   UsersData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    UsersData__clinit()
+    this := jnew(jcid_UsersData, jsize_UsersData)
+    UsersData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

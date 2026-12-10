@@ -22,11 +22,11 @@
 # jabstract TextInterface getWidth_0
 # jglobal TextInterface__sinit 0
 procedure TextInterface__clinit()
-   if (TextInterface__sinit ~= 0) then {
-      return 0
-   }
-   TextInterface__sinit := 1
-   return 0
+    if (TextInterface__sinit ~= 0) then {
+        return 0
+    }
+    TextInterface__sinit := 1
+    return 0
    return 0
 end
 

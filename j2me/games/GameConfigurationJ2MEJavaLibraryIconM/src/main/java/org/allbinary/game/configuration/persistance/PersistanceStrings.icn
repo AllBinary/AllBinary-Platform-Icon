@@ -19,97 +19,97 @@
 # jglobal PersistanceStrings__sinit 0
 # jglobal PersistanceStrings__sv_instance 0
 procedure PersistanceStrings__sget_instance()
-   PersistanceStrings__clinit()
-   return PersistanceStrings__sv_instance
+    PersistanceStrings__clinit()
+    return PersistanceStrings__sv_instance
    return 0
 end
 procedure PersistanceStrings__sset_instance(v)
-   PersistanceStrings__clinit()
-   PersistanceStrings__sv_instance := v
-   return v
+    PersistanceStrings__clinit()
+    PersistanceStrings__sv_instance := v
+    return v
    return 0
 end
 procedure PersistanceStrings__clinit()
-   if (PersistanceStrings__sinit ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__sinit := 1
-   Object__clinit()
-   PersistanceStrings__sv_instance := PersistanceStrings__new_0()
-   return 0
+    if (PersistanceStrings__sinit ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__sinit := 1
+    Object__clinit()
+    PersistanceStrings__sv_instance := PersistanceStrings__new_0()
+    return 0
    return 0
 end
 procedure PersistanceStrings__initFields(this)
-   PersistanceStrings__uset_SAVING(this, jr_str(jr_lit(jls_efc14d861a9870f1)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_NUMBER_OF_RECORDS(this, jr_str(jr_lit(jls_5953f8cec5ea56e3)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_LOADING_ID(this, jr_str(jr_lit(jls_fa0b46134e47dc73)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_LOAD_ALL(this, jr_str(jr_lit(jls_c4d86ad77a66e4de)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_DELETING_WITH_ID(this, jr_str(jr_lit(jls_ed4ea0fb47d9a67e)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_CLOSING_RECORDSTORE(this, jr_str(jr_lit(jls_a32d9b266c7d3474)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_NOT_SAVING(this, jr_str(jr_lit(jls_8c67b39b3114c048)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_ERROR_LOADING(this, jr_str(jr_lit(jls_ec7e88909ea62ab9)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_ERROR_LOADING_ID(this, jr_str(jr_lit(jls_7e0f569d82b6e9ab)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_ID(this, jr_str(jr_lit(jls_7942659750e2946b)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   PersistanceStrings__uset_GAME_ACTION_INPUT(this, jr_str(jr_lit(jls_d401d3040c71955a)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    PersistanceStrings__uset_SAVING(this, jr_str(jr_lit(jls_efc14d861a9870f1)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_NUMBER_OF_RECORDS(this, jr_str(jr_lit(jls_5953f8cec5ea56e3)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_LOADING_ID(this, jr_str(jr_lit(jls_fa0b46134e47dc73)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_LOAD_ALL(this, jr_str(jr_lit(jls_c4d86ad77a66e4de)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_DELETING_WITH_ID(this, jr_str(jr_lit(jls_ed4ea0fb47d9a67e)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_CLOSING_RECORDSTORE(this, jr_str(jr_lit(jls_a32d9b266c7d3474)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_NOT_SAVING(this, jr_str(jr_lit(jls_8c67b39b3114c048)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_ERROR_LOADING(this, jr_str(jr_lit(jls_ec7e88909ea62ab9)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_ERROR_LOADING_ID(this, jr_str(jr_lit(jls_7e0f569d82b6e9ab)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_ID(this, jr_str(jr_lit(jls_7942659750e2946b)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    PersistanceStrings__uset_GAME_ACTION_INPUT(this, jr_str(jr_lit(jls_d401d3040c71955a)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure PersistanceStrings__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return PersistanceStrings__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return PersistanceStrings__initFields(this)
    return 0
 end
 procedure PersistanceStrings__new_0()
    local this
-   PersistanceStrings__clinit()
-   this := jnew(jcid_PersistanceStrings, jsize_PersistanceStrings)
-   PersistanceStrings__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    PersistanceStrings__clinit()
+    this := jnew(jcid_PersistanceStrings, jsize_PersistanceStrings)
+    PersistanceStrings__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure PersistanceStrings__s_getInstance_0()
-   PersistanceStrings__clinit()
-   return PersistanceStrings__sget_instance()
-   return 0
+    PersistanceStrings__clinit()
+        return PersistanceStrings__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

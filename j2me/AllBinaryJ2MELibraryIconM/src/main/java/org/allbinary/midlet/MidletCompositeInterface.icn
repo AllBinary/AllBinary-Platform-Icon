@@ -20,11 +20,11 @@
 # jabstract MidletCompositeInterface getDisplayable_0
 # jglobal MidletCompositeInterface__sinit 0
 procedure MidletCompositeInterface__clinit()
-   if (MidletCompositeInterface__sinit ~= 0) then {
-      return 0
-   }
-   MidletCompositeInterface__sinit := 1
-   return 0
+    if (MidletCompositeInterface__sinit ~= 0) then {
+        return 0
+    }
+    MidletCompositeInterface__sinit := 1
+    return 0
    return 0
 end
 

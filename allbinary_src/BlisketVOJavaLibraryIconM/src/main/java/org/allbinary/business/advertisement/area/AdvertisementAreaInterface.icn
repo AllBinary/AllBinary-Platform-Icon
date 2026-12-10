@@ -27,11 +27,11 @@
 # jabstract AdvertisementAreaInterface setCampaign_1
 # jglobal AdvertisementAreaInterface__sinit 0
 procedure AdvertisementAreaInterface__clinit()
-   if (AdvertisementAreaInterface__sinit ~= 0) then {
-      return 0
-   }
-   AdvertisementAreaInterface__sinit := 1
-   return 0
+    if (AdvertisementAreaInterface__sinit ~= 0) then {
+        return 0
+    }
+    AdvertisementAreaInterface__sinit := 1
+    return 0
    return 0
 end
 

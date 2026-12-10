@@ -19,69 +19,69 @@
 # jglobal TouchScreenTypesFactory__sinit 0
 # jglobal TouchScreenTypesFactory__sv_instance 0
 procedure TouchScreenTypesFactory__sget_instance()
-   TouchScreenTypesFactory__clinit()
-   return TouchScreenTypesFactory__sv_instance
+    TouchScreenTypesFactory__clinit()
+    return TouchScreenTypesFactory__sv_instance
    return 0
 end
 procedure TouchScreenTypesFactory__sset_instance(v)
-   TouchScreenTypesFactory__clinit()
-   TouchScreenTypesFactory__sv_instance := v
-   return v
+    TouchScreenTypesFactory__clinit()
+    TouchScreenTypesFactory__sv_instance := v
+    return v
    return 0
 end
 procedure TouchScreenTypesFactory__clinit()
-   if (TouchScreenTypesFactory__sinit ~= 0) then {
-      return 0
-   }
-   TouchScreenTypesFactory__sinit := 1
-   Object__clinit()
-   TouchScreenTypesFactory__sv_instance := TouchScreenTypesFactory__new_0()
-   return 0
+    if (TouchScreenTypesFactory__sinit ~= 0) then {
+        return 0
+    }
+    TouchScreenTypesFactory__sinit := 1
+    Object__clinit()
+    TouchScreenTypesFactory__sv_instance := TouchScreenTypesFactory__new_0()
+    return 0
    return 0
 end
 procedure TouchScreenTypesFactory__initFields(this)
-   TouchScreenTypesFactory__uset_FINGER(this, TouchScreenType__new_1(jr_str(jr_lit(jls_ad596e09c448719e))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchScreenTypesFactory__uset_NOTOUCH(this, TouchScreenType__new_1(jr_str(jr_lit(jls_c0c6092ef2bbb950))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchScreenTypesFactory__uset_STYLUS(this, TouchScreenType__new_1(jr_str(jr_lit(jls_34e50f961b991c04))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   TouchScreenTypesFactory__uset_UNDEFINED(this, TouchScreenType__new_1(jr_str(jr_lit(jls_6c492cb72fa99b49))))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    TouchScreenTypesFactory__uset_FINGER(this, TouchScreenType__new_1(jr_str(jr_lit(jls_ad596e09c448719e))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TouchScreenTypesFactory__uset_NOTOUCH(this, TouchScreenType__new_1(jr_str(jr_lit(jls_c0c6092ef2bbb950))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TouchScreenTypesFactory__uset_STYLUS(this, TouchScreenType__new_1(jr_str(jr_lit(jls_34e50f961b991c04))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    TouchScreenTypesFactory__uset_UNDEFINED(this, TouchScreenType__new_1(jr_str(jr_lit(jls_6c492cb72fa99b49))))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure TouchScreenTypesFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return TouchScreenTypesFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return TouchScreenTypesFactory__initFields(this)
    return 0
 end
 procedure TouchScreenTypesFactory__new_0()
    local this
-   TouchScreenTypesFactory__clinit()
-   this := jnew(jcid_TouchScreenTypesFactory, jsize_TouchScreenTypesFactory)
-   TouchScreenTypesFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    TouchScreenTypesFactory__clinit()
+    this := jnew(jcid_TouchScreenTypesFactory, jsize_TouchScreenTypesFactory)
+    TouchScreenTypesFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure TouchScreenTypesFactory__s_getInstance_0()
-   TouchScreenTypesFactory__clinit()
-   return TouchScreenTypesFactory__sget_instance()
-   return 0
+    TouchScreenTypesFactory__clinit()
+        return TouchScreenTypesFactory__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

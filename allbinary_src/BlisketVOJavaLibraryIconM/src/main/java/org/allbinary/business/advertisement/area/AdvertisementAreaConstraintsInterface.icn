@@ -19,11 +19,11 @@
 # jabstract AdvertisementAreaConstraintsInterface getTwoDimensionContraints_0
 # jglobal AdvertisementAreaConstraintsInterface__sinit 0
 procedure AdvertisementAreaConstraintsInterface__clinit()
-   if (AdvertisementAreaConstraintsInterface__sinit ~= 0) then {
-      return 0
-   }
-   AdvertisementAreaConstraintsInterface__sinit := 1
-   return 0
+    if (AdvertisementAreaConstraintsInterface__sinit ~= 0) then {
+        return 0
+    }
+    AdvertisementAreaConstraintsInterface__sinit := 1
+    return 0
    return 0
 end
 

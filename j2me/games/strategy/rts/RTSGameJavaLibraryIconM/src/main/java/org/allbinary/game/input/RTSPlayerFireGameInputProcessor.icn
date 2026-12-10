@@ -17,49 +17,49 @@
 # jclass RTSPlayerFireGameInputProcessor extends RTSPlayerGameInputProcessor
 # jglobal RTSPlayerFireGameInputProcessor__sinit 0
 procedure RTSPlayerFireGameInputProcessor__clinit()
-   if (RTSPlayerFireGameInputProcessor__sinit ~= 0) then {
-      return 0
-   }
-   RTSPlayerFireGameInputProcessor__sinit := 1
-   RTSPlayerGameInputProcessor__clinit()
-   return 0
+    if (RTSPlayerFireGameInputProcessor__sinit ~= 0) then {
+        return 0
+    }
+    RTSPlayerFireGameInputProcessor__sinit := 1
+    RTSPlayerGameInputProcessor__clinit()
+    return 0
    return 0
 end
 procedure RTSPlayerFireGameInputProcessor__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure RTSPlayerFireGameInputProcessor__init_1(this, p_rtsPlayerGameInput)
    local l_rtsPlayerGameInput
-   l_rtsPlayerGameInput := p_rtsPlayerGameInput
-   RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   RTSPlayerFireGameInputProcessor__initFields(this)
-   return 0
+    l_rtsPlayerGameInput := p_rtsPlayerGameInput
+        RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput)
+        if (jexc ~= 0) then {
+            return 0
+        }
+        RTSPlayerFireGameInputProcessor__initFields(this)
+    return 0
    return 0
 end
 procedure RTSPlayerFireGameInputProcessor__new_1(p_rtsPlayerGameInput)
    local this
-   RTSPlayerFireGameInputProcessor__clinit()
-   this := jnew(jcid_RTSPlayerFireGameInputProcessor, jsize_RTSPlayerFireGameInputProcessor)
-   RTSPlayerFireGameInputProcessor__init_1(this, p_rtsPlayerGameInput)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    RTSPlayerFireGameInputProcessor__clinit()
+    this := jnew(jcid_RTSPlayerFireGameInputProcessor, jsize_RTSPlayerFireGameInputProcessor)
+    RTSPlayerFireGameInputProcessor__init_1(this, p_rtsPlayerGameInput)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
    local l_allbinaryLayerManager, l_gameKeyEvent
-   l_allbinaryLayerManager := p_allbinaryLayerManager
-   l_gameKeyEvent := p_gameKeyEvent
-   jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_allbinaryLayerManager := p_allbinaryLayerManager
+    l_gameKeyEvent := p_gameKeyEvent
+        jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent)
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 

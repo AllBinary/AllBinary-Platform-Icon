@@ -20,11 +20,11 @@
 # jabstract ShippingMethodsInterface getDefault_0
 # jglobal ShippingMethodsInterface__sinit 0
 procedure ShippingMethodsInterface__clinit()
-   if (ShippingMethodsInterface__sinit ~= 0) then {
-      return 0
-   }
-   ShippingMethodsInterface__sinit := 1
-   return 0
+    if (ShippingMethodsInterface__sinit ~= 0) then {
+        return 0
+    }
+    ShippingMethodsInterface__sinit := 1
+    return 0
    return 0
 end
 

@@ -24,11 +24,11 @@
 # jabstract CategoryPropertiesInterface isRealRoot_0
 # jglobal CategoryPropertiesInterface__sinit 0
 procedure CategoryPropertiesInterface__clinit()
-   if (CategoryPropertiesInterface__sinit ~= 0) then {
-      return 0
-   }
-   CategoryPropertiesInterface__sinit := 1
-   return 0
+    if (CategoryPropertiesInterface__sinit ~= 0) then {
+        return 0
+    }
+    CategoryPropertiesInterface__sinit := 1
+    return 0
    return 0
 end
 

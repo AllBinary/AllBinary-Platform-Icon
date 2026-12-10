@@ -19,85 +19,85 @@
 # jglobal AllBinarySensorManager__sinit 0
 # jglobal AllBinarySensorManager__sv_instance 0
 procedure AllBinarySensorManager__sget_instance()
-   AllBinarySensorManager__clinit()
-   return AllBinarySensorManager__sv_instance
+    AllBinarySensorManager__clinit()
+    return AllBinarySensorManager__sv_instance
    return 0
 end
 procedure AllBinarySensorManager__sset_instance(v)
-   AllBinarySensorManager__clinit()
-   AllBinarySensorManager__sv_instance := v
-   return v
+    AllBinarySensorManager__clinit()
+    AllBinarySensorManager__sv_instance := v
+    return v
    return 0
 end
 procedure AllBinarySensorManager__clinit()
-   if (AllBinarySensorManager__sinit ~= 0) then {
-      return 0
-   }
-   AllBinarySensorManager__sinit := 1
-   Object__clinit()
-   AllBinarySensorManager__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-   return 0
+    if (AllBinarySensorManager__sinit ~= 0) then {
+        return 0
+    }
+    AllBinarySensorManager__sinit := 1
+    Object__clinit()
+    AllBinarySensorManager__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
    return 0
 end
 procedure AllBinarySensorManager__initFields(this)
-   AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this, jr_str(jr_lit(jls_a220a80275855881)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AllBinarySensorManager__uset_ORIENTATION_TYPE(this, jr_str(jr_lit(jls_500acaf3a6207e95)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AllBinarySensorManager__uset_list(this, BasicArrayListD__new_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this, jr_str(jr_lit(jls_a220a80275855881)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AllBinarySensorManager__uset_ORIENTATION_TYPE(this, jr_str(jr_lit(jls_500acaf3a6207e95)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AllBinarySensorManager__uset_list(this, BasicArrayListD__new_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure AllBinarySensorManager__s_getInstance_0()
-   AllBinarySensorManager__clinit()
-   if (AllBinarySensorManager__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
-      AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   return AllBinarySensorManager__sget_instance()
-   return 0
+    AllBinarySensorManager__clinit()
+        if (AllBinarySensorManager__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
+            AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        return AllBinarySensorManager__sget_instance()
+    return 0
    return 0
 end
 procedure AllBinarySensorManager__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AllBinarySensorManager__initFields(this)
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AllBinarySensorManager__initFields(this)
+    return 0
    return 0
 end
 procedure AllBinarySensorManager__new_0()
    local this
-   AllBinarySensorManager__clinit()
-   this := jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager)
-   AllBinarySensorManager__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    AllBinarySensorManager__clinit()
+    this := jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager)
+    AllBinarySensorManager__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure AllBinarySensorManager__m_init_0(this)
-   return 0
+    return 0
    return 0
 end
 procedure AllBinarySensorManager__m_getSensorNamesList_0(this)
-   return AllBinarySensorManager__uget_list(this)
-   return 0
+        return AllBinarySensorManager__uget_list(this)
+    return 0
    return 0
 end
 procedure AllBinarySensorManager__m_shutdown_0(this)
-   return 0
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

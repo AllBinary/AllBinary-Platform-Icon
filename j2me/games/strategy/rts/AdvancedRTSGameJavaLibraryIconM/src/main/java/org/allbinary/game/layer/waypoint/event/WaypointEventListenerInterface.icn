@@ -17,11 +17,11 @@
 # jabstract WaypointEventListenerInterface onWaypointEvent_1
 # jglobal WaypointEventListenerInterface__sinit 0
 procedure WaypointEventListenerInterface__clinit()
-   if (WaypointEventListenerInterface__sinit ~= 0) then {
-      return 0
-   }
-   WaypointEventListenerInterface__sinit := 1
-   return 0
+    if (WaypointEventListenerInterface__sinit ~= 0) then {
+        return 0
+    }
+    WaypointEventListenerInterface__sinit := 1
+    return 0
    return 0
 end
 

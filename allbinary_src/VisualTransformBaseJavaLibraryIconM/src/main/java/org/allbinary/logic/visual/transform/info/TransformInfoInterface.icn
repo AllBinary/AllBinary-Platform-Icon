@@ -41,11 +41,11 @@
 # jabstract TransformInfoInterface isChild_0
 # jglobal TransformInfoInterface__sinit 0
 procedure TransformInfoInterface__clinit()
-   if (TransformInfoInterface__sinit ~= 0) then {
-      return 0
-   }
-   TransformInfoInterface__sinit := 1
-   return 0
+    if (TransformInfoInterface__sinit ~= 0) then {
+        return 0
+    }
+    TransformInfoInterface__sinit := 1
+    return 0
    return 0
 end
 

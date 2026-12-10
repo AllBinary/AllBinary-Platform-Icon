@@ -19,81 +19,81 @@
 # jglobal StoreFrontsData__sinit 0
 # jglobal StoreFrontsData__sv_instance 0
 procedure StoreFrontsData__sget_instance()
-   StoreFrontsData__clinit()
-   return StoreFrontsData__sv_instance
+    StoreFrontsData__clinit()
+    return StoreFrontsData__sv_instance
    return 0
 end
 procedure StoreFrontsData__sset_instance(v)
-   StoreFrontsData__clinit()
-   StoreFrontsData__sv_instance := v
-   return v
+    StoreFrontsData__clinit()
+    StoreFrontsData__sv_instance := v
+    return v
    return 0
 end
 procedure StoreFrontsData__clinit()
-   if (StoreFrontsData__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__sinit := 1
-   Object__clinit()
-   StoreFrontsData__sv_instance := StoreFrontsData__new_0()
-   return 0
+    if (StoreFrontsData__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__sinit := 1
+    Object__clinit()
+    StoreFrontsData__sv_instance := StoreFrontsData__new_0()
+    return 0
    return 0
 end
 procedure StoreFrontsData__initFields(this)
-   StoreFrontsData__uset_TYPE(this, jr_str(jr_lit(jls_83f8d598fc821be7)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__uset_RETAIL(this, jr_str(jr_lit(jls_fb45a0774c56ee80)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__uset_SUBSCRIPTION(this, jr_str(jr_lit(jls_1b0e2ca588ba6216)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__uset_AUCTION(this, jr_str(jr_lit(jls_b1f3f5054dbcbb74)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__uset_NEWS(this, jr_str(jr_lit(jls_8ebae529a1e089ae)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__uset_BLOG(this, jr_str(jr_lit(jls_06a10516f5f671b5)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StoreFrontsData__uset_FORUM(this, jr_str(jr_lit(jls_255089e1e1c5ebf3)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    StoreFrontsData__uset_TYPE(this, jr_str(jr_lit(jls_83f8d598fc821be7)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__uset_RETAIL(this, jr_str(jr_lit(jls_fb45a0774c56ee80)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__uset_SUBSCRIPTION(this, jr_str(jr_lit(jls_1b0e2ca588ba6216)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__uset_AUCTION(this, jr_str(jr_lit(jls_b1f3f5054dbcbb74)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__uset_NEWS(this, jr_str(jr_lit(jls_8ebae529a1e089ae)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__uset_BLOG(this, jr_str(jr_lit(jls_06a10516f5f671b5)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StoreFrontsData__uset_FORUM(this, jr_str(jr_lit(jls_255089e1e1c5ebf3)))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure StoreFrontsData__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return StoreFrontsData__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return StoreFrontsData__initFields(this)
    return 0
 end
 procedure StoreFrontsData__new_0()
    local this
-   StoreFrontsData__clinit()
-   this := jnew(jcid_StoreFrontsData, jsize_StoreFrontsData)
-   StoreFrontsData__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    StoreFrontsData__clinit()
+    this := jnew(jcid_StoreFrontsData, jsize_StoreFrontsData)
+    StoreFrontsData__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure StoreFrontsData__s_getInstance_0()
-   StoreFrontsData__clinit()
-   return StoreFrontsData__sget_instance()
-   return 0
+    StoreFrontsData__clinit()
+        return StoreFrontsData__sget_instance()
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

@@ -19,11 +19,11 @@
 # jabstract SequentialAnimationInterface previousFrame_0
 # jglobal SequentialAnimationInterface__sinit 0
 procedure SequentialAnimationInterface__clinit()
-   if (SequentialAnimationInterface__sinit ~= 0) then {
-      return 0
-   }
-   SequentialAnimationInterface__sinit := 1
-   return 0
+    if (SequentialAnimationInterface__sinit ~= 0) then {
+        return 0
+    }
+    SequentialAnimationInterface__sinit := 1
+    return 0
    return 0
 end
 

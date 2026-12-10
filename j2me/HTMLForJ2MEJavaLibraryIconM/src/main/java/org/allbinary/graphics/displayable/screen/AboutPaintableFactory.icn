@@ -19,68 +19,68 @@
 # jglobal AboutPaintableFactory__sinit 0
 # jglobal AboutPaintableFactory__sv_instance 0
 procedure AboutPaintableFactory__sget_instance()
-   AboutPaintableFactory__clinit()
-   return AboutPaintableFactory__sv_instance
+    AboutPaintableFactory__clinit()
+    return AboutPaintableFactory__sv_instance
    return 0
 end
 procedure AboutPaintableFactory__sset_instance(v)
-   AboutPaintableFactory__clinit()
-   AboutPaintableFactory__sv_instance := v
-   return v
+    AboutPaintableFactory__clinit()
+    AboutPaintableFactory__sv_instance := v
+    return v
    return 0
 end
 procedure AboutPaintableFactory__clinit()
-   if (AboutPaintableFactory__sinit ~= 0) then {
-      return 0
-   }
-   AboutPaintableFactory__sinit := 1
-   Object__clinit()
-   AboutPaintableFactory__sv_instance := AboutPaintableFactory__new_0()
-   return 0
+    if (AboutPaintableFactory__sinit ~= 0) then {
+        return 0
+    }
+    AboutPaintableFactory__sinit := 1
+    Object__clinit()
+    AboutPaintableFactory__sv_instance := AboutPaintableFactory__new_0()
+    return 0
    return 0
 end
 procedure AboutPaintableFactory__initFields(this)
-   AboutPaintableFactory__uset_paintableArray(this, jr_arrayOfL([NullPaintable__s_getInstance_0()]))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    AboutPaintableFactory__uset_paintableArray(this, jr_arrayOfL([NullPaintable__s_getInstance_0()]))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure AboutPaintableFactory__s_getInstance_0()
-   AboutPaintableFactory__clinit()
-   return AboutPaintableFactory__sget_instance()
-   return 0
+    AboutPaintableFactory__clinit()
+        return AboutPaintableFactory__sget_instance()
+    return 0
    return 0
 end
 procedure AboutPaintableFactory__init_0(this)
    local l_INFO, l_DEVELOPERS
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   AboutPaintableFactory__initFields(this)
-   l_INFO := jr_arrayOfL([jr_str(jr_lit(jls_c5c8ecc0b105b8f0)), jr_str(jr_lit(jls_5bc16626a29ecc49)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str(jr_lit(jls_1eca7602cdd5ca0b)), jr_str(jr_lit(jls_3e12e9e2bf67b73a))])
-   if (jexc ~= 0) then {
-      return 0
-   }
-   l_DEVELOPERS := jr_arrayOfL([jr_str(jr_lit(jls_abe8ae2389e1b860)), jr_str(jr_lit(jls_e70c855a557ce186))])
-   AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    AboutPaintableFactory__initFields(this)
+        l_INFO := jr_arrayOfL([jr_str(jr_lit(jls_c5c8ecc0b105b8f0)), jr_str(jr_lit(jls_5bc16626a29ecc49)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str(jr_lit(jls_1eca7602cdd5ca0b)), jr_str(jr_lit(jls_3e12e9e2bf67b73a))])
+        if (jexc ~= 0) then {
+            return 0
+        }
+        l_DEVELOPERS := jr_arrayOfL([jr_str(jr_lit(jls_abe8ae2389e1b860)), jr_str(jr_lit(jls_e70c855a557ce186))])
+        AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure AboutPaintableFactory__new_0()
    local this
-   AboutPaintableFactory__clinit()
-   this := jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory)
-   AboutPaintableFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    AboutPaintableFactory__clinit()
+    this := jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory)
+    AboutPaintableFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 # String literals (UTF-16 code units) of this file

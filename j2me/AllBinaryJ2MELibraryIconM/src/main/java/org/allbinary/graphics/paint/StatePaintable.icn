@@ -17,42 +17,42 @@
 # jclass StatePaintable extends Paintable implements StateControlledInterface
 # jglobal StatePaintable__sinit 0
 procedure StatePaintable__clinit()
-   if (StatePaintable__sinit ~= 0) then {
-      return 0
-   }
-   StatePaintable__sinit := 1
-   Paintable__clinit()
-   return 0
+    if (StatePaintable__sinit ~= 0) then {
+        return 0
+    }
+    StatePaintable__sinit := 1
+    Paintable__clinit()
+    return 0
    return 0
 end
 procedure StatePaintable__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure StatePaintable__init_0(this)
-   Paintable__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   StatePaintable__initFields(this)
-   return 0
+    Paintable__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    StatePaintable__initFields(this)
+    return 0
    return 0
 end
 procedure StatePaintable__new_0()
    local this
-   StatePaintable__clinit()
-   this := jnew(jcid_StatePaintable, jsize_StatePaintable)
-   StatePaintable__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    StatePaintable__clinit()
+    this := jnew(jcid_StatePaintable, jsize_StatePaintable)
+    StatePaintable__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure StatePaintable__m_setState_1__pI(this, p_state)
    local l_state
-   l_state := p_state
-   return 0
+    l_state := p_state
+    return 0
    return 0
 end
 

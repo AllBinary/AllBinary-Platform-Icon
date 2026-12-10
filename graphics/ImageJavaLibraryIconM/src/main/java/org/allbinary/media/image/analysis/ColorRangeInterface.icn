@@ -30,11 +30,11 @@
 # jabstract ColorRangeInterface isInRange_1
 # jglobal ColorRangeInterface__sinit 0
 procedure ColorRangeInterface__clinit()
-   if (ColorRangeInterface__sinit ~= 0) then {
-      return 0
-   }
-   ColorRangeInterface__sinit := 1
-   return 0
+    if (ColorRangeInterface__sinit ~= 0) then {
+        return 0
+    }
+    ColorRangeInterface__sinit := 1
+    return 0
    return 0
 end
 

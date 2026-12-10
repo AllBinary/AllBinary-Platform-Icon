@@ -19,11 +19,11 @@
 # jabstract StoreFrontInventoryStatisticsInterface getTotal_0
 # jglobal StoreFrontInventoryStatisticsInterface__sinit 0
 procedure StoreFrontInventoryStatisticsInterface__clinit()
-   if (StoreFrontInventoryStatisticsInterface__sinit ~= 0) then {
-      return 0
-   }
-   StoreFrontInventoryStatisticsInterface__sinit := 1
-   return 0
+    if (StoreFrontInventoryStatisticsInterface__sinit ~= 0) then {
+        return 0
+    }
+    StoreFrontInventoryStatisticsInterface__sinit := 1
+    return 0
    return 0
 end
 

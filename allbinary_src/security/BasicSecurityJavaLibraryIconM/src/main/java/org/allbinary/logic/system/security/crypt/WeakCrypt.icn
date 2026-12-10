@@ -19,145 +19,145 @@
 # jglobal WeakCrypt__sinit 0
 # jglobal WeakCrypt__sv_keys 0
 procedure WeakCrypt__sget_keys()
-   WeakCrypt__clinit()
-   return WeakCrypt__sv_keys
+    WeakCrypt__clinit()
+    return WeakCrypt__sv_keys
    return 0
 end
 procedure WeakCrypt__sset_keys(v)
-   WeakCrypt__clinit()
-   WeakCrypt__sv_keys := v
-   return v
+    WeakCrypt__clinit()
+    WeakCrypt__sv_keys := v
+    return v
    return 0
 end
 # jglobal WeakCrypt__sv_KEYMAX 0
 procedure WeakCrypt__sget_KEYMAX()
-   WeakCrypt__clinit()
-   return WeakCrypt__sv_KEYMAX
+    WeakCrypt__clinit()
+    return WeakCrypt__sv_KEYMAX
    return 0
 end
 procedure WeakCrypt__sset_KEYMAX(v)
-   WeakCrypt__clinit()
-   WeakCrypt__sv_KEYMAX := v
-   return v
+    WeakCrypt__clinit()
+    WeakCrypt__sv_KEYMAX := v
+    return v
    return 0
 end
 procedure WeakCrypt__clinit()
-   if (WeakCrypt__sinit ~= 0) then {
-      return 0
-   }
-   WeakCrypt__sinit := 1
-   Object__clinit()
-   WeakCrypt__sv_keys := jr_arrayOfL([jr_str(jr_lit(jls_884ae974e6fc5453)), jr_str(jr_lit(jls_cb0c4b6a6ebfe6ae)), jr_str(jr_lit(jls_621707af5f020854)), jr_str(jr_lit(jls_bbb7118df9a5aa5a)), jr_str(jr_lit(jls_ddcc4f43456723e3)), jr_str(jr_lit(jls_9637d9abb47884c1)), jr_str(jr_lit(jls_b8c14b5ffe7242ac)), jr_str(jr_lit(jls_26c7e06e3a76216d)), jr_str(jr_lit(jls_2614a16605da1481)), jr_str(jr_lit(jls_9009171414d87977)), jr_str(jr_lit(jls_3205918cbdced88f)), jr_str(jr_lit(jls_2bc446a6a5122b3c)), jr_str(jr_lit(jls_280b62886ee23bde)), jr_str(jr_lit(jls_78fbe3948ab4eccf)), jr_str(jr_lit(jls_32960ead9f04ccc4)), jr_str(jr_lit(jls_3d8863feaa4af3af)), jr_str(jr_lit(jls_856bf5180c42b7f2)), jr_str(jr_lit(jls_4b77195b2a2cded3)), jr_str(jr_lit(jls_f91c0e50fa67b6e1)), jr_str(jr_lit(jls_7a8e3d9e477c80cb)), jr_str(jr_lit(jls_c3126ae14ffc8e65)), jr_str(jr_lit(jls_4c557b4c15667373)), jr_str(jr_lit(jls_4f86110412619edf))])
-   WeakCrypt__sv_KEYMAX := jr_alen(WeakCrypt__sget_keys())
-   return 0
+    if (WeakCrypt__sinit ~= 0) then {
+        return 0
+    }
+    WeakCrypt__sinit := 1
+    Object__clinit()
+    WeakCrypt__sv_keys := jr_arrayOfL([jr_str(jr_lit(jls_884ae974e6fc5453)), jr_str(jr_lit(jls_cb0c4b6a6ebfe6ae)), jr_str(jr_lit(jls_621707af5f020854)), jr_str(jr_lit(jls_bbb7118df9a5aa5a)), jr_str(jr_lit(jls_ddcc4f43456723e3)), jr_str(jr_lit(jls_9637d9abb47884c1)), jr_str(jr_lit(jls_b8c14b5ffe7242ac)), jr_str(jr_lit(jls_26c7e06e3a76216d)), jr_str(jr_lit(jls_2614a16605da1481)), jr_str(jr_lit(jls_9009171414d87977)), jr_str(jr_lit(jls_3205918cbdced88f)), jr_str(jr_lit(jls_2bc446a6a5122b3c)), jr_str(jr_lit(jls_280b62886ee23bde)), jr_str(jr_lit(jls_78fbe3948ab4eccf)), jr_str(jr_lit(jls_32960ead9f04ccc4)), jr_str(jr_lit(jls_3d8863feaa4af3af)), jr_str(jr_lit(jls_856bf5180c42b7f2)), jr_str(jr_lit(jls_4b77195b2a2cded3)), jr_str(jr_lit(jls_f91c0e50fa67b6e1)), jr_str(jr_lit(jls_7a8e3d9e477c80cb)), jr_str(jr_lit(jls_c3126ae14ffc8e65)), jr_str(jr_lit(jls_4c557b4c15667373)), jr_str(jr_lit(jls_4f86110412619edf))])
+    WeakCrypt__sv_KEYMAX := jr_alen(WeakCrypt__sget_keys())
+    return 0
    return 0
 end
 procedure WeakCrypt__initFields(this)
-   WeakCrypt__uset_tsUtil(this, TsUtil__s_getInstance_0())
-   if (jexc ~= 0) then {
-      return 0
-   }
-   WeakCrypt__uset_abCrypt(this, AbCrypt__new_1(jgetf_DES(KeySpecFactory__s_getInstance_0())))
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    WeakCrypt__uset_tsUtil(this, TsUtil__s_getInstance_0())
+    if (jexc ~= 0) then {
+        return 0
+    }
+    WeakCrypt__uset_abCrypt(this, AbCrypt__new_1(jgetf_DES(KeySpecFactory__s_getInstance_0())))
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return 0
    return 0
 end
 procedure WeakCrypt__init_1(this, p_key)
    local l_key, l_e, l_commonStrings
-   l_key := p_key
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   WeakCrypt__initFields(this)
-   repeat {
-      jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key))
-      if (jexc ~= 0) then {
-         break
-      }
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      l_commonStrings := CommonStrings__s_getInstance_0()
-      if (jexc ~= 0) then {
-         return 0
-      }
-      PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_186157fdacbf30b0)), l_e)
-      if (jexc ~= 0) then {
-         return 0
-      }
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_key := p_key
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    WeakCrypt__initFields(this)
+        repeat {
+            jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key))
+            if (jexc ~= 0) then {
+                break
+            }
+            break
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            l_commonStrings := CommonStrings__s_getInstance_0()
+            if (jexc ~= 0) then {
+                return 0
+            }
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_186157fdacbf30b0)), l_e)
+            if (jexc ~= 0) then {
+                return 0
+            }
+        }
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure WeakCrypt__new_1(p_key)
    local this
-   WeakCrypt__clinit()
-   this := jnew(jcid_WeakCrypt, jsize_WeakCrypt)
-   WeakCrypt__init_1(this, p_key)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    WeakCrypt__clinit()
+    this := jnew(jcid_WeakCrypt, jsize_WeakCrypt)
+    WeakCrypt__init_1(this, p_key)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure WeakCrypt__m_encrypt_1__pS(this, p_value)
    local l_value, l_crypted, l_e
-   l_value := p_value
-   repeat {
-      l_crypted := jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
-      if (jexc ~= 0) then {
-         break
-      }
-      return DatabaseEncoder__s_encode_1__hA(l_crypted)
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e)
-      if (jexc ~= 0) then {
-         return 0
-      }
-      return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_value := p_value
+        repeat {
+            l_crypted := jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
+            if (jexc ~= 0) then {
+                break
+            }
+            return DatabaseEncoder__s_encode_1__hA(l_crypted)
+            break
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_dd73901c2fa68014)), this, jr_str(jr_lit(jls_a20a03fd57c26623)), l_e)
+            if (jexc ~= 0) then {
+                return 0
+            }
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        }
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 procedure WeakCrypt__m_decrypt_1__pS(this, p_value)
    local l_value, l_decrypted, l_e
-   l_value := p_value
-   repeat {
-      l_decrypted := jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
-      if (jexc ~= 0) then {
-         break
-      }
-      return jr_newString1(l_decrypted)
-      break
-   }
-   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
-      l_e := jexc
-      jexc := 0
-      PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e)
-      if (jexc ~= 0) then {
-         return 0
-      }
-      return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-   }
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return 0
+    l_value := p_value
+        repeat {
+            l_decrypted := jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
+            if (jexc ~= 0) then {
+                break
+            }
+            return jr_newString1(l_decrypted)
+            break
+        }
+        if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+            l_e := jexc
+            jexc := 0
+            PreLogUtil__s_putOE_4__hSOSU(jr_str(jr_lit(jls_22f660162dab4e66)), this, jr_str(jr_lit(jls_e7f5efc7fcc17f95)), l_e)
+            if (jexc ~= 0) then {
+                return 0
+            }
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        }
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
    return 0
 end
 # String literals (UTF-16 code units) of this file

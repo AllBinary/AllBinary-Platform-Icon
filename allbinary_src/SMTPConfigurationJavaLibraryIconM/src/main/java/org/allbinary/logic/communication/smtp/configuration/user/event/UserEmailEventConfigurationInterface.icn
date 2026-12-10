@@ -22,11 +22,11 @@
 # jabstract UserEmailEventConfigurationInterface log_0
 # jglobal UserEmailEventConfigurationInterface__sinit 0
 procedure UserEmailEventConfigurationInterface__clinit()
-   if (UserEmailEventConfigurationInterface__sinit ~= 0) then {
-      return 0
-   }
-   UserEmailEventConfigurationInterface__sinit := 1
-   return 0
+    if (UserEmailEventConfigurationInterface__sinit ~= 0) then {
+        return 0
+    }
+    UserEmailEventConfigurationInterface__sinit := 1
+    return 0
    return 0
 end
 

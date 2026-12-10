@@ -17,45 +17,45 @@
 # jclass IconLayerFactory extends Object
 # jglobal IconLayerFactory__sinit 0
 procedure IconLayerFactory__clinit()
-   if (IconLayerFactory__sinit ~= 0) then {
-      return 0
-   }
-   IconLayerFactory__sinit := 1
-   Object__clinit()
-   return 0
+    if (IconLayerFactory__sinit ~= 0) then {
+        return 0
+    }
+    IconLayerFactory__sinit := 1
+    Object__clinit()
+    return 0
    return 0
 end
 procedure IconLayerFactory__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure IconLayerFactory__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return IconLayerFactory__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return IconLayerFactory__initFields(this)
    return 0
 end
 procedure IconLayerFactory__new_0()
    local this
-   IconLayerFactory__clinit()
-   this := jnew(jcid_IconLayerFactory, jsize_IconLayerFactory)
-   IconLayerFactory__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    IconLayerFactory__clinit()
+    this := jnew(jcid_IconLayerFactory, jsize_IconLayerFactory)
+    IconLayerFactory__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure IconLayerFactory__s_getInstance_3__pOII(p_animationInterface, p_width, p_height)
    local l_animationInterface, l_width, l_height
-   IconLayerFactory__clinit()
-   l_animationInterface := p_animationInterface
-   l_width := p_width
-   l_height := p_height
-   return IconLayer__new_3(l_animationInterface, l_width, l_height)
-   return 0
+    IconLayerFactory__clinit()
+    l_animationInterface := p_animationInterface
+    l_width := p_width
+    l_height := p_height
+        return IconLayer__new_3(l_animationInterface, l_width, l_height)
+    return 0
    return 0
 end
 

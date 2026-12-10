@@ -18,75 +18,75 @@
 # jglobal LicenseUtil__sinit 0
 # jglobal LicenseUtil__sv_instance 0
 procedure LicenseUtil__sget_instance()
-   LicenseUtil__clinit()
-   return LicenseUtil__sv_instance
+    LicenseUtil__clinit()
+    return LicenseUtil__sv_instance
    return 0
 end
 procedure LicenseUtil__sset_instance(v)
-   LicenseUtil__clinit()
-   LicenseUtil__sv_instance := v
-   return v
+    LicenseUtil__clinit()
+    LicenseUtil__sv_instance := v
+    return v
    return 0
 end
 procedure LicenseUtil__clinit()
-   if (LicenseUtil__sinit ~= 0) then {
-      return 0
-   }
-   LicenseUtil__sinit := 1
-   Object__clinit()
-   LicenseUtil__sv_instance := LicenseUtil__new_0()
-   return 0
+    if (LicenseUtil__sinit ~= 0) then {
+        return 0
+    }
+    LicenseUtil__sinit := 1
+    Object__clinit()
+    LicenseUtil__sv_instance := LicenseUtil__new_0()
+    return 0
    return 0
 end
 procedure LicenseUtil__initFields(this)
-   return 0
+    return 0
    return 0
 end
 procedure LicenseUtil__init_0(this)
-   Object__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return LicenseUtil__initFields(this)
+    Object__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return LicenseUtil__initFields(this)
    return 0
 end
 procedure LicenseUtil__new_0()
    local this
-   LicenseUtil__clinit()
-   this := jnew(jcid_LicenseUtil, jsize_LicenseUtil)
-   LicenseUtil__init_0(this)
-   if (jexc ~= 0) then {
-      return 0
-   }
-   return this
+    LicenseUtil__clinit()
+    this := jnew(jcid_LicenseUtil, jsize_LicenseUtil)
+    LicenseUtil__init_0(this)
+    if (jexc ~= 0) then {
+        return 0
+    }
+    return this
    return 0
 end
 procedure LicenseUtil__s_getInstance_0()
-   LicenseUtil__clinit()
-   return LicenseUtil__sget_instance()
-   return 0
+    LicenseUtil__clinit()
+        return LicenseUtil__sget_instance()
+    return 0
    return 0
 end
 procedure LicenseUtil__m_init_0(this)
-   return 0
+    return 0
    return 0
 end
 procedure LicenseUtil__m_isRunning_0(this)
-   return 0
-   return 0
+        return 0
+    return 0
    return 0
 end
 procedure LicenseUtil__m_setRunning_1__pZ(this, p_running)
    local l_running
-   l_running := p_running
-   return 0
+    l_running := p_running
+    return 0
    return 0
 end
 procedure LicenseUtil__m_shouldWait_1__pO(this, p_commandListener)
    local l_commandListener
-   l_commandListener := p_commandListener
-   return jm_isRunning_0(this)
-   return 0
+    l_commandListener := p_commandListener
+        return jm_isRunning_0(this)
+    return 0
    return 0
 end
 

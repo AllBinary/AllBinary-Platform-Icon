@@ -19,11 +19,11 @@
 # jabstract UserEmailConfigurationInterface setUserEmailEventsConfigurationInterface_1
 # jglobal UserEmailConfigurationInterface__sinit 0
 procedure UserEmailConfigurationInterface__clinit()
-   if (UserEmailConfigurationInterface__sinit ~= 0) then {
-      return 0
-   }
-   UserEmailConfigurationInterface__sinit := 1
-   return 0
+    if (UserEmailConfigurationInterface__sinit ~= 0) then {
+        return 0
+    }
+    UserEmailConfigurationInterface__sinit := 1
+    return 0
    return 0
 end
 
