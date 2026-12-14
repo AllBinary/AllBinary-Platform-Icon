@@ -94,7 +94,7 @@ procedure TouchButtonFactory__m_defaultList_0(this)
     return 0
    return 0
 end
-procedure TouchButtonFactory__m_toggle_2__pZO(this, p_save, p_list)
+procedure TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(this, p_save, p_list)
    local l_save, l_list
     l_save := p_save
     l_list := p_list
@@ -119,7 +119,7 @@ procedure TouchButtonFactory__m_toggle_2__pZO(this, p_save, p_list)
     return 0
    return 0
 end
-procedure TouchButtonFactory__m_setList_1__pO(this, p_list)
+procedure TouchButtonFactory__m_setList_1__pO__xBasicArrayList(this, p_list)
    local l_list
     l_list := p_list
         if (l_list = 0) then {

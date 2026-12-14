@@ -46,11 +46,11 @@ procedure WaypointLayer__init_10(this, p_remoteInfo, p_parentLayer, p_groupInter
             return 0
         }
         WaypointLayer__initFields(this)
-        jm_setCollidableInferface_1__hO(this, CollidableWaypointBehavior__new_1(1))
+        jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this, CollidableWaypointBehavior__new_1(1))
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
+        jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this), Waypoint__new_2(this, AttackSound__s_getInstance_0()))
         if (jexc ~= 0) then {
             return 0
         }
@@ -72,22 +72,22 @@ procedure WaypointLayer__new_10(p_remoteInfo, p_parentLayer, p_groupInterface, p
     return this
    return 0
 end
-procedure WaypointLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
+procedure WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface)
    local l_rtsPlayerLayerInterface
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface
         WaypointLayer__uset_percentCompleteP(this, 100)
-        jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+        jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure WaypointLayer__m_paint_1__pO(this, p_graphics)
+procedure WaypointLayer__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
         if (jm_isVisible_0(this) ~= 0) then {
-            AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics)
+            AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -95,7 +95,7 @@ procedure WaypointLayer__m_paint_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure WaypointLayer__m_processTick_1__pO(this, p_allBinaryLayerManager)
+procedure WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager, l_e
     l_allBinaryLayerManager := p_allBinaryLayerManager
         repeat {

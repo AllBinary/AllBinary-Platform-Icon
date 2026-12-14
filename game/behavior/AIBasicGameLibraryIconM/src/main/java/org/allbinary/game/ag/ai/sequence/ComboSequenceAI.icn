@@ -53,8 +53,8 @@ procedure ComboSequenceAI__new_3(p_artificialIntelligenceInterface, p_ownerLayer
     return this
    return 0
 end
-procedure ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
-   local l_allBinaryLayerManager, l_artificialIntelligenceInterfaceArray, l_size, l_index, jfirst_N70244
+procedure ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
+   local l_allBinaryLayerManager, l_artificialIntelligenceInterfaceArray, l_size, l_index, jfirst_N70259
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_artificialIntelligenceInterfaceArray := jm_getArtificialIntelligenceInterface_0(this)
         if (jexc ~= 0) then {
@@ -63,12 +63,12 @@ procedure ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
         l_size := jr_alen(l_artificialIntelligenceInterfaceArray)
         
             l_index := 0
-            jfirst_N70244 := 1
+            jfirst_N70259 := 1
             repeat {
-                if (jfirst_N70244 = 0) then {
+                if (jfirst_N70259 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70244 := 0
+                jfirst_N70259 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -76,7 +76,7 @@ procedure ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
             if (jexc ~= 0) then {
                 break
             }
-            SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+            SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if (jexc ~= 0) then {
                 break
             }

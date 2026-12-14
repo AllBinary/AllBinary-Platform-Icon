@@ -66,7 +66,7 @@ procedure GameInitializationUtil__new_0()
     return this
    return 0
 end
-procedure GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface)
+procedure GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface)
    local l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface, l_mainFeatureFactory, l_gameInitializationInterface, l_features, l_resourceLoadingLevelFactory
     l_abeClientInformation := p_abeClientInformation
     l_canvas := p_canvas
@@ -85,7 +85,7 @@ procedure GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformatio
                 return 0
             }
             if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory)) ~= 0) then {
-                jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+                jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -116,7 +116,7 @@ procedure GameInitializationUtil__m_initDemo_3__pOOO(this, p_abeClientInformatio
     return 0
    return 0
 end
-procedure GameInitializationUtil__m_initGame_3__pOOO(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface)
+procedure GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, p_abeClientInformation, p_canvas, p_gameInitializationInterfaceFactoryInterface)
    local l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface, l_gameInitializationInterface, l_resourceLoadingLevelFactory
     l_abeClientInformation := p_abeClientInformation
     l_canvas := p_canvas

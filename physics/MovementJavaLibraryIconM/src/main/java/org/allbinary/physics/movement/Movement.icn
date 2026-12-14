@@ -49,7 +49,7 @@ procedure Movement__new_0()
     return this
    return 0
 end
-procedure Movement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle)
+procedure Movement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle)
    local l_speedBasicDecimal, l_angle, l_otherAngle
     l_speedBasicDecimal := p_speedBasicDecimal
     l_angle := p_angle
@@ -57,7 +57,7 @@ procedure Movement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAn
     return 0
    return 0
 end
-procedure Movement__m_process_1__pO(this, p_layer)
+procedure Movement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
    local l_layer
     l_layer := p_layer
     return 0

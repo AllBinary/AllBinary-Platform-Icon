@@ -74,7 +74,7 @@ procedure GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPositi
     return 0
    return 0
 end
-procedure GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO(this, p_previousGeographicMapCellPosition)
+procedure GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_previousGeographicMapCellPosition)
    local l_previousGeographicMapCellPosition
     l_previousGeographicMapCellPosition := p_previousGeographicMapCellPosition
         GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this, l_previousGeographicMapCellPosition)
@@ -86,7 +86,7 @@ procedure GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCell
     return 0
    return 0
 end
-procedure GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO(this, p_previousOnPathGeographicMapCellPosition)
+procedure GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_previousOnPathGeographicMapCellPosition)
    local l_previousOnPathGeographicMapCellPosition
     l_previousOnPathGeographicMapCellPosition := p_previousOnPathGeographicMapCellPosition
         GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this, l_previousOnPathGeographicMapCellPosition)
@@ -98,7 +98,7 @@ procedure GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMa
     return 0
    return 0
 end
-procedure GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO(this, p_nextUnvisitedOnPathGeographicMapCellPosition)
+procedure GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_nextUnvisitedOnPathGeographicMapCellPosition)
    local l_nextUnvisitedOnPathGeographicMapCellPosition
     l_nextUnvisitedOnPathGeographicMapCellPosition := p_nextUnvisitedOnPathGeographicMapCellPosition
         GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this, l_nextUnvisitedOnPathGeographicMapCellPosition)
@@ -110,7 +110,7 @@ procedure GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosi
     return 0
    return 0
 end
-procedure GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO(this, p_nextOnPathGeographicMapCellPosition)
+procedure GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_nextOnPathGeographicMapCellPosition)
    local l_nextOnPathGeographicMapCellPosition
     l_nextOnPathGeographicMapCellPosition := p_nextOnPathGeographicMapCellPosition
         GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this, l_nextOnPathGeographicMapCellPosition)
@@ -122,7 +122,7 @@ procedure GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCe
     return 0
    return 0
 end
-procedure GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO(this, p_nextChosenOnPathGeographicMapCellPosition)
+procedure GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_nextChosenOnPathGeographicMapCellPosition)
    local l_nextChosenOnPathGeographicMapCellPosition
     l_nextChosenOnPathGeographicMapCellPosition := p_nextChosenOnPathGeographicMapCellPosition
         GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this, l_nextChosenOnPathGeographicMapCellPosition)

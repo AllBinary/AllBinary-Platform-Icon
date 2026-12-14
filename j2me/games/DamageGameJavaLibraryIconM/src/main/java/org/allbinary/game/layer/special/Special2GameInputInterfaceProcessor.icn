@@ -51,11 +51,11 @@ procedure Special2GameInputInterfaceProcessor__new_1(p_collidableDestroyableDama
     return this
    return 0
 end
-procedure Special2GameInputInterfaceProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
+procedure Special2GameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent)
    local l_allbinaryLayerManager, l_gameKeyEvent
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_gameKeyEvent := p_gameKeyEvent
-        jm_special2_2__hOO(Special2GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)
+        jm_special2_2__hOO__xAllBinaryLayerManager_GameKeyEvent(Special2GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)
         if (jexc ~= 0) then {
             return 0
         }

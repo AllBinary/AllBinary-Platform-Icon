@@ -80,7 +80,7 @@ procedure HelpPaintable__new_3(p_title, p_backgroundBasicColor, p_basicColor)
     return this
    return 0
 end
-procedure HelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+procedure HelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font, l_size, l_index, jfirst_N70491
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -122,7 +122,7 @@ procedure HelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure HelpPaintable__m_setInputInfoP_1__pA(this, p_inputInfo)
+procedure HelpPaintable__m_setInputInfoP_1__pA__xStringA(this, p_inputInfo)
    local l_inputInfo
     l_inputInfo := p_inputInfo
         HelpPaintable__uset_inputInfo(this, l_inputInfo)
@@ -134,10 +134,10 @@ procedure HelpPaintable__m_setInputInfoP_1__pA(this, p_inputInfo)
     return 0
    return 0
 end
-procedure HelpPaintable__m_paint_1__pO(this, p_graphics)
+procedure HelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_halfWidth, l_size, l_index, jfirst_N71179
     l_graphics := p_graphics
-        jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }

@@ -63,7 +63,7 @@ procedure KeyValueDrawCharArray__new_2(p_label, p_x)
     return this
    return 0
 end
-procedure KeyValueDrawCharArray__m_updateMeasurement_1__pO(this, p_graphics)
+procedure KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_labelWidth
     l_graphics := p_graphics
         l_labelWidth := ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this))))
@@ -78,11 +78,11 @@ procedure KeyValueDrawCharArray__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure KeyValueDrawCharArray__m_paint_2__pOI(this, p_graphics, p_y)
+procedure KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(this, p_graphics, p_y)
    local l_graphics, l_y
     l_graphics := p_graphics
     l_y := p_y
-        jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
@@ -97,7 +97,7 @@ procedure KeyValueDrawCharArray__m_paint_2__pOI(this, p_graphics, p_y)
     return 0
    return 0
 end
-procedure KeyValueDrawCharArray__m_update_2__pAI(this, p_value, p_len)
+procedure KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(this, p_value, p_len)
    local l_value, l_len
     l_value := p_value
     l_len := p_len

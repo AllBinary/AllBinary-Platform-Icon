@@ -66,7 +66,7 @@ procedure OpenGLLogUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure OpenGLLogUtil__m_logError_1__pO(this, p_gl)
+procedure OpenGLLogUtil__m_logError_1__pO__xGL10(this, p_gl)
    local l_gl, l_error, l_stringBuffer, l_maxTextureSize
     l_gl := p_gl
         l_error := jm_glGetError_0(l_gl)
@@ -95,7 +95,7 @@ procedure OpenGLLogUtil__m_logError_1__pO(this, p_gl)
                 if (jexc ~= 0) then {
                     return 0
                 }
-                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+                jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -119,7 +119,7 @@ procedure OpenGLLogUtil__m_logError_1__pO(this, p_gl)
     return 0
    return 0
 end
-procedure OpenGLLogUtil__m_logError_2__pOO(this, p_gl, p_image)
+procedure OpenGLLogUtil__m_logError_2__pOO__xGL10_Image(this, p_gl, p_image)
    local l_gl, l_image, l_error, l_stringBuffer, l_maxTextureSize
     l_gl := p_gl
     l_image := p_image
@@ -149,7 +149,7 @@ procedure OpenGLLogUtil__m_logError_2__pOO(this, p_gl, p_image)
                 if (jexc ~= 0) then {
                     return 0
                 }
-                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+                jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
                 if (jexc ~= 0) then {
                     return 0
                 }

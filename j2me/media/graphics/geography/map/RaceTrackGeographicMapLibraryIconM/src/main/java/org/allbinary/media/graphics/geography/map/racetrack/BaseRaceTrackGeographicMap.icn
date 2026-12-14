@@ -107,14 +107,14 @@ procedure BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0(this)
     return 0
    return 0
 end
-procedure BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this, p_aRaceTrackInfo)
+procedure BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this, p_aRaceTrackInfo)
    local l_aRaceTrackInfo
     l_aRaceTrackInfo := p_aRaceTrackInfo
         BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo)
     return 0
    return 0
 end
-procedure BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(this, p_miniBasicGeographicMap)
+procedure BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap(this, p_miniBasicGeographicMap)
    local l_miniBasicGeographicMap
     l_miniBasicGeographicMap := p_miniBasicGeographicMap
         BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniBasicGeographicMap)
@@ -131,7 +131,7 @@ procedure BaseRaceTrackGeographicMap__m_getRaceTrackData_0(this)
     return 0
    return 0
 end
-procedure BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this, p_raceTrackData)
+procedure BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this, p_raceTrackData)
    local l_raceTrackData
     l_raceTrackData := p_raceTrackData
         BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData)
@@ -168,10 +168,10 @@ procedure BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this
     return 0
    return 0
 end
-procedure BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this, p_cellPosition)
+procedure BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this, p_cellPosition)
    local l_cellPosition
     l_cellPosition := p_cellPosition
-        return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition)
+        return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition)
     return 0
    return 0
 end

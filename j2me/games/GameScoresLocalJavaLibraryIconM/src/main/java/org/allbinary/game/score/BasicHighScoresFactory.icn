@@ -64,7 +64,7 @@ procedure BasicHighScoresFactory__new_2(p_abeClientInformation, p_softwareInform
     return this
    return 0
 end
-procedure BasicHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResultsListener)
+procedure BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this, p_gameInfo, p_highScoresResultsListener)
    local l_gameInfo, l_highScoresResultsListener
     l_gameInfo := p_gameInfo
     l_highScoresResultsListener := p_highScoresResultsListener
@@ -72,14 +72,14 @@ procedure BasicHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_h
         if (jexc ~= 0) then {
             return 0
         }
-        jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1)
+        jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this, p_gameInfo, p_highScoresResultsListener, p_preload)
+procedure BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this, p_gameInfo, p_highScoresResultsListener, p_preload)
    local l_gameInfo, l_highScoresResultsListener, l_preload, l_e
     l_gameInfo := p_gameInfo
     l_highScoresResultsListener := p_highScoresResultsListener

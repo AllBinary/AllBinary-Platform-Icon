@@ -105,7 +105,7 @@ procedure HorizontalScreenPatrolAI__new_3(p_hashtable, p_ownerLayerInterface, p_
     return this
    return 0
 end
-procedure HorizontalScreenPatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+procedure HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager, l_layerInterface, l_currentOwnerLayerX, l_y, l_gameLayerManager, l_FIRE
     l_allBinaryLayerManager := p_allBinaryLayerManager
         BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this))

@@ -58,7 +58,7 @@ procedure Intermission__new_0()
     return this
    return 0
 end
-procedure Intermission__m_setListener_1__pO(this, p_enableListener)
+procedure Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this, p_enableListener)
    local l_enableListener
     l_enableListener := p_enableListener
         Intermission__uset_intermissionEnableListener(this, l_enableListener)

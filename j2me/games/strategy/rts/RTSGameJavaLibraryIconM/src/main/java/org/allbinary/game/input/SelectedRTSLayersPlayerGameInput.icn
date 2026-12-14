@@ -106,7 +106,7 @@ procedure SelectedRTSLayersPlayerGameInput__new_5(p_towerInfoPaintable, p_rtsPla
     return this
    return 0
 end
-procedure SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+procedure SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
    local l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager
         l_geographicMapCompositeInterface := l_allBinaryGameLayerManager
@@ -129,10 +129,10 @@ procedure SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO
     return 0
    return 0
 end
-procedure SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this, p_rtsLayer)
+procedure SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer(this, p_rtsLayer)
    local l_rtsLayer
     l_rtsLayer := p_rtsLayer
-        if (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer) ~= 0) then {
+        if (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer) ~= 0) then {
             return 1
         } else {
             return 0
@@ -141,16 +141,16 @@ procedure SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this, p_rtsLayer)
    return 0
 end
 procedure SelectedRTSLayersPlayerGameInput__m_upgrade_0(this)
-   local l_anyChanged, l_index, jfirst_N90781, l_rtsLayer, l_capital, l_upgradeCost, l_rtsPlayerGameInput
+   local l_anyChanged, l_index, jfirst_N90874, l_rtsLayer, l_capital, l_upgradeCost, l_rtsPlayerGameInput
         l_anyChanged := 0
         
             l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1))
-            jfirst_N90781 := 1
+            jfirst_N90874 := 1
             repeat {
-                if (jfirst_N90781 = 0) then {
+                if (jfirst_N90874 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N90781 := 0
+                jfirst_N90874 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -218,13 +218,13 @@ procedure SelectedRTSLayersPlayerGameInput__m_upgrade_0(this)
    return 0
 end
 procedure SelectedRTSLayersPlayerGameInput__m_downgrade_0(this)
-   local l_anyChanged, l_index, jfirst_N91596, l_rtsLayer, l_downgradeCost, l_capital, l_rtsPlayerGameInput
+   local l_anyChanged, l_index, jfirst_N91689, l_rtsLayer, l_downgradeCost, l_capital, l_rtsPlayerGameInput
         l_anyChanged := 0
         
             l_index := jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
-            jfirst_N91596 := 1
+            jfirst_N91689 := 1
             repeat {
-                jfirst_N91596 := 0
+                jfirst_N91689 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -306,8 +306,8 @@ procedure SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI(this, p_key)
     return 0
    return 0
 end
-procedure SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this, p_layerManager)
-   local l_layerManager, l_size, l_key, l_index, jfirst_N92598, l_gameKeyEvent, l_e
+procedure SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager)
+   local l_layerManager, l_size, l_key, l_index, jfirst_N92691, l_gameKeyEvent, l_e
     l_layerManager := p_layerManager
         repeat {
             l_size := jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this))
@@ -317,12 +317,12 @@ procedure SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this, p_layerMa
             l_key := 0
             
                 l_index := 0
-                jfirst_N92598 := 1
+                jfirst_N92691 := 1
                 repeat {
-                    if (jfirst_N92598 = 0) then {
+                    if (jfirst_N92691 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N92598 := 0
+                    jfirst_N92691 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -374,7 +374,7 @@ procedure SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0(this)
     return 0
    return 0
 end
-procedure SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this, p_selectedLayer)
+procedure SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer(this, p_selectedLayer)
    local l_selectedLayer
     l_selectedLayer := p_selectedLayer
         SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
@@ -391,8 +391,8 @@ procedure SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this, p_
                 return 0
             }
         } else {
-            if (jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) = 0) then {
-                jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+            if (jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer) = 0) then {
+                jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -402,7 +402,7 @@ procedure SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this, p_
     return 0
    return 0
 end
-procedure SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this, p_selectedLayer)
+procedure SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer(this, p_selectedLayer)
    local l_selectedLayer, l_stringBuffer, l_tempList
     l_selectedLayer := p_selectedLayer
         l_stringBuffer := StringMaker__new_0()
@@ -427,7 +427,7 @@ procedure SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this, p_
         if (jexc ~= 0) then {
             return 0
         }
-        jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
+        jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer)
         if (jexc ~= 0) then {
             return 0
         }
@@ -452,7 +452,7 @@ procedure SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this, p_
             }
         }
         if (l_selectedLayer ~= CollidableDestroyableDamageableLayer__s_getNullInstance_0()) then {
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
+            jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -471,7 +471,7 @@ procedure SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0(this)
    return 0
 end
 procedure SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this)
-   local l_stringBuffer, l_index, jfirst_N94374, l_rtsLayer
+   local l_stringBuffer, l_index, jfirst_N94467, l_rtsLayer
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
@@ -490,12 +490,12 @@ procedure SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this)
         }
         
             l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1))
-            jfirst_N94374 := 1
+            jfirst_N94467 := 1
             repeat {
-                if (jfirst_N94374 = 0) then {
+                if (jfirst_N94467 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N94374 := 0
+                jfirst_N94467 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -515,7 +515,7 @@ procedure SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this)
    return 0
 end
 procedure SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this)
-   local l_stringBuffer, l_index, jfirst_N94746, l_rtsLayer
+   local l_stringBuffer, l_index, jfirst_N94839, l_rtsLayer
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
@@ -534,12 +534,12 @@ procedure SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this)
         }
         
             l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1))
-            jfirst_N94746 := 1
+            jfirst_N94839 := 1
             repeat {
-                if (jfirst_N94746 = 0) then {
+                if (jfirst_N94839 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N94746 := 0
+                jfirst_N94839 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -563,15 +563,15 @@ procedure SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this)
    return 0
 end
 procedure SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this)
-   local l_index, jfirst_N94977, l_rtsLayer
+   local l_index, jfirst_N95070, l_rtsLayer
         
             l_index := ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1))
-            jfirst_N94977 := 1
+            jfirst_N95070 := 1
             repeat {
-                if (jfirst_N94977 = 0) then {
+                if (jfirst_N95070 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N94977 := 0
+                jfirst_N95070 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

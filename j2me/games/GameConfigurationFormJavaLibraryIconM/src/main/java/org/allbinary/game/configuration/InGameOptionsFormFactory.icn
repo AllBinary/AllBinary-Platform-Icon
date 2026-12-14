@@ -82,7 +82,7 @@ procedure InGameOptionsFormFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure InGameOptionsFormFactory__m_init_5__pOOSOO(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
+procedure InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
    local l_commandListener, l_initInterface, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_e, l_commonStrings
     l_commandListener := p_commandListener
     l_initInterface := p_initInterface

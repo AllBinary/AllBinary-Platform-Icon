@@ -49,13 +49,13 @@ procedure LifeLayer__new_0()
     return this
    return 0
 end
-procedure LifeLayer__m_paint_1__pO(this, p_graphics)
+procedure LifeLayer__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0
    return 0
 end
-procedure LifeLayer__m_visit_1__pO(this, p_lifeInterface)
+procedure LifeLayer__m_visit_1__pO__xLife(this, p_lifeInterface)
    local l_lifeInterface
     l_lifeInterface := p_lifeInterface
         jm_add_1__hI(l_lifeInterface, jr_i16(1))

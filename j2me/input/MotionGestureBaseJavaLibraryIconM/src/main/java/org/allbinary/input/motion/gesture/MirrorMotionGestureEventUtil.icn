@@ -67,7 +67,7 @@ procedure MirrorMotionGestureEventUtil__new_0()
     return this
    return 0
 end
-procedure MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this, p_motionGestureEvent, p_halfWidth)
+procedure MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this, p_motionGestureEvent, p_halfWidth)
    local l_motionGestureEvent, l_halfWidth, l_event, l_previousNewX, l_currentNewX, l_pointFactory, l_mirroredPreviousPoint, l_mirroredCurrentPoint
     l_motionGestureEvent := p_motionGestureEvent
     l_halfWidth := p_halfWidth
@@ -95,11 +95,11 @@ procedure MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this, p_motionGe
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+        jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+        jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
         if (jexc ~= 0) then {
             return 0
         }

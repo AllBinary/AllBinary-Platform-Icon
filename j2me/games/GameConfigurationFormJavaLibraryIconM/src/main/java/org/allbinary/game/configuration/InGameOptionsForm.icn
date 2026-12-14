@@ -95,7 +95,7 @@ procedure InGameOptionsForm__init_4(this, p_commandListener, p_title, p_backgrou
         if (jexc ~= 0) then {
             return 0
         }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -113,7 +113,7 @@ procedure InGameOptionsForm__new_4(p_commandListener, p_title, p_backgrounBasicC
     return this
    return 0
 end
-procedure InGameOptionsForm__m_initCommands_1__pO(this, p_cmdListener)
+procedure InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener
     l_cmdListener := p_cmdListener
         jm_removeAllCommands_0(this)
@@ -128,7 +128,7 @@ procedure InGameOptionsForm__m_initCommands_1__pO(this, p_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }

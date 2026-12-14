@@ -49,8 +49,8 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0()
     return this
    return 0
 end
-procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex)
-   local l_allBinaryLayerManager, l_layerInterface, l_startIndex, l_collidableInterfaceCompositeInterface, l_collidableBase, l_layerManager, l_size, l_collidableInterfaceCompositeInterface2, l_collidableBase2, l_index, jfirst_N70569
+procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex)
+   local l_allBinaryLayerManager, l_layerInterface, l_startIndex, l_collidableInterfaceCompositeInterface, l_collidableBase, l_layerManager, l_size, l_collidableInterfaceCompositeInterface2, l_collidableBase2, l_index, jfirst_N70584
     l_allBinaryLayerManager := p_allBinaryLayerManager
     l_layerInterface := p_layerInterface
     l_startIndex := p_startIndex
@@ -59,7 +59,7 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_process
         if (jexc ~= 0) then {
             return 0
         }
-        if (jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface) ~= 0) then {
+        if (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface) ~= 0) then {
             l_layerManager := jm_getLayerManager_0(this)
             if (jexc ~= 0) then {
                 return 0
@@ -72,12 +72,12 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_process
             l_collidableBase2 := 0
             
                 l_index := ji((l_startIndex + 1))
-                jfirst_N70569 := 1
+                jfirst_N70584 := 1
                 repeat {
-                    if (jfirst_N70569 = 0) then {
+                    if (jfirst_N70584 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N70569 := 0
+                    jfirst_N70584 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -89,12 +89,12 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_process
                 if (jexc ~= 0) then {
                     break
                 }
-                if ((jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) ~= 0) & (jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) ~= 0)) then {
-                    jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+                if ((jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface) ~= 0) & (jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) ~= 0)) then {
+                    jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                     if (jexc ~= 0) then {
                         break
                     }
-                    jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                    jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
                     if (jexc ~= 0) then {
                         break
                     }
@@ -107,7 +107,7 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_process
     return 0
    return 0
 end
-procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this, p_layerInterface)
+procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface)
    local l_layerInterface
     l_layerInterface := p_layerInterface
         if (jm_implmentsCollidableInterface_0(l_layerInterface) ~= 0) then {

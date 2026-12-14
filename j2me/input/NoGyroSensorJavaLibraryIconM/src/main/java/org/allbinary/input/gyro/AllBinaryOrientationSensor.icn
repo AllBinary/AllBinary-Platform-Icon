@@ -47,7 +47,7 @@ procedure AllBinaryOrientationSensor__initFields(this)
     return 0
    return 0
 end
-procedure AllBinaryOrientationSensor__m_setListener_1__pO(this, p_completeMotionGestureInputEventListenerInterface)
+procedure AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(this, p_completeMotionGestureInputEventListenerInterface)
    local l_completeMotionGestureInputEventListenerInterface
     l_completeMotionGestureInputEventListenerInterface := p_completeMotionGestureInputEventListenerInterface
         AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)

@@ -48,7 +48,7 @@ procedure ImageArrayRotationAnimationCacheableInterfaceFactory__new_0()
     return this
    return 0
 end
-procedure ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO(this, p_key)
+procedure ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny(this, p_key)
    local l_key
     l_key := p_key
         return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0())

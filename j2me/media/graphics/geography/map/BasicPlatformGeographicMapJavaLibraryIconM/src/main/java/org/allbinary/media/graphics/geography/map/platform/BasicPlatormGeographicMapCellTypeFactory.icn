@@ -72,8 +72,8 @@ procedure BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTil
         l_idsWithTypeList := 0
         l_key := 0
         l_basicPlatormGeographicMapCellType := 0
-        while (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) ~= 0) do {
-            l_key := jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
+        while (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration) ~= 0) do {
+            l_key := jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)
             if (jexc ~= 0) then {
                 break
             }
@@ -142,7 +142,7 @@ procedure BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(this)
     return 0
    return 0
 end
-procedure BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType)
+procedure BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType)
    local l_cellType
     l_cellType := p_cellType
         if (jm_getType_0(l_cellType) = 0) then {

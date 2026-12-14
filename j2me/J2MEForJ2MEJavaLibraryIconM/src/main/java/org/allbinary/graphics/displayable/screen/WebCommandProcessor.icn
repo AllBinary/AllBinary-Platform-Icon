@@ -80,7 +80,7 @@ procedure WebCommandProcessor__s_getInstance_0()
     return 0
    return 0
 end
-procedure WebCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_command, p_canvas)
+procedure WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this, p_midletCommandListener, p_command, p_canvas)
    local l_midletCommandListener, l_command, l_canvas, l_e, l_commonStrings
     l_midletCommandListener := p_midletCommandListener
     l_command := p_command

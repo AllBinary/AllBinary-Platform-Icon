@@ -68,8 +68,8 @@ procedure DropLayerProcessor__s_getInstance_0()
     return 0
    return 0
 end
-procedure DropLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
-   local l_allBinaryLayerManager, l_list, l_size, l_layerInterface, l_dropLayerInterface, l_index, jfirst_N70131
+procedure DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
+   local l_allBinaryLayerManager, l_list, l_size, l_layerInterface, l_dropLayerInterface, l_index, jfirst_N70146
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_list := jm_getList_0(this)
         if (jexc ~= 0) then {
@@ -83,12 +83,12 @@ procedure DropLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
         l_dropLayerInterface := 0
         
             l_index := 0
-            jfirst_N70131 := 1
+            jfirst_N70146 := 1
             repeat {
-                if (jfirst_N70131 = 0) then {
+                if (jfirst_N70146 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70131 := 0
+                jfirst_N70146 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

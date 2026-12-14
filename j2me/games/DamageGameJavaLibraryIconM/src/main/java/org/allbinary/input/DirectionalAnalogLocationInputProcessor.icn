@@ -127,7 +127,7 @@ procedure DirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray)
     return this
    return 0
 end
-procedure DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInput)
+procedure DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this, p_allbinaryLayerManager, p_analogLocationInput)
    local l_allbinaryLayerManager, l_analogLocationInput, l_customGPoint, l_x, l_y, l_leftTrigger, l_rightTrigger, l_e, l_commonStrings
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_analogLocationInput := p_analogLocationInput

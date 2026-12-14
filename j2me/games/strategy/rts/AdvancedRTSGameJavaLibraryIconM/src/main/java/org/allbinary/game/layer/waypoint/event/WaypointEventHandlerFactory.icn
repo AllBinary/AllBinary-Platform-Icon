@@ -74,16 +74,16 @@ procedure WaypointEventHandlerFactory__s_getInstance_1__pO(p_groupInterface)
    return 0
 end
 procedure WaypointEventHandlerFactory__s_removeAll_0()
-   local l_index, jfirst_N67895
+   local l_index, jfirst_N69105
     WaypointEventHandlerFactory__clinit()
         
             l_index := ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1))
-            jfirst_N67895 := 1
+            jfirst_N69105 := 1
             repeat {
-                if (jfirst_N67895 = 0) then {
+                if (jfirst_N69105 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67895 := 0
+                jfirst_N69105 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

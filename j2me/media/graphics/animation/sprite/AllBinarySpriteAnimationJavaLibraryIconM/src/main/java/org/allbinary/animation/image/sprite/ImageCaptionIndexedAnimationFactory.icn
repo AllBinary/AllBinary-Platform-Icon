@@ -124,7 +124,7 @@ procedure ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this, p_insta
     return 0
    return 0
 end
-procedure ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+procedure ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
    local l_scaleProperties
     l_scaleProperties := p_scaleProperties
         ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)

@@ -114,7 +114,7 @@ procedure BasicPlatormGeographicMapCellType__new_1(p_types)
     return this
    return 0
 end
-procedure BasicPlatormGeographicMapCellType__m_isType_1__pO(this, p_type)
+procedure BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this, p_type)
    local l_type
     l_type := p_type
         return jm_hasType_1__hI(this, jm_getType_0(l_type))

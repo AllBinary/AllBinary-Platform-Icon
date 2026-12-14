@@ -53,7 +53,7 @@ procedure OpenGLThreadUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure OpenGLThreadUtil__m_set_1__pO(this, p_glSurfaceView)
+procedure OpenGLThreadUtil__m_set_1__pO__xAny(this, p_glSurfaceView)
    local l_glSurfaceView
     l_glSurfaceView := p_glSurfaceView
     return 0

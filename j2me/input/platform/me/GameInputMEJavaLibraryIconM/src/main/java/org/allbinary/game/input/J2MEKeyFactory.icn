@@ -99,7 +99,7 @@ procedure J2MEKeyFactory__m_init_0(this)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isSubmission_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isSubmission_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this))) then {
@@ -109,7 +109,7 @@ procedure J2MEKeyFactory__m_isSubmission_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isDelete_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isDelete_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this))) then {
@@ -119,14 +119,14 @@ procedure J2MEKeyFactory__m_isDelete_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isBackSpace_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         return 0
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isUp_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isUp_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this))) then {
@@ -136,7 +136,7 @@ procedure J2MEKeyFactory__m_isUp_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isDown_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isDown_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this))) then {
@@ -146,7 +146,7 @@ procedure J2MEKeyFactory__m_isDown_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isLeft_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isLeft_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this))) then {
@@ -156,7 +156,7 @@ procedure J2MEKeyFactory__m_isLeft_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isRight_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isRight_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this))) then {
@@ -166,7 +166,7 @@ procedure J2MEKeyFactory__m_isRight_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure J2MEKeyFactory__m_isEnter_1__pO(this, p_input)
+procedure J2MEKeyFactory__m_isEnter_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this))) then {

@@ -258,7 +258,7 @@ procedure ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_
     return 0
    return 0
 end
-procedure ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value)
+procedure ResourceUtil__m_addResource_2__pSO__xString_Integer(this, p_resource, p_value)
    local l_resource, l_value
     l_resource := p_resource
     l_value := p_value

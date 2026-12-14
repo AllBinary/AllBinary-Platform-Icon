@@ -70,7 +70,7 @@ procedure WeaponLayer__init_8(this, p_name, p_remoteInfo, p_multiPlayerType, p_m
         }
         WeaponLayer__initFields(this)
         WeaponLayer__uset_initAnimationInterface(this, l_animationInterface)
-        jm_setAnimationInterface_1__hO(this, l_animationInterface)
+        jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -91,10 +91,10 @@ procedure WeaponLayer__new_8(p_name, p_remoteInfo, p_multiPlayerType, p_movement
     return this
    return 0
 end
-procedure WeaponLayer__m_setCollidableInferface_1__pO(this, p_collidableInferface)
+procedure WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this, p_collidableInferface)
    local l_collidableInferface
     l_collidableInferface := p_collidableInferface
-        MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this, l_collidableInferface)
+        MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -116,14 +116,14 @@ procedure WeaponLayer__m_initXYZ_3__pIII(this, p_x, p_y, p_z)
     return 0
    return 0
 end
-procedure WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p_otherAngle, p_weaponProperties, p_scoreable)
+procedure WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this, p_sourceLayerInterface, p_angle, p_otherAngle, p_weaponProperties, p_scoreable)
    local l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable
     l_sourceLayerInterface := p_sourceLayerInterface
     l_angle := p_angle
     l_otherAngle := p_otherAngle
     l_weaponProperties := p_weaponProperties
     l_scoreable := p_scoreable
-        jm_setWeaponPropertiesP_1__hO(this, l_weaponProperties)
+        jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this, l_weaponProperties)
         if (jexc ~= 0) then {
             return 0
         }
@@ -135,11 +135,11 @@ procedure WeaponLayer__m_init_5__pOIIOO(this, p_sourceLayerInterface, p_angle, p
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+        jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
+        jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this), l_sourceLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -186,7 +186,7 @@ procedure WeaponLayer__m_setGroupInterfaces_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_processTick_1__pO(this, p_allBinaryLayerManager)
+procedure WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager, l_indexedAnimationInterface, l_currentFrame, l_collidableWeaponBehavior
     l_allBinaryLayerManager := p_allBinaryLayerManager
         if ((jm_isExhausted_0(this) ~= 0) & (jm_isDestroyed_0(this) = 0)) then {
@@ -319,7 +319,7 @@ procedure WeaponLayer__m_getInitDamage_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_setAnimationInterface_1__pO(this, p_animationInterface)
+procedure WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface)
    local l_animationInterface
     l_animationInterface := p_animationInterface
         WeaponLayer__uset_animationInterface(this, l_animationInterface)
@@ -336,7 +336,7 @@ procedure WeaponLayer__m_getInitAnimationInterfaceP_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_setInitAnimationInterfaceP_1__pO(this, p_initAnimationInterface)
+procedure WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this, p_initAnimationInterface)
    local l_initAnimationInterface
     l_initAnimationInterface := p_initAnimationInterface
         WeaponLayer__uset_initAnimationInterface(this, l_initAnimationInterface)
@@ -353,35 +353,35 @@ procedure WeaponLayer__m_getOwnerLayerInterface_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_setOwnerLayerInterface_1__pO(this, p_sourceLayerInterface)
+procedure WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface)
    local l_sourceLayerInterface
     l_sourceLayerInterface := p_sourceLayerInterface
         WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0
    return 0
 end
-procedure WeaponLayer__m_paint_1__pO(this, p_graphics)
+procedure WeaponLayer__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_viewPosition
     l_graphics := p_graphics
         l_viewPosition := jm_getViewPosition_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))))
+        jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))))
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure WeaponLayer__m_paintThreed_1__pO(this, p_graphics)
+procedure WeaponLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_viewPosition
     l_graphics := p_graphics
         l_viewPosition := jm_getViewPosition_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))))
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this))))
         if (jexc ~= 0) then {
             return 0
         }
@@ -393,7 +393,7 @@ procedure WeaponLayer__m_getMovement_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_setMovement_1__pO(this, p_movement)
+procedure WeaponLayer__m_setMovement_1__pO__xMovement(this, p_movement)
    local l_movement
     l_movement := p_movement
         WeaponLayer__uset_movement(this, l_movement)
@@ -416,7 +416,7 @@ procedure WeaponLayer__m_getMultiPlayerType_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_setWeaponPropertiesP_1__pO(this, p_weaponProperties)
+procedure WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this, p_weaponProperties)
    local l_weaponProperties
     l_weaponProperties := p_weaponProperties
         WeaponLayer__uset_weaponProperties(this, l_weaponProperties)
@@ -433,10 +433,10 @@ procedure WeaponLayer__m_implmentsTickableInterface_0(this)
     return 0
    return 0
 end
-procedure WeaponLayer__m_set_1__pO(this, p_gl)
+procedure WeaponLayer__m_set_1__pO__xGL(this, p_gl)
    local l_gl
     l_gl := p_gl
-        jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this), l_gl)
+        jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl)
         if (jexc ~= 0) then {
             return 0
         }

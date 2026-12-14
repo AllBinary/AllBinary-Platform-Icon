@@ -77,7 +77,7 @@ procedure TopViewGameLayerBehavior__m_gravity_0(this)
     return 0
    return 0
 end
-procedure TopViewGameLayerBehavior__m_land_1__pO(this, p_velocityProperties)
+procedure TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties(this, p_velocityProperties)
    local l_velocityProperties
     l_velocityProperties := p_velocityProperties
         jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0)
@@ -99,7 +99,7 @@ procedure TopViewGameLayerBehavior__m_landReset_0(this)
     return 0
    return 0
 end
-procedure TopViewGameLayerBehavior__m_up_4__pOOOI(this, p_velocityProperties, p_acceleration, p_jumpBehavior, p_accelerationMultiplier)
+procedure TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int(this, p_velocityProperties, p_acceleration, p_jumpBehavior, p_accelerationMultiplier)
    local l_velocityProperties, l_acceleration, l_jumpBehavior, l_accelerationMultiplier, l_acceleration2
     l_velocityProperties := p_velocityProperties
     l_acceleration := p_acceleration
@@ -134,7 +134,7 @@ procedure TopViewGameLayerBehavior__m_up_4__pOOOI(this, p_velocityProperties, p_
     return 0
    return 0
 end
-procedure TopViewGameLayerBehavior__m_inputFrames_1__pO(this, p_velocityProperties)
+procedure TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties(this, p_velocityProperties)
    local l_velocityProperties
     l_velocityProperties := p_velocityProperties
         if ((TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0) & (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)) then {

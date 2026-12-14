@@ -91,7 +91,7 @@ procedure SaveGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasi
         if (jexc ~= 0) then {
             return 0
         }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -109,7 +109,7 @@ procedure SaveGameForm__new_4(p_commandListener, p_title, p_backgrounBasicColor,
     return this
    return 0
 end
-procedure SaveGameForm__m_initCommands_1__pO(this, p_cmdListener)
+procedure SaveGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener, l_gameCommandsFactory
     l_cmdListener := p_cmdListener
         l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0()
@@ -128,7 +128,7 @@ procedure SaveGameForm__m_initCommands_1__pO(this, p_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }

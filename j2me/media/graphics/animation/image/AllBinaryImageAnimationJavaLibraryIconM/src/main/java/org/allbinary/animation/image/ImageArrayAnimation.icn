@@ -51,7 +51,7 @@ procedure ImageArrayAnimation__init_2(this, p_imageArray, p_animationBehavior)
             return 0
         }
         ImageArrayAnimation__initFields(this)
-        jm_setImageArray_1__hA(this, l_imageArray)
+        jm_setImageArray_1__hA__xImageA(this, l_imageArray)
         if (jexc ~= 0) then {
             return 0
         }
@@ -110,7 +110,7 @@ procedure ImageArrayAnimation__m_getSize_0(this)
     return 0
    return 0
 end
-procedure ImageArrayAnimation__m_setSequence_1__pA(this, p_sequence)
+procedure ImageArrayAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
    local l_sequence
     l_sequence := p_sequence
     return 0
@@ -133,7 +133,7 @@ procedure ImageArrayAnimation__m_getImageArray_0(this)
     return 0
    return 0
 end
-procedure ImageArrayAnimation__m_setImageArray_1__pA(this, p_imageArray)
+procedure ImageArrayAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray)
    local l_imageArray
     l_imageArray := p_imageArray
         ImageArrayAnimation__uset_imageArray(this, l_imageArray)
@@ -145,7 +145,7 @@ procedure ImageArrayAnimation__m_setImageArray_1__pA(this, p_imageArray)
     return 0
    return 0
 end
-procedure ImageArrayAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x

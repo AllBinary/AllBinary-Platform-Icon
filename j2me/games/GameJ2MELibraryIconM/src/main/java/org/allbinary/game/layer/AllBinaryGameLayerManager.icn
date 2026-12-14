@@ -125,7 +125,7 @@ procedure AllBinaryGameLayerManager__m_getBackgroundBasicColor_0(this)
     return 0
    return 0
 end
-procedure AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(this, p_backgroundBasicColor)
+procedure AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(this, p_backgroundBasicColor)
    local l_backgroundBasicColor
     l_backgroundBasicColor := p_backgroundBasicColor
         AllBinaryGameLayerManager__uset_backgroundBasicColor(this, l_backgroundBasicColor)
@@ -141,7 +141,7 @@ procedure AllBinaryGameLayerManager__m_getForegroundBasicColor_0(this)
     return 0
    return 0
 end
-procedure AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(this, p_foregroundBasicColor)
+procedure AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(this, p_foregroundBasicColor)
    local l_foregroundBasicColor
     l_foregroundBasicColor := p_foregroundBasicColor
         AllBinaryGameLayerManager__uset_foregroundBasicColor(this, l_foregroundBasicColor)
@@ -157,14 +157,14 @@ procedure AllBinaryGameLayerManager__m_getGameInfo_0(this)
     return 0
    return 0
 end
-procedure AllBinaryGameLayerManager__m_setGameInfo_1__pO(this, p_gameInfo)
+procedure AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(this, p_gameInfo)
    local l_gameInfo
     l_gameInfo := p_gameInfo
         AllBinaryGameLayerManager__uset_gameInfo(this, l_gameInfo)
     return 0
    return 0
 end
-procedure AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(this, p_list)
+procedure AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_layerProcessorInterfaceArray, l_size, l_index, jfirst_N71323
     l_list := p_list
         l_layerProcessorInterfaceArray := jr_newArray(jm_size_0(l_list))
@@ -191,14 +191,14 @@ procedure AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(this, p_list)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray)
+        jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this, l_layerProcessorInterfaceArray)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(this, p_playerGameInputCompositeInterface)
+procedure AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(this, p_playerGameInputCompositeInterface)
    local l_playerGameInputCompositeInterface
     l_playerGameInputCompositeInterface := p_playerGameInputCompositeInterface
         AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface)

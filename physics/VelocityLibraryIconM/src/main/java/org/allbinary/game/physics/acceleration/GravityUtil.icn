@@ -76,7 +76,7 @@ procedure GravityUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure GravityUtil__m_process_2__pOI(this, p_velocityProperties, p_customGravity)
+procedure GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this, p_velocityProperties, p_customGravity)
    local l_velocityProperties, l_customGravity
     l_velocityProperties := p_velocityProperties
     l_customGravity := p_customGravity

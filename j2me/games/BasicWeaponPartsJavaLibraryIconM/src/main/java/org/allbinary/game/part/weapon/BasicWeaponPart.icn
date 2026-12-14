@@ -83,11 +83,11 @@ procedure BasicWeaponPart__init_5(this, p_animationInterface, p_sourceLayerInter
         return 0
     }
     BasicWeaponPart__initFields(this)
-        jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+        jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setAnimationInterface_1__hO(this, l_animationInterface)
+        jm_setAnimationInterface_1__hO__xAnimation(this, l_animationInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -105,17 +105,17 @@ procedure BasicWeaponPart__new_5(p_animationInterface, p_sourceLayerInterface, p
     return this
    return 0
 end
-procedure BasicWeaponPart__m_init_4__pOOOO(this, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship)
+procedure BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship)
    local l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship
     l_sourceLayerInterface := p_sourceLayerInterface
     l_weaponProperties := p_weaponProperties
     l_scoreableInterface := p_scoreableInterface
     l_relativeRelationship := p_relativeRelationship
-        jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+        jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this, l_sourceLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setWeaponProperties_1__hO(this, l_weaponProperties)
+        jm_setWeaponProperties_1__hO__xWeaponProperties(this, l_weaponProperties)
         if (jexc ~= 0) then {
             return 0
         }
@@ -124,7 +124,7 @@ procedure BasicWeaponPart__m_init_4__pOOOO(this, p_sourceLayerInterface, p_weapo
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_process_3__pOII(this, p_allbinaryLayerManager, p_angle, p_otherAngle)
+procedure BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this, p_allbinaryLayerManager, p_angle, p_otherAngle)
    local l_allbinaryLayerManager, l_angle, l_otherAngle
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_angle := p_angle
@@ -136,7 +136,7 @@ procedure BasicWeaponPart__m_process_3__pOII(this, p_allbinaryLayerManager, p_an
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
+procedure BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
    local l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_angle := p_angle
@@ -155,7 +155,7 @@ procedure BasicWeaponPart__m_getOwnerLayerInterface_0(this)
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this, p_ownerLayerInterface)
+procedure BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_ownerLayerInterface)
    local l_ownerLayerInterface
     l_ownerLayerInterface := p_ownerLayerInterface
         BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface)
@@ -167,14 +167,14 @@ procedure BasicWeaponPart__m_getAnimationInterface_0(this)
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_setAnimationInterface_1__pO(this, p_animationInterface)
+procedure BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface)
    local l_animationInterface
     l_animationInterface := p_animationInterface
         BasicWeaponPart__uset_animationInterface(this, l_animationInterface)
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_paint_1__pO(this, p_graphics)
+procedure BasicWeaponPart__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_viewPosition, l_viewX, l_viewY
     l_graphics := p_graphics
         l_viewPosition := jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this))
@@ -189,14 +189,14 @@ procedure BasicWeaponPart__m_paint_1__pO(this, p_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_paintThreed_1__pO(this, p_graphics)
+procedure BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0
@@ -207,7 +207,7 @@ procedure BasicWeaponPart__m_getWeaponProperties_0(this)
     return 0
    return 0
 end
-procedure BasicWeaponPart__m_setWeaponProperties_1__pO(this, p_weaponProperties)
+procedure BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this, p_weaponProperties)
    local l_weaponProperties
     l_weaponProperties := p_weaponProperties
         BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties)

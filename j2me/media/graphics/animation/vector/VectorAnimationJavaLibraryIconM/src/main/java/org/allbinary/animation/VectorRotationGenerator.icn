@@ -81,14 +81,14 @@ procedure VectorRotationGenerator__new_0()
     return this
    return 0
 end
-procedure VectorRotationGenerator__m_getInstance_1__pO(this, p_vectorRotationInfo)
+procedure VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this, p_vectorRotationInfo)
    local l_vectorRotationInfo
     l_vectorRotationInfo := p_vectorRotationInfo
         return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
     return 0
    return 0
 end
-procedure VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_height, p_points, p_frames)
+procedure VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this, p_width, p_height, p_points, p_frames)
    local l_width, l_height, l_points, l_frames, l_totalAngle, l_angleIncrement, l_pointsBasicArrayList, l_pointBasicArrayList, l_pointFactory, l_size, l_index, jfirst_N69311, l_newPoints, l_e, l_commonStrings
     l_width := p_width
     l_height := p_height
@@ -140,7 +140,7 @@ procedure VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p
             if (jexc ~= 0) then {
                 break
             }
-            l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
+            l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
             if (jexc ~= 0) then {
                 break
             }
@@ -166,7 +166,7 @@ procedure VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p
     return 0
    return 0
 end
-procedure VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this, p_width, p_height, p_pointBasicArrayList, p_angle)
+procedure VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this, p_width, p_height, p_pointBasicArrayList, p_angle)
    local l_width, l_height, l_pointBasicArrayList, l_angle, l_graphicsPipe
     l_width := p_width
     l_height := p_height
@@ -184,7 +184,7 @@ procedure VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this, p_width, p_he
         if (jexc ~= 0) then {
             return 0
         }
-        jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
+        jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle)
         if (jexc ~= 0) then {
             return 0
         }

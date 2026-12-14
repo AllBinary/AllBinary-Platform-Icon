@@ -53,7 +53,7 @@ procedure TouchButtonsListBuilder__new_0()
     return this
    return 0
 end
-procedure TouchButtonsListBuilder__m_addList_1__pO(this, p_list)
+procedure TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_size, l_baseTouchInput, l_index, jfirst_N66811
     l_list := p_list
         l_size := jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this))
@@ -87,10 +87,10 @@ procedure TouchButtonsListBuilder__m_addList_1__pO(this, p_list)
     return 0
    return 0
 end
-procedure TouchButtonsListBuilder__m_add_1__pO(this, p_baseTouchInput)
+procedure TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(this, p_baseTouchInput)
    local l_baseTouchInput
     l_baseTouchInput := p_baseTouchInput
-        jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
+        jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
         if (jexc ~= 0) then {
             return 0
         }

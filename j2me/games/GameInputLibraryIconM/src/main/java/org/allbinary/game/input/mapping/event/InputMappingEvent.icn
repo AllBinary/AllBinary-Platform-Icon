@@ -56,7 +56,7 @@ procedure InputMappingEvent__new_1(p_anyType)
     return this
    return 0
 end
-procedure InputMappingEvent__m_setInputToGameKeyMapping_1__pO(this, p_inputToGameKeyMapping)
+procedure InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
    local l_inputToGameKeyMapping
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
         InputMappingEvent__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping)

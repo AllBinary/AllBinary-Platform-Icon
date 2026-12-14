@@ -75,7 +75,7 @@ procedure BasicGameResources__new_0()
     return this
    return 0
 end
-procedure BasicGameResources__m_init_2__pSA(this, p_ROOT, p_SIZE)
+procedure BasicGameResources__m_init_2__pSA__xString_StringA(this, p_ROOT, p_SIZE)
    local l_ROOT, l_SIZE, l_scale, l_e, l_commonStrings
     l_ROOT := p_ROOT
     l_SIZE := p_SIZE

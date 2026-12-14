@@ -53,7 +53,7 @@ procedure PGUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(this, p_x0, p_y0, p_x1, p_y1, p_x2, p_y2, p_x3, p_y3, p_outX, p_outY, p_count, p_maxPoints)
+procedure PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(this, p_x0, p_y0, p_x1, p_y1, p_x2, p_y2, p_x3, p_y3, p_outX, p_outY, p_count, p_maxPoints)
    local l_x0, l_y0, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints, l_fixedPoint, l_steps, l_i, jfirst_N65848, l_t, l_mt, l_mt3, l_mt2t3, l_mtt23, l_t3, l_x, l_y
     l_x0 := p_x0
     l_y0 := p_y0

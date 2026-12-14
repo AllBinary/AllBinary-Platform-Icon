@@ -84,7 +84,7 @@ procedure OwnershipPaintable__new_0()
     return this
    return 0
 end
-procedure OwnershipPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+procedure OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -106,7 +106,7 @@ procedure OwnershipPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure OwnershipPaintable__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
         OwnershipPaintable__uset_basicColor(this, l_basicColor)
@@ -122,10 +122,10 @@ procedure OwnershipPaintable__m_getBasicColorP_0(this)
     return 0
    return 0
 end
-procedure OwnershipPaintable__m_paint_1__pO(this, p_graphics)
+procedure OwnershipPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_halfWidth, l_height
     l_graphics := p_graphics
-        jm_process_1__hO(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }

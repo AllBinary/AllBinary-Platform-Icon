@@ -105,7 +105,7 @@ procedure RaceTrackData__new_7(p_id, p_cellWidth, p_cellHeight, p_miniCellWidth,
     return this
    return 0
 end
-procedure RaceTrackData__m_setMapArray_1__pA(this, p_mapArray)
+procedure RaceTrackData__m_setMapArray_1__pA__xintAA(this, p_mapArray)
    local l_mapArray
     l_mapArray := p_mapArray
         RaceTrackData__uset_mapArray(this, l_mapArray)
@@ -117,7 +117,7 @@ procedure RaceTrackData__m_getMapArray_0(this)
     return 0
    return 0
 end
-procedure RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA(this, p_cellTypeIdToGeographicMapCellTypeArray)
+procedure RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA(this, p_cellTypeIdToGeographicMapCellTypeArray)
    local l_cellTypeIdToGeographicMapCellTypeArray
     l_cellTypeIdToGeographicMapCellTypeArray := p_cellTypeIdToGeographicMapCellTypeArray
         RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this, l_cellTypeIdToGeographicMapCellTypeArray)
@@ -158,7 +158,7 @@ procedure RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0(this)
     return 0
    return 0
 end
-procedure RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(this, p_overPassGeographicMapCellPositionArray)
+procedure RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA(this, p_overPassGeographicMapCellPositionArray)
    local l_overPassGeographicMapCellPositionArray
     l_overPassGeographicMapCellPositionArray := p_overPassGeographicMapCellPositionArray
         RaceTrackData__uset_overPassGeographicMapCellPositionArray(this, l_overPassGeographicMapCellPositionArray)
@@ -170,7 +170,7 @@ procedure RaceTrackData__m_getTileSetImage_0(this)
     return 0
    return 0
 end
-procedure RaceTrackData__m_setTileSetImage_1__pO(this, p_tileSetImage)
+procedure RaceTrackData__m_setTileSetImage_1__pO__xImage(this, p_tileSetImage)
    local l_tileSetImage
     l_tileSetImage := p_tileSetImage
         RaceTrackData__uset_tileSetImage(this, l_tileSetImage)
@@ -182,7 +182,7 @@ procedure RaceTrackData__m_getMiniTileSetImage_0(this)
     return 0
    return 0
 end
-procedure RaceTrackData__m_setMiniTileSetImage_1__pO(this, p_miniTileSetImage)
+procedure RaceTrackData__m_setMiniTileSetImage_1__pO__xImage(this, p_miniTileSetImage)
    local l_miniTileSetImage
     l_miniTileSetImage := p_miniTileSetImage
         RaceTrackData__uset_miniTileSetImage(this, l_miniTileSetImage)
@@ -213,7 +213,7 @@ procedure RaceTrackData__m_setMiniCellHeight_1__pI(this, p_miniCellHeight)
     return 0
    return 0
 end
-procedure RaceTrackData__m_setId_1__pO(this, p_id)
+procedure RaceTrackData__m_setId_1__pO__xInteger(this, p_id)
    local l_id
     l_id := p_id
         RaceTrackData__uset_id(this, l_id)

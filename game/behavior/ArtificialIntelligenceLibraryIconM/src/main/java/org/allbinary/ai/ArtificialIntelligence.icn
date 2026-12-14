@@ -81,7 +81,7 @@ procedure ArtificialIntelligence__new_0()
     return this
    return 0
 end
-procedure ArtificialIntelligence__m_processAI_1__pO(this, p_layerManager)
+procedure ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(this, p_layerManager)
    local l_layerManager
     l_layerManager := p_layerManager
     return 0

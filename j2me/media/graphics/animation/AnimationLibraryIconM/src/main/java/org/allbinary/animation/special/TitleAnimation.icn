@@ -136,7 +136,7 @@ procedure TitleAnimation__m_isComplete_0(this)
     return 0
    return 0
 end
-procedure TitleAnimation__m_setSequence_1__pA(this, p_sequence)
+procedure TitleAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
    local l_sequence
     l_sequence := p_sequence
     return 0
@@ -231,7 +231,7 @@ procedure TitleAnimation__m_previousFrame_0(this)
     return 0
    return 0
 end
-procedure TitleAnimation__m_paintFrameXY_4__pOIII(this, p_graphics, p_frame, p_x, p_y)
+procedure TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_frame, p_x, p_y)
    local l_graphics, l_frame, l_x, l_y
     l_graphics := p_graphics
     l_frame := p_frame
@@ -241,14 +241,14 @@ procedure TitleAnimation__m_paintFrameXY_4__pOIII(this, p_graphics, p_frame, p_x
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay)
+procedure TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_ax, p_ay)
    local l_graphics, l_ax, l_ay, l_x, l_deltaX, l_deltaY, l_index, jfirst_N72338
     l_graphics := p_graphics
     l_ax := p_ax
@@ -287,7 +287,7 @@ procedure TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay)
                     break
                 }
             }
-            jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
             if (jexc ~= 0) then {
                 break
             }

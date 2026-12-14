@@ -68,13 +68,13 @@ procedure LogUtil__new_0()
     return this
    return 0
 end
-procedure LogUtil__m_putP_1__pO(this, p_log)
+procedure LogUtil__m_putP_1__pO__xLog(this, p_log)
    local l_log
     l_log := p_log
     return 0
    return 0
 end
-procedure LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName)
+procedure LogUtil__m_putF_3__pSOS__xString_Any_String(this, p_specialMessage, p_anyType, p_functionName)
    local l_specialMessage, l_anyType, l_functionName
     l_specialMessage := p_specialMessage
     l_anyType := p_anyType
@@ -90,7 +90,7 @@ procedure LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functi
     return 0
    return 0
 end
-procedure LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception)
+procedure LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this, p_specialMessage, p_anyType, p_functionName, p_exception)
    local l_specialMessage, l_anyType, l_functionName, l_exception
     l_specialMessage := p_specialMessage
     l_anyType := p_anyType

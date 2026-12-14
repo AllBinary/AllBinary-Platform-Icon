@@ -68,7 +68,7 @@ procedure LapWidget__new_3(p_location, p_direction, p_basicColor)
     return this
    return 0
 end
-procedure LapWidget__m_update_1__pO(this, p_lapInfo)
+procedure LapWidget__m_update_1__pO__xLapInfo(this, p_lapInfo)
    local l_lapInfo, l_stringBuffer
     l_lapInfo := p_lapInfo
         l_stringBuffer := StringMaker__new_0()
@@ -102,10 +102,10 @@ procedure LapWidget__m_update_1__pO(this, p_lapInfo)
     return 0
    return 0
 end
-procedure LapWidget__m_paint_1__pO(this, p_graphics)
+procedure LapWidget__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
+        BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
         if (jexc ~= 0) then {
             return 0
         }

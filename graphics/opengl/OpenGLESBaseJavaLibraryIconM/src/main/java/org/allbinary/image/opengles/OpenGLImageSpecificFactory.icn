@@ -76,7 +76,7 @@ procedure OpenGLImageSpecificFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this, p_imageFactory)
+procedure OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(this, p_imageFactory)
    local l_imageFactory
     l_imageFactory := p_imageFactory
         OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory)

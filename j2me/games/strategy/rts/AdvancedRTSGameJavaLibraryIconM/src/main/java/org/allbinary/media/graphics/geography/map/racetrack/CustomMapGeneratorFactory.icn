@@ -48,7 +48,7 @@ procedure CustomMapGeneratorFactory__new_0()
     return this
    return 0
 end
-procedure CustomMapGeneratorFactory__m_create_1__pO(this, p_raceTrackGeographicMap)
+procedure CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap(this, p_raceTrackGeographicMap)
    local l_raceTrackGeographicMap
     l_raceTrackGeographicMap := p_raceTrackGeographicMap
         return CustomMapGenerator__new_1(l_raceTrackGeographicMap)

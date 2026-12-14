@@ -49,20 +49,20 @@ procedure ArtificialIntelligenceLayerProcessor__new_0()
     return this
    return 0
 end
-procedure ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_index)
+procedure ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_index)
    local l_allBinaryLayerManager, l_layerInterface, l_index, l_artificialIntelligenceCompositeInterface
     l_allBinaryLayerManager := p_allBinaryLayerManager
     l_layerInterface := p_layerInterface
     l_index := p_index
         l_artificialIntelligenceCompositeInterface := l_layerInterface
-        jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO(this, p_layerInterface)
+procedure ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface)
    local l_layerInterface
     l_layerInterface := p_layerInterface
         if (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface) ~= 0) then {

@@ -45,11 +45,11 @@ procedure VectorBaseRotationAnimation__init_4(this, p_angleInfo, p_currentPoints
             return 0
         }
         VectorBaseRotationAnimation__initFields(this)
-        jm_setPoints_1__hA(this, l_currentPoints)
+        jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
@@ -108,7 +108,7 @@ procedure VectorBaseRotationAnimation__m_getSize_0(this)
     return 0
    return 0
 end
-procedure VectorBaseRotationAnimation__m_setSequence_1__pA(this, p_sequence)
+procedure VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
    local l_sequence
     l_sequence := p_sequence
     return 0
@@ -119,7 +119,7 @@ procedure VectorBaseRotationAnimation__m_getSequence_0(this)
     return 0
    return 0
 end
-procedure VectorBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y, l_nextPointX, l_nextPointY, l_nextPoint, l_point, l_currentPointsFrame, l_size, l_index, l_e
     l_graphics := p_graphics
     l_x := p_x
@@ -191,7 +191,7 @@ procedure VectorBaseRotationAnimation__m_getPoints_1__pI(this, p_frame)
     return 0
    return 0
 end
-procedure VectorBaseRotationAnimation__m_setPoints_1__pA(this, p_currentPoints)
+procedure VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this, p_currentPoints)
    local l_currentPoints
     l_currentPoints := p_currentPoints
         VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints)
@@ -207,10 +207,10 @@ procedure VectorBaseRotationAnimation__m_getBasicColorP_0(this)
     return 0
    return 0
 end
-procedure VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
-        RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+        RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }

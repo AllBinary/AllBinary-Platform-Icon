@@ -65,7 +65,7 @@ procedure SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1
     return 0
    return 0
 end
-procedure SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray)
+procedure SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this, p_animationInterfaceArray)
    local l_animationInterfaceArray
     l_animationInterfaceArray := p_animationInterfaceArray
         return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))

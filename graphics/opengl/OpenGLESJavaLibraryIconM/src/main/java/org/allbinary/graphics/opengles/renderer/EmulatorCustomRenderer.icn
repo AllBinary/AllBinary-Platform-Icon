@@ -61,7 +61,7 @@ procedure EmulatorCustomRenderer__new_0()
     return this
    return 0
 end
-procedure EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this, p_gl, p_eglConfig)
+procedure EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this, p_gl, p_eglConfig)
    local l_gl, l_eglConfig, l_initEmulatorFactory, l_WAIT_FOR_EMULATOR, l_e
     l_gl := p_gl
     l_eglConfig := p_eglConfig

@@ -48,7 +48,7 @@ procedure HorizontalRotationManeuverAIFactory__new_0()
     return this
    return 0
 end
-procedure HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
+procedure HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
    local l_hashtable, l_ownerLayerInterface, l_gameInput
     l_hashtable := p_hashtable
     l_ownerLayerInterface := p_ownerLayerInterface

@@ -46,7 +46,7 @@ procedure RectangleAdjustedAnimation__init_5(this, p_width, p_height, p_offsetX,
         RectangleAdjustedAnimation__uset_height(this, l_height)
         RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX)
         RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
@@ -68,7 +68,7 @@ procedure RectangleAdjustedAnimation__m_nextFrame_0(this)
     return 0
    return 0
 end
-procedure RectangleAdjustedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure RectangleAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x
@@ -117,10 +117,10 @@ procedure RectangleAdjustedAnimation__m_getBasicColorP_0(this)
     return 0
    return 0
 end
-procedure RectangleAdjustedAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure RectangleAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
-        Animation__m_setBasicColorP_1__hO(this, l_basicColor)
+        Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }

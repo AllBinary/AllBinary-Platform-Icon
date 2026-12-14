@@ -46,7 +46,7 @@ procedure DestroyedEvent__init_1(this, p_combatGameCanvas)
             return 0
         }
         DestroyedEvent__initFields(this)
-        jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas)
+        jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas)
         if (jexc ~= 0) then {
             return 0
         }
@@ -74,14 +74,14 @@ procedure DestroyedEvent__m_getLayerInterface_0(this)
     return 0
    return 0
 end
-procedure DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this, p_allBinaryGameCanvas)
+procedure DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
    local l_allBinaryGameCanvas
     l_allBinaryGameCanvas := p_allBinaryGameCanvas
         DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
     return 0
    return 0
 end
-procedure DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this, p_allBinaryLayerInterface)
+procedure DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this, p_allBinaryLayerInterface)
    local l_allBinaryLayerInterface
     l_allBinaryLayerInterface := p_allBinaryLayerInterface
         DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)

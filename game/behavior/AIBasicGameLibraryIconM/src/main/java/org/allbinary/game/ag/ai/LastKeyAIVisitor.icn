@@ -58,7 +58,7 @@ procedure LastKeyAIVisitor__new_0()
     return this
    return 0
 end
-procedure LastKeyAIVisitor__m_visit_1__pO(this, p_anyType)
+procedure LastKeyAIVisitor__m_visit_1__pO__xAny(this, p_anyType)
    local l_anyType, l_basicAI, l_key, l_e, l_commonStrings
     l_anyType := p_anyType
         repeat {

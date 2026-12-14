@@ -68,7 +68,7 @@ procedure PopupMenuInputProcessor__new_4(p_gameKeyEventList, p_playerInputId, p_
     return this
    return 0
 end
-procedure PopupMenuInputProcessor__m_init_1__pO(this, p_rectangle)
+procedure PopupMenuInputProcessor__m_init_1__pO__xRectangle(this, p_rectangle)
    local l_rectangle
     l_rectangle := p_rectangle
         PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
@@ -94,7 +94,7 @@ procedure PopupMenuInputProcessor__m_processInput_1__pI(this, p_key)
    return 0
 end
 procedure PopupMenuInputProcessor__m_processInputList_0(this)
-   local l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N82819, l_e
+   local l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N82909, l_e
         repeat {
             l_motionInputsIndex := jm_processMotionInputs_0(this)
             if (jexc ~= 0) then {
@@ -112,12 +112,12 @@ procedure PopupMenuInputProcessor__m_processInputList_0(this)
             l_gameKeyEvent := 0
             
                 l_index := 0
-                jfirst_N82819 := 1
+                jfirst_N82909 := 1
                 repeat {
-                    if (jfirst_N82819 = 0) then {
+                    if (jfirst_N82909 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N82819 := 0
+                    jfirst_N82909 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -175,7 +175,7 @@ procedure PopupMenuInputProcessor__m_processMotionInputs_0(this)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -188,7 +188,7 @@ procedure PopupMenuInputProcessor__m_processMotionInputs_0(this)
     return 0
    return 0
 end
-procedure PopupMenuInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent)
+procedure PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
    local l_motionGestureEvent, l_touchMotionGestureFactory, l_motionGestureInput, l_point, l_rectPoint, l_gameCanvas
     l_motionGestureEvent := p_motionGestureEvent
         if (l_motionGestureEvent = 0) then {

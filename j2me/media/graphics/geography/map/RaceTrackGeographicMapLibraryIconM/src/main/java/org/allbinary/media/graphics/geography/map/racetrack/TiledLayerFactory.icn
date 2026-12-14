@@ -48,7 +48,7 @@ procedure TiledLayerFactory__new_0()
     return this
    return 0
 end
-procedure TiledLayerFactory__m_getInstance_1__pO(this, p_raceTrackData)
+procedure TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(this, p_raceTrackData)
    local l_raceTrackData, l_mapArray
     l_raceTrackData := p_raceTrackData
         l_mapArray := jm_getMapArray_0(l_raceTrackData)
@@ -59,7 +59,7 @@ procedure TiledLayerFactory__m_getInstance_1__pO(this, p_raceTrackData)
     return 0
    return 0
 end
-procedure TiledLayerFactory__m_getMiniInstance_1__pO(this, p_raceTrackData)
+procedure TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this, p_raceTrackData)
    local l_raceTrackData, l_mapArray
     l_raceTrackData := p_raceTrackData
         l_mapArray := jm_getMapArray_0(l_raceTrackData)

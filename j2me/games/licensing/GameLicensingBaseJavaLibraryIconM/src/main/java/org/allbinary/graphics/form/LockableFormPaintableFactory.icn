@@ -53,7 +53,7 @@ procedure LockableFormPaintableFactory__new_1(p_lockedIndex)
     return this
    return 0
 end
-procedure LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this, p_paintableForm)
+procedure LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this, p_paintableForm)
    local l_paintableForm
     l_paintableForm := p_paintableForm
         return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this))

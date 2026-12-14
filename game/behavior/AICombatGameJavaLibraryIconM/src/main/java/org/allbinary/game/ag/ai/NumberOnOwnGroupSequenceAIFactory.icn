@@ -53,8 +53,8 @@ procedure NumberOnOwnGroupSequenceAIFactory__new_0()
     return this
    return 0
 end
-procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
-   local l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71220, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N71984
+procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
+   local l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71278, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N72042
     l_hashtable := p_hashtable
     l_artificialIntelligenceInterface := p_artificialIntelligenceInterface
     l_ownerLayerInterface := p_ownerLayerInterface
@@ -69,23 +69,23 @@ procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hash
         }
         
             l_index := 0
-            jfirst_N71220 := 1
+            jfirst_N71278 := 1
             repeat {
-                if (jfirst_N71220 = 0) then {
+                if (jfirst_N71278 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71220 := 0
+                jfirst_N71278 := 0
                 if (not (l_index < jr_alen(l_integerArray))) then {
                     break
                 }
-            l_integerCanBeNull := jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+            l_integerCanBeNull := jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
             if (jexc ~= 0) then {
                 break
             }
             if (l_integerCanBeNull = 0) then {
                 break
             }
-            jm_add_1__hO(l_list, l_integerCanBeNull)
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             if (jexc ~= 0) then {
                 break
             }
@@ -143,12 +143,12 @@ procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hash
         }
         
             l_index := 0
-            jfirst_N71984 := 1
+            jfirst_N72042 := 1
             repeat {
-                if (jfirst_N71984 = 0) then {
+                if (jfirst_N72042 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71984 := 0
+                jfirst_N72042 := 0
                 if (not (l_index < jr_alen(l_numberOnSameTeam))) then {
                     break
                 }

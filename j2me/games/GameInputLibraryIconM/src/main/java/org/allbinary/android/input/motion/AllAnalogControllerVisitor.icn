@@ -48,7 +48,7 @@ procedure AllAnalogControllerVisitor__new_0()
     return this
    return 0
 end
-procedure AllAnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
+procedure AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
    local l_allbinaryLayerManager, l_analogLocationInputProcessor, l_analogLocationInputList, l_analogLocationInput, l_index, jfirst_N68345
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_analogLocationInputProcessor := p_analogLocationInputProcessor
@@ -72,7 +72,7 @@ procedure AllAnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerMan
             if (jexc ~= 0) then {
                 break
             }
-            jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+            jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
             if (jexc ~= 0) then {
                 break
             }

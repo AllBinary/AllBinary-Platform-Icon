@@ -187,7 +187,7 @@ procedure GameKeyMappingFactory__m_getGameKey_1__pI(this, p_key)
     return 0
    return 0
 end
-procedure GameKeyMappingFactory__m_setGameKey_1__pO(this, p_gameKey)
+procedure GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(this, p_gameKey)
    local l_gameKey
     l_gameKey := p_gameKey
         jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey)

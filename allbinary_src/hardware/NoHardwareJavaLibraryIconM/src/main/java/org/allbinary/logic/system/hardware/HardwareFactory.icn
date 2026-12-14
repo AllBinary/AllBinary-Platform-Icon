@@ -73,7 +73,7 @@ procedure HardwareFactory__new_0()
     return this
    return 0
 end
-procedure HardwareFactory__m_getInstance_1__pO(this, p_os)
+procedure HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this, p_os)
    local l_os, l_e
     l_os := p_os
         repeat {

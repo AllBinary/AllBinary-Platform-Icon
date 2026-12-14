@@ -60,7 +60,7 @@ procedure MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(th
     return 0
    return 0
 end
-procedure MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this, p_list)
+procedure MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this, p_list)
    local l_list
     l_list := p_list
         MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list)
@@ -72,14 +72,14 @@ procedure MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(th
     return 0
    return 0
 end
-procedure MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this, p_commandAction)
+procedure MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this, p_commandAction)
    local l_commandAction
     l_commandAction := p_commandAction
         MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction)
     return 0
    return 0
 end
-procedure MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this, p_aList)
+procedure MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this, p_aList)
    local l_aList, l_size, l_i, jfirst_N67100
     l_aList := p_aList
         l_size := jm_size_0(l_aList)

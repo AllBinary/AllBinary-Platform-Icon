@@ -67,7 +67,7 @@ procedure NullOutputStream__m_write_1__pI(this, p_b)
     return 0
    return 0
 end
-procedure NullOutputStream__m_write_3__pAII(this, p_b, p_off, p_len)
+procedure NullOutputStream__m_write_3__pAII__xbyteA_int_int(this, p_b, p_off, p_len)
    local l_b, l_off, l_len
     l_b := p_b
     l_off := p_off

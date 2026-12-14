@@ -97,14 +97,14 @@ procedure ImageCopyUtil__new_0()
     return this
    return 0
 end
-procedure ImageCopyUtil__m_createImageForRotation_1__pO(this, p_originalImage)
+procedure ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this, p_originalImage)
    local l_originalImage
     l_originalImage := p_originalImage
-        return jm_createImage_1__hO(this, l_originalImage)
+        return jm_createImage_1__hO__xImage(this, l_originalImage)
     return 0
    return 0
 end
-procedure ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
+procedure ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage)
    local l_originalImage, l_image
     l_originalImage := p_originalImage
         if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) = 0) then {
@@ -119,7 +119,7 @@ procedure ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
             return 0
         }
         if (jm_isMutable_0(l_image) ~= 0) then {
-            jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+            jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -133,7 +133,7 @@ procedure ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
     return 0
    return 0
 end
-procedure ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasScale, p_resize)
+procedure ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_originalImage, p_canvasScale, p_resize)
    local l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_halfWidthDelta, l_halfHeightDelta, l_graphics
     l_originalImage := p_originalImage
     l_canvasScale := p_canvasScale
@@ -178,7 +178,7 @@ procedure ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_can
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
+            jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this))
             if (jexc ~= 0) then {
                 return 0
             }

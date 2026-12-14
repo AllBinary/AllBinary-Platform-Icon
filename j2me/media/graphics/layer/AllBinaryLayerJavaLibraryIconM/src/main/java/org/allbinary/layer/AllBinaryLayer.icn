@@ -179,23 +179,23 @@ procedure AllBinaryLayer__m_isVisible_0(this)
     return 0
    return 0
 end
-procedure AllBinaryLayer__m_paint_1__pO(this, p_graphics)
+procedure AllBinaryLayer__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        Layer__m_paint_1__hO(this, l_graphics)
+        Layer__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure AllBinaryLayer__m_onChangeEvent_1__pO(this, p_layerManagerEvent)
+procedure AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this, p_layerManagerEvent)
    local l_layerManagerEvent
     l_layerManagerEvent := p_layerManagerEvent
     return 0
    return 0
 end
-procedure AllBinaryLayer__m_paintThreed_1__pO(this, p_graphics)
+procedure AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0
@@ -255,7 +255,7 @@ procedure AllBinaryLayer__m_getViewPosition_0(this)
     return 0
    return 0
 end
-procedure AllBinaryLayer__m_setViewPosition_1__pO(this, p_viewPosition)
+procedure AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this, p_viewPosition)
    local l_viewPosition
     l_viewPosition := p_viewPosition
         AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
@@ -302,7 +302,7 @@ procedure AllBinaryLayer__m_getMultiPlayerType_0(this)
     return 0
    return 0
 end
-procedure AllBinaryLayer__m_toStringAppend_1__pO(this, p_stringBuffer)
+procedure AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer)
    local l_stringBuffer, l_commonSeps, l_positionStrings, l_commonLabels
     l_stringBuffer := p_stringBuffer
         l_commonSeps := CommonSeps__s_getInstance_0()
@@ -402,7 +402,7 @@ procedure AllBinaryLayer__m_toString_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if (jexc ~= 0) then {
             return 0
         }

@@ -68,7 +68,7 @@ procedure SWTRunnableProcessor__new_0()
     return this
    return 0
 end
-procedure SWTRunnableProcessor__m_process_1__pO(this, p_display)
+procedure SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this, p_display)
    local l_display
     l_display := p_display
         jm_run_0(SWTRunnableProcessor__uget_runnable(this))

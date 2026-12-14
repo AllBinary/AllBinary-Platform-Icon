@@ -54,7 +54,7 @@ procedure TextItemNumberVisitor__new_0()
     return this
    return 0
 end
-procedure TextItemNumberVisitor__m_visit_1__pO(this, p_anyType)
+procedure TextItemNumberVisitor__m_visit_1__pO__xAny(this, p_anyType)
    local l_anyType, l_value, l_stringValidationUtil, l_e, l_commonStrings
     l_anyType := p_anyType
         l_value := l_anyType

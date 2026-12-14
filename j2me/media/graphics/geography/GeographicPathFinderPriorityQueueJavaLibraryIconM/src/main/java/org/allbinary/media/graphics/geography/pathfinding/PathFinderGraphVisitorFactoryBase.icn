@@ -48,7 +48,7 @@ procedure PathFinderGraphVisitorFactoryBase__new_0()
     return this
    return 0
 end
-procedure PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO(this, p_geographicMapInterface)
+procedure PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
    local l_geographicMapInterface
     l_geographicMapInterface := p_geographicMapInterface
         jthrow(RuntimeException__new_0())

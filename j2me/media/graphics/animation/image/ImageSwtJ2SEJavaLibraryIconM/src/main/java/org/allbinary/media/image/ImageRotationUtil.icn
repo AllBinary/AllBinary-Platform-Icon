@@ -77,7 +77,7 @@ procedure ImageRotationUtil__new_0()
     return this
    return 0
 end
-procedure ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_image, p_totalAngle)
+procedure ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this, p_originalImage, p_image, p_totalAngle)
    local l_originalImage, l_image, l_totalAngle, l_originalImage2, l_openGLESImage, l_originalSwtImage, l_gc, l_copySwtImage, l_swtImage
     l_originalImage := p_originalImage
     l_image := p_image
@@ -85,7 +85,7 @@ procedure ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_imag
         l_originalImage2 := l_originalImage
         if (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) ~= 0) then {
             if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then {
-                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -114,7 +114,7 @@ procedure ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_imag
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+            jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -127,7 +127,7 @@ procedure ImageRotationUtil__m_rotateImage_3__pOOI(this, p_originalImage, p_imag
     return 0
    return 0
 end
-procedure ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rotationInDegrees)
+procedure ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this, p_originalImage, p_rotationInDegrees)
    local l_originalImage, l_rotationInDegrees
     l_originalImage := p_originalImage
     l_rotationInDegrees := p_rotationInDegrees

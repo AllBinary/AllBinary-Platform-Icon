@@ -76,10 +76,10 @@ procedure GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this, p_gameKeyCompleteMotionGestureInputEvent)
+procedure GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(this, p_gameKeyCompleteMotionGestureInputEvent)
    local l_gameKeyCompleteMotionGestureInputEvent
     l_gameKeyCompleteMotionGestureInputEvent := p_gameKeyCompleteMotionGestureInputEvent
-        jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
+        jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
         if (jexc ~= 0) then {
             return 0
         }

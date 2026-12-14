@@ -129,7 +129,7 @@ procedure RunnableCanvas__init_3(this, p_commandListener, p_childNameList, p_has
             return 0
         }
         if (l_commandListener ~= 0) then {
-            jm_initCommands_1__hO(this, l_commandListener)
+            jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -153,7 +153,7 @@ procedure RunnableCanvas__new_3(p_commandListener, p_childNameList, p_hasParam)
     return this
    return 0
 end
-procedure RunnableCanvas__m_initCommands_1__pO(this, p_cmdListener)
+procedure RunnableCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener
     l_cmdListener := p_cmdListener
         jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this)), this, jr_str(jr_lit(jls_355158911b094b50)))
@@ -172,7 +172,7 @@ procedure RunnableCanvas__m_isMainCanvas_0(this)
     return 0
    return 0
 end
-procedure RunnableCanvas__m_setThread_1__pO(this, p_thread)
+procedure RunnableCanvas__m_setThread_1__pO__xThread(this, p_thread)
    local l_thread
     l_thread := p_thread
         RunnableCanvas__uset_thread(this, l_thread)

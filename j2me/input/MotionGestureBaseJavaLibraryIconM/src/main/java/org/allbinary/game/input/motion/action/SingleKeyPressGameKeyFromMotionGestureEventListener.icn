@@ -53,7 +53,7 @@ procedure SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()
     return this
    return 0
 end
-procedure SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this, p_eventObject)
+procedure SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -63,7 +63,7 @@ procedure SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(t
     return 0
    return 0
 end
-procedure SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent)
+procedure SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent)
    local l_completeMotionGestureInputEvent, l_gameKeyCompleteMotionGestureInputEvent, l_gameKeyEvent, l_e, l_commonStrings
     l_completeMotionGestureInputEvent := p_completeMotionGestureInputEvent
         repeat {
@@ -72,7 +72,7 @@ procedure SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotio
             if (jexc ~= 0) then {
                 break
             }
-            jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             if (jexc ~= 0) then {
                 break
             }

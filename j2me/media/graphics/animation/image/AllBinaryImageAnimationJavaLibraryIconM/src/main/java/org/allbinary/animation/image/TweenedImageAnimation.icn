@@ -109,7 +109,7 @@ procedure TweenedImageAnimation__m_getSize_0(this)
     return 0
    return 0
 end
-procedure TweenedImageAnimation__m_setSequence_1__pA(this, p_sequence)
+procedure TweenedImageAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
    local l_sequence
     l_sequence := p_sequence
     return 0
@@ -120,7 +120,7 @@ procedure TweenedImageAnimation__m_getSequence_0(this)
     return 0
    return 0
 end
-procedure TweenedImageAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y, l_frame, l_currentX, l_currentY
     l_graphics := p_graphics
     l_x := p_x

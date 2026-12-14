@@ -142,7 +142,7 @@ procedure BuildingInfoHudPaintable__new_0()
     return this
    return 0
 end
-procedure BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+procedure BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font, l_totalLength
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -153,7 +153,7 @@ procedure BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_totalLength))))
+        jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength))))
         if (jexc ~= 0) then {
             return 0
         }
@@ -164,56 +164,56 @@ procedure BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure BuildingInfoHudPaintable__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
-        SelectionHudPaintable__m_setBasicColorP_1__hO(this, l_basicColor)
+        SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure BuildingInfoHudPaintable__m_paint_1__pO(this, p_graphics)
+procedure BuildingInfoHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        SelectionHudPaintable__m_paint_1__hO(this, l_graphics)
+        SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
@@ -259,7 +259,7 @@ procedure BuildingInfoHudPaintable__m_updateSelectionInfo_0(this)
     return 0
    return 0
 end
-procedure BuildingInfoHudPaintable__m_setRtsLayer_1__pO(this, p_rtsLayer)
+procedure BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface(this, p_rtsLayer)
    local l_rtsLayer
     l_rtsLayer := p_rtsLayer
         BuildingInfoHudPaintable__uset_rtsLayer(this, l_rtsLayer)
@@ -318,11 +318,11 @@ procedure BuildingNumberHud__new_9(p_label, p_maximum, p_basicHudFactory, p_basi
     return this
    return 0
 end
-procedure BuildingNumberHud__m_updateMeasurement_1__pO(this, p_graphics)
+procedure BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
             if (BuildingNumberHud__uget_positionBeforeMeasurement(this) = 0) then {
-                NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+                NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -340,7 +340,7 @@ procedure BuildingNumberHud__m_updateMeasurement_1__pO(this, p_graphics)
                 return 0
             }
             if (BuildingNumberHud__uget_positionBeforeMeasurement(this) ~= 0) then {
-                NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+                NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
                 if (jexc ~= 0) then {
                     return 0
                 }

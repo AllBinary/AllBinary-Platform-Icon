@@ -75,7 +75,7 @@ procedure MIDPUtil__m_createImageWH_2__pII(this, p_width, p_height)
     return 0
    return 0
 end
-procedure MIDPUtil__m_createImageFromByteArray_3__pAII(this, p_imageData, p_imageOffset, p_imageLength)
+procedure MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(this, p_imageData, p_imageOffset, p_imageLength)
    local l_imageData, l_imageOffset, l_imageLength
     l_imageData := p_imageData
     l_imageOffset := p_imageOffset
@@ -84,14 +84,14 @@ procedure MIDPUtil__m_createImageFromByteArray_3__pAII(this, p_imageData, p_imag
     return 0
    return 0
 end
-procedure MIDPUtil__m_createImageFromInputStream_1__pO(this, p_inputStream)
+procedure MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(this, p_inputStream)
    local l_inputStream
     l_inputStream := p_inputStream
         return Image__s_createImageFromInputStream_1(l_inputStream)
     return 0
    return 0
 end
-procedure MIDPUtil__m_createPlayerFromInputStream_2__pOS(this, p_inputStream, p_type)
+procedure MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(this, p_inputStream, p_type)
    local l_inputStream, l_type
     l_inputStream := p_inputStream
     l_type := p_type
@@ -99,7 +99,7 @@ procedure MIDPUtil__m_createPlayerFromInputStream_2__pOS(this, p_inputStream, p_
     return 0
    return 0
 end
-procedure MIDPUtil__m_appendItem_2__pOO(this, p_form, p_item)
+procedure MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(this, p_form, p_item)
    local l_form, l_item
     l_form := p_form
     l_item := p_item

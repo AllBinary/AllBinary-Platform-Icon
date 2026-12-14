@@ -77,7 +77,7 @@ procedure ReleaseControlledMotionGestureListener__new_1(p_signed)
     return this
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this, p_eventObject)
+procedure ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this)
@@ -87,87 +87,87 @@ procedure ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this, p_eventO
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev
     l_ev := p_ev
         ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this, 1)
@@ -175,20 +175,20 @@ procedure ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_
         if (jexc ~= 0) then {
             return 0
         }
-        jm_onMotionGestureEvent_1__hO(this, l_ev)
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this, p_motionGestureEvent)
+procedure ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
    local l_motionGestureEvent
     l_motionGestureEvent := p_motionGestureEvent
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_released_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev, l_e
     l_ev := p_ev
         repeat {
@@ -220,7 +220,7 @@ procedure ReleaseControlledMotionGestureListener__m_released_1__pO(this, p_ev)
     return 0
    return 0
 end
-procedure ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this, p_ev)
+procedure ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
    local l_ev, l_motionGestureInput
     l_ev := p_ev
         if (ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this) = 0) then {
@@ -231,12 +231,12 @@ procedure ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(t
             return 0
         }
         if (l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())) then {
-            jm_onPressedMotionGestureEvent_1__hO(this, l_ev)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
             if (jexc ~= 0) then {
                 return 0
             }
         } else if (l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())) then {
-            jm_released_1__hO(this, l_ev)
+            jm_released_1__hO__xMotionGestureEvent(this, l_ev)
             if (jexc ~= 0) then {
                 return 0
             }

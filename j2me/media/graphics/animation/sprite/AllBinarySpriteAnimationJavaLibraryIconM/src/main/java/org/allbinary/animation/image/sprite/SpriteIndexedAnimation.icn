@@ -69,17 +69,17 @@ procedure SpriteIndexedAnimation__m_getAnimationSize_0(this)
     return 0
    return 0
 end
-procedure SpriteIndexedAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
-   local l_basicColor, l_index, jfirst_N73762
+procedure SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
+   local l_basicColor, l_index, jfirst_N73789
     l_basicColor := p_basicColor
         
             l_index := 0
-            jfirst_N73762 := 1
+            jfirst_N73789 := 1
             repeat {
-                if (jfirst_N73762 = 0) then {
+                if (jfirst_N73789 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73762 := 0
+                jfirst_N73789 := 0
                 if (not (l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) then {
                     break
                 }
@@ -106,7 +106,7 @@ procedure SpriteIndexedAnimation__m_getBasicColorP_0(this)
     return 0
    return 0
 end
-procedure SpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_graphics, p_frame, p_x, p_y)
+procedure SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_frame, p_x, p_y)
    local l_graphics, l_frame, l_x, l_y
     l_graphics := p_graphics
     l_frame := p_frame
@@ -120,14 +120,14 @@ procedure SpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_graphics, p_fram
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure SpriteIndexedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x
@@ -136,17 +136,17 @@ procedure SpriteIndexedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure SpriteIndexedAnimation__m_paint_1__pO(this, p_graphics)
+procedure SpriteIndexedAnimation__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
+        jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
@@ -203,7 +203,7 @@ procedure SpriteIndexedAnimation__m_getLastFrame_0(this)
     return 0
    return 0
 end
-procedure SpriteIndexedAnimation__m_setSequence_1__pA(this, p_sequence)
+procedure SpriteIndexedAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
    local l_sequence
     l_sequence := p_sequence
     return 0

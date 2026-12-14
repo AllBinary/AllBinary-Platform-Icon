@@ -43,7 +43,7 @@ procedure OpenGLProcessor__new_0()
     return this
    return 0
 end
-procedure OpenGLProcessor__m_process_1__pO(this, p_gl)
+procedure OpenGLProcessor__m_process_1__pO__xGL10(this, p_gl)
    local l_gl
     l_gl := p_gl
     return 0

@@ -48,7 +48,7 @@ procedure GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0()
     return this
    return 0
 end
-procedure GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this, p_tiledLayer, p_cellPosition)
+procedure GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this, p_tiledLayer, p_cellPosition)
    local l_tiledLayer, l_cellPosition, l_geologicalGeographicMapCellPosition
     l_tiledLayer := p_tiledLayer
     l_cellPosition := p_cellPosition

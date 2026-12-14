@@ -61,7 +61,7 @@ procedure NullClip__new_0()
     return this
    return 0
 end
-procedure NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSize)
+procedure NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this, p_format, p_data, p_offset, p_bufferSize)
    local l_format, l_data, l_offset, l_bufferSize
     l_format := p_format
     l_data := p_data
@@ -70,7 +70,7 @@ procedure NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSi
     return 0
    return 0
 end
-procedure NullClip__m_open_1__pO(this, p_stream)
+procedure NullClip__m_open_1__pO__xAudioInputStream(this, p_stream)
    local l_stream
     l_stream := p_stream
     return 0
@@ -195,27 +195,27 @@ procedure NullClip__m_getControls_0(this)
     return 0
    return 0
 end
-procedure NullClip__m_isControlSupported_1__pO(this, p_control)
+procedure NullClip__m_isControlSupported_1__pO__xType(this, p_control)
    local l_control
     l_control := p_control
         return 0
     return 0
    return 0
 end
-procedure NullClip__m_getControl_1__pO(this, p_control)
+procedure NullClip__m_getControl_1__pO__xType(this, p_control)
    local l_control
     l_control := p_control
         return NullClip__sget_NULL_CONTROL()
     return 0
    return 0
 end
-procedure NullClip__m_addLineListener_1__pO(this, p_listener)
+procedure NullClip__m_addLineListener_1__pO__xLineListener(this, p_listener)
    local l_listener
     l_listener := p_listener
     return 0
    return 0
 end
-procedure NullClip__m_removeLineListener_1__pO(this, p_listener)
+procedure NullClip__m_removeLineListener_1__pO__xLineListener(this, p_listener)
    local l_listener
     l_listener := p_listener
     return 0

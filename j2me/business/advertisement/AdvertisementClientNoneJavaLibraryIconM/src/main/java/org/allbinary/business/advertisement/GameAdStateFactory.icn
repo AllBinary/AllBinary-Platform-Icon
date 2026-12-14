@@ -67,7 +67,7 @@ procedure GameAdStateFactory__m_getCurrentInstance_0(this)
     return 0
    return 0
 end
-procedure GameAdStateFactory__m_getInstanceForApp_1__pO(this, p_softwareInformation)
+procedure GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(this, p_softwareInformation)
    local l_softwareInformation
     l_softwareInformation := p_softwareInformation
         GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))

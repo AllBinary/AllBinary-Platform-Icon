@@ -51,7 +51,7 @@ procedure CollidableRTSBehavior__new_1(p_collidable)
     return this
    return 0
 end
-procedure CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+procedure CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
    local l_ownerLayer, l_collidableInterfaceCompositeInterface, l_collisionTypeFactory, l_collisionType
     l_ownerLayer := p_ownerLayer
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface
@@ -59,13 +59,13 @@ procedure CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_coll
         if (jexc ~= 0) then {
             return 0
         }
-        l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+        l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
         if (jexc ~= 0) then {
             return 0
         }
         if (l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)) then {
         } else if (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) then {
-            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         } else {
             if (if (if (if (jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)) then &null else (jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))) then &null else (jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))) then &null else (jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer))) then {
                 return 0
@@ -77,7 +77,7 @@ procedure CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_coll
     return 0
    return 0
 end
-procedure CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+procedure CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
    local l_ownerLayer, l_collidableInterfaceCompositeInterface, l_collisionTypeFactory, l_collisionType
     l_ownerLayer := p_ownerLayer
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface
@@ -85,18 +85,18 @@ procedure CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidab
         if (jexc ~= 0) then {
             return 0
         }
-        l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+        l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
         if (jexc ~= 0) then {
             return 0
         }
         if (l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)) then {
         } else if (l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)) then {
-            CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if (jexc ~= 0) then {
                 return 0
             }
         } else {
-            jm_collideNone_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+            jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -104,7 +104,7 @@ procedure CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidab
     return 0
    return 0
 end
-procedure CollidableRTSBehavior__m_collideNone_2__pOO(this, p_ownerLayer, p_collidableInterface)
+procedure CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterface)
    local l_ownerLayer, l_collidableInterface
     l_ownerLayer := p_ownerLayer
     l_collidableInterface := p_collidableInterface

@@ -77,13 +77,13 @@ procedure WaypointPathRunnableBase__m_setRunning_1__pZ(this, p_isRunning)
     return 0
    return 0
 end
-procedure WaypointPathRunnableBase__m_setThread_1__pO(this, p_thread)
+procedure WaypointPathRunnableBase__m_setThread_1__pO__xThread(this, p_thread)
    local l_thread
     l_thread := p_thread
     return 0
    return 0
 end
-procedure WaypointPathRunnableBase__m_setTargetLayer_1__pO(this, p_waypointLayer)
+procedure WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface(this, p_waypointLayer)
    local l_waypointLayer
     l_waypointLayer := p_waypointLayer
         WaypointPathRunnableBase__uset_targetPathFindingLayer(this, l_waypointLayer)
@@ -99,7 +99,7 @@ procedure WaypointPathRunnableBase__m_setPriority_0(this)
         l_pathFindingLayer := WaypointPathRunnableBase__uget_pathFindingLayer(this)
         l_targetLayer := WaypointPathRunnableBase__uget_targetPathFindingLayer(this)
         if (l_targetLayer ~= 0) then {
-            l_distance := jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
+            l_distance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -114,7 +114,7 @@ procedure WaypointPathRunnableBase__m_getTargetLayer_0(this)
     return 0
    return 0
 end
-procedure WaypointPathRunnableBase__m_setUnitLayer_1__pO(this, p_unitLayer)
+procedure WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface(this, p_unitLayer)
    local l_unitLayer
     l_unitLayer := p_unitLayer
         WaypointPathRunnableBase__uset_pathFindingLayer(this, l_unitLayer)

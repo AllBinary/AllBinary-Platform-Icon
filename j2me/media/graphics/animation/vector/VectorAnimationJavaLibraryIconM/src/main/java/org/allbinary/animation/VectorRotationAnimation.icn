@@ -57,24 +57,24 @@ procedure VectorRotationAnimation__new_3(p_currentPoints, p_basicColor, p_animat
     return this
    return 0
 end
-procedure VectorRotationAnimation__m_setFrameByDirection_1__pO(this, p_direction)
+procedure VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this, p_direction)
    local l_direction, l_angle
     l_direction := p_direction
-        l_angle := jm_getFrameAngle_1__hO(VectorRotationAnimation__uget_directionUtil(this), l_direction)
+        l_angle := jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_adjustFrameToAngle_1__hO(this, l_angle)
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure VectorRotationAnimation__m_setFrameToAngle_1__pO(this, p_angle)
+procedure VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this, p_angle)
    local l_angle
     l_angle := p_angle
-        jm_adjustFrameToAngle_1__hO(this, l_angle)
+        jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
         if (jexc ~= 0) then {
             return 0
         }
@@ -105,7 +105,7 @@ procedure VectorRotationAnimation__m_adjustFrame_1__pI(this, p_newAngle)
     return 0
    return 0
 end
-procedure VectorRotationAnimation__m_adjustFrameToAngle_1__pO(this, p_newAngle)
+procedure VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this, p_newAngle)
    local l_newAngle
     l_newAngle := p_newAngle
         jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle))

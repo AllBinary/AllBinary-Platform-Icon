@@ -144,7 +144,7 @@ procedure BasicTouchInputFactory__new_0()
     return this
    return 0
 end
-procedure BasicTouchInputFactory__m_init_1__pO(this, p_inputToGameKeyMapping)
+procedure BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
    local l_inputToGameKeyMapping
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
         if (BasicTouchInputFactory__uget_initialized(this) = 0) then {
@@ -209,7 +209,7 @@ procedure BasicTouchInputFactory__m_init_1__pO(this, p_inputToGameKeyMapping)
     return 0
    return 0
 end
-procedure BasicTouchInputFactory__m_updateAll_1__pO(this, p_inputToGameKeyMapping)
+procedure BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
    local l_inputToGameKeyMapping
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
         jm_updateAllFromList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping)
@@ -219,7 +219,7 @@ procedure BasicTouchInputFactory__m_updateAll_1__pO(this, p_inputToGameKeyMappin
     return 0
    return 0
 end
-procedure BasicTouchInputFactory__m_updateAllFromList_2__pOO(this, p_list, p_inputToGameKeyMapping)
+procedure BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(this, p_list, p_inputToGameKeyMapping)
    local l_list, l_inputToGameKeyMapping, l_touchButtonInput, l_index, jfirst_N71622
     l_list := p_list
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
@@ -243,7 +243,7 @@ procedure BasicTouchInputFactory__m_updateAllFromList_2__pOO(this, p_list, p_inp
             if (jexc ~= 0) then {
                 break
             }
-            jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+            jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
             if (jexc ~= 0) then {
                 break
             }

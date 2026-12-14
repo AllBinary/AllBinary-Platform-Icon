@@ -59,7 +59,7 @@ procedure ConstantVelocityNotifyViewChangeMovement__new_0()
     return this
    return 0
 end
-procedure ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle)
+procedure ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle)
    local l_speedBasicDecimal, l_angle, l_otherAngle, l_angleFactory
     l_speedBasicDecimal := p_speedBasicDecimal
     l_angle := p_angle
@@ -76,7 +76,7 @@ procedure ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this, p_speed
     return 0
    return 0
 end
-procedure ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this, p_layer, p_radius, p_angle, p_otherAngle)
+procedure ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this, p_layer, p_radius, p_angle, p_otherAngle)
    local l_layer, l_radius, l_angle, l_otherAngle, l_scaleFactorValue, l_xVector, l_yVector, l_zVector
     l_layer := p_layer
     l_radius := p_radius
@@ -105,7 +105,7 @@ procedure ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII
     return 0
    return 0
 end
-procedure ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this, p_layer)
+procedure ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
    local l_layer, l_x, l_y, l_z
     l_layer := p_layer
         l_x := jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)))

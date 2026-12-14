@@ -61,7 +61,7 @@ procedure NullEventListener__new_0()
     return this
    return 0
 end
-procedure NullEventListener__m_onEvent_1__pO(this, p_eventObject)
+procedure NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
     return 0

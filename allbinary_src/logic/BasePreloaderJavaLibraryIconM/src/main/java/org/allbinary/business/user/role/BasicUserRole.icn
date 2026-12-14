@@ -106,7 +106,7 @@ procedure BasicUserRole__m_getSessionInactivityTimeout_0(this)
     return 0
    return 0
 end
-procedure BasicUserRole__m_equals_1__pO(this, p_basicUserRole)
+procedure BasicUserRole__m_equals_1__pO__xBasicUserRole(this, p_basicUserRole)
    local l_basicUserRole
     l_basicUserRole := p_basicUserRole
         if (jm_getRoleId_0(this) = jm_getRoleId_0(l_basicUserRole)) then {

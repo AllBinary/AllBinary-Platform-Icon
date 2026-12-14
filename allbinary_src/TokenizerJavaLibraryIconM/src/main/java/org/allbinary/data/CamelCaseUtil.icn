@@ -72,8 +72,8 @@ procedure CamelCaseUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure CamelCaseUtil__m_getAsCamelCase_2__pSO(this, p_string, p_stringBuilder)
-   local l_string, l_stringBuilder, l_stringValidationUtil, l_list, l_tokenizer, l_size, l_word, l_i, jfirst_N68086
+procedure CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(this, p_string, p_stringBuilder)
+   local l_string, l_stringBuilder, l_stringValidationUtil, l_list, l_tokenizer, l_size, l_word, l_i, jfirst_N69269
     l_string := p_string
     l_stringBuilder := p_stringBuilder
         l_stringValidationUtil := StringValidationUtil__s_getInstance_0()
@@ -92,7 +92,7 @@ procedure CamelCaseUtil__m_getAsCamelCase_2__pSO(this, p_string, p_stringBuilder
         if (jexc ~= 0) then {
             return 0
         }
-        jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list)
+        jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list)
         if (jexc ~= 0) then {
             return 0
         }
@@ -103,12 +103,12 @@ procedure CamelCaseUtil__m_getAsCamelCase_2__pSO(this, p_string, p_stringBuilder
         l_word := 0
         
             l_i := 0
-            jfirst_N68086 := 1
+            jfirst_N69269 := 1
             repeat {
-                if (jfirst_N68086 = 0) then {
+                if (jfirst_N69269 = 0) then {
                     l_i := ji((l_i + 1))
                 }
-                jfirst_N68086 := 0
+                jfirst_N69269 := 0
                 if (not (l_i < l_size)) then {
                     break
                 }

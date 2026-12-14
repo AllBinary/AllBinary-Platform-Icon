@@ -76,8 +76,8 @@ procedure AssignWaypointsUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGameLayer)
-   local l_unitLayer, l_ownerAdvancedRTSGameLayer, l_list, l_unitWaypointBehavior, l_index, jfirst_N79143, l_ownedWaypointLayer, l_waypointLayer, l_e, l_commonStrings
+procedure AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer(this, p_unitLayer, p_ownerAdvancedRTSGameLayer)
+   local l_unitLayer, l_ownerAdvancedRTSGameLayer, l_list, l_unitWaypointBehavior, l_index, jfirst_N79158, l_ownedWaypointLayer, l_waypointLayer, l_e, l_commonStrings
     l_unitLayer := p_unitLayer
     l_ownerAdvancedRTSGameLayer := p_ownerAdvancedRTSGameLayer
         repeat {
@@ -91,12 +91,12 @@ procedure AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRT
             }
             
                 l_index := ji((jm_size_0(l_list) - 1))
-                jfirst_N79143 := 1
+                jfirst_N79158 := 1
                 repeat {
-                    if (jfirst_N79143 = 0) then {
+                    if (jfirst_N79158 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N79143 := 0
+                    jfirst_N79158 := 0
                     if (not (l_index >= 0)) then {
                         break
                     }
@@ -104,7 +104,7 @@ procedure AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRT
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -121,7 +121,7 @@ procedure AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRT
                 break
             }
             if (l_waypointLayer ~= NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()) then {
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
+                jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer)
                 if (jexc ~= 0) then {
                     break
                 }

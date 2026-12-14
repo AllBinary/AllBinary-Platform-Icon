@@ -57,8 +57,8 @@ procedure CommandTextItemArrayFactory__new_1(p_visitorInterface)
     return this
    return 0
 end
-procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor)
-   local l_vector, l_backgroundBasicColor, l_foregroundBasicColor, l_vectorUtil, l_size, l_textItem, l_priorityLimit, l_displayInfo, l_isLargeEnoughDisplayForBigMenu, l_command, l_index, jfirst_N73682, l_aBoolean, l_textItemArray, l_size2, jfirst_N74217
+procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor)
+   local l_vector, l_backgroundBasicColor, l_foregroundBasicColor, l_vectorUtil, l_size, l_textItem, l_priorityLimit, l_displayInfo, l_isLargeEnoughDisplayForBigMenu, l_command, l_index, jfirst_N73899, l_aBoolean, l_textItemArray, l_size2, jfirst_N74434
     l_vector := p_vector
     l_backgroundBasicColor := p_backgroundBasicColor
     l_foregroundBasicColor := p_foregroundBasicColor
@@ -66,7 +66,7 @@ procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_b
         if (jexc ~= 0) then {
             return 0
         }
-        l_size := jm_getSize_1__hO(l_vectorUtil, l_vector)
+        l_size := jm_getSize_1__hO__xAny(l_vectorUtil, l_vector)
         if (jexc ~= 0) then {
             return 0
         }
@@ -90,21 +90,21 @@ procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_b
         l_command := 0
         
             l_index := 0
-            jfirst_N73682 := 1
+            jfirst_N73899 := 1
             repeat {
-                if (jfirst_N73682 = 0) then {
+                if (jfirst_N73899 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73682 := 0
+                jfirst_N73899 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
-            l_command := jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+            l_command := jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
             if (jexc ~= 0) then {
                 break
             }
             if (jm_getPriority_0(l_command) < l_priorityLimit) then {
-                l_aBoolean := jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
+                l_aBoolean := jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -113,7 +113,7 @@ procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_b
                     if (jexc ~= 0) then {
                         break
                     }
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem)
                     if (jexc ~= 0) then {
                         break
                     }
@@ -130,12 +130,12 @@ procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_b
         l_size2 := jr_alen(l_textItemArray)
         
             l_index := 0
-            jfirst_N74217 := 1
+            jfirst_N74434 := 1
             repeat {
-                if (jfirst_N74217 = 0) then {
+                if (jfirst_N74434 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N74217 := 0
+                jfirst_N74434 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }

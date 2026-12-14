@@ -127,7 +127,7 @@ procedure ProgressCanvas__new_3(p_title, p_backgroundBasicColor, p_foregroundBas
     return this
    return 0
 end
-procedure ProgressCanvas__m_updateMeasurement_1__pO(this, p_graphics)
+procedure ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -145,20 +145,20 @@ procedure ProgressCanvas__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure ProgressCanvas__m_init_1__pO(this, p_gameMidlet)
+procedure ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this, p_gameMidlet)
    local l_gameMidlet
     l_gameMidlet := p_gameMidlet
         ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0
    return 0
 end
-procedure ProgressCanvas__m_update_1__pO(this, p_graphics)
+procedure ProgressCanvas__m_update_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0
    return 0
 end
-procedure ProgressCanvas__m_initCommands_1__pO(this, p_cmdListener)
+procedure ProgressCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener
     l_cmdListener := p_cmdListener
     return 0
@@ -370,20 +370,20 @@ procedure ProgressCanvas__m_setValue_1__pI(this, p_value)
     return 0
    return 0
 end
-procedure ProgressCanvas__m_paint_1__pO(this, p_graphics)
+procedure ProgressCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        jm_paint_1__hO(ProgressCanvas__uget_paintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ProgressCanvas__m_paint2_1__pO(this, p_graphics)
+procedure ProgressCanvas__m_paint2_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
@@ -395,7 +395,7 @@ procedure ProgressCanvas__m_paint2_1__pO(this, p_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
+        jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this), l_graphics, 0, 0)
         if (jexc ~= 0) then {
             return 0
         }
@@ -403,7 +403,7 @@ procedure ProgressCanvas__m_paint2_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure ProgressCanvas__m_paintThreed_1__pO(this, p_graphics)
+procedure ProgressCanvas__m_paintThreed_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0

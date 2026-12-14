@@ -49,7 +49,7 @@ procedure NoBasicConstantVelocityMovement__new_0()
     return this
    return 0
 end
-procedure NoBasicConstantVelocityMovement__m_process_1__pO(this, p_layer)
+procedure NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
    local l_layer
     l_layer := p_layer
     return 0

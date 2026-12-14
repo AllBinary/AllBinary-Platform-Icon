@@ -57,7 +57,7 @@ procedure AnyRandomDropCellPositionGenerator__new_0()
     return this
    return 0
 end
-procedure AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
+procedure AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
    local l_allBinaryGameLayerManager, l_geographicMapInterface, l_basicGeographicMapCellPositionFactory, l_randomFactory, l_tiledLayer, l_total, l_randomColumn, l_randomRow, l_geographicMapCellPosition, l_index, jfirst_N71238
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager
     l_geographicMapInterface := p_geographicMapInterface
@@ -101,8 +101,8 @@ procedure AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryG
             if (jexc ~= 0) then {
                 break
             }
-            if (jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition) ~= 0) then {
-                jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+            if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) ~= 0) then {
+                jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -114,7 +114,7 @@ procedure AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryG
     return 0
    return 0
 end
-procedure AnyRandomDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLayerManager)
+procedure AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager
     l_allBinaryLayerManager := p_allBinaryLayerManager
     return 0

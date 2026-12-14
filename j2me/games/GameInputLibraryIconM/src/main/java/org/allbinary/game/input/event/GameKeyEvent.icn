@@ -94,10 +94,10 @@ procedure GameKeyEvent__new_6(p_anyType, p_sourceId, p_originalKey, p_gameAction
     return this
    return 0
 end
-procedure GameKeyEvent__m_init_1__pO(this, p_anyType)
+procedure GameKeyEvent__m_init_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
-        jm_setSource_1__hO(this, l_anyType)
+        jm_setSource_1__hO__xAny(this, l_anyType)
         if (jexc ~= 0) then {
             return 0
         }

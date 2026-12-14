@@ -80,14 +80,14 @@ procedure CombatGameCanvas__m_CombatGameCanvas_init_0(this)
     return 0
    return 0
 end
-procedure CombatGameCanvas__m_initApp_1__pO(this, p_abeClientInformation)
+procedure CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
    local l_abeClientInformation
     l_abeClientInformation := p_abeClientInformation
         jm_CombatGameCanvas_init_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation)
+        AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if (jexc ~= 0) then {
             return 0
         }
@@ -140,16 +140,16 @@ procedure CombatGameCanvas__m_initConfigurablePortion_1__pI(this, p_portion)
    return 0
 end
 procedure CombatGameCanvas__m_processPlayingGame_0(this)
-   local l_index, jfirst_N84425
+   local l_index, jfirst_N84503
         AllBinaryGameCanvas__m_processPlayingGame_0(this)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-            jfirst_N84425 := 1
+            jfirst_N84503 := 1
             repeat {
-                jfirst_N84425 := 0
+                jfirst_N84503 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -165,16 +165,16 @@ procedure CombatGameCanvas__m_processPlayingGame_0(this)
    return 0
 end
 procedure CombatGameCanvas__m_cleanupGame_0(this)
-   local l_index, jfirst_N84620
+   local l_index, jfirst_N84698
         AllBinaryGameCanvas__m_cleanupGame_0(this)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-            jfirst_N84620 := 1
+            jfirst_N84698 := 1
             repeat {
-                jfirst_N84620 := 0
+                jfirst_N84698 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

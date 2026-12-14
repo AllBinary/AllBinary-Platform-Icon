@@ -68,7 +68,7 @@ procedure ScreenRepaintProcessorFactory__new_0()
     return this
    return 0
 end
-procedure ScreenRepaintProcessorFactory__m_create_1__pO(this, p_displayable)
+procedure ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this, p_displayable)
    local l_displayable
     l_displayable := p_displayable
         if (J2MEUtil__s_isJ2ME_0() = 0) then {

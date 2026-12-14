@@ -141,7 +141,7 @@ procedure CommandFormInputProcessor__m_processCommand_0(this)
                 return 0
             }
         } else {
-            jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
+            jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -155,7 +155,7 @@ procedure CommandFormInputProcessor__m_processCommand_0(this)
    return 0
 end
 procedure CommandFormInputProcessor__m_processInputList_0(this)
-   local l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N83522, l_e
+   local l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N83635, l_e
         repeat {
             l_motionInputsIndex := jm_processMotionInputs_0(this)
             if (jexc ~= 0) then {
@@ -173,12 +173,12 @@ procedure CommandFormInputProcessor__m_processInputList_0(this)
             l_gameKeyEvent := 0
             
                 l_index := 0
-                jfirst_N83522 := 1
+                jfirst_N83635 := 1
                 repeat {
-                    if (jfirst_N83522 = 0) then {
+                    if (jfirst_N83635 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N83522 := 0
+                    jfirst_N83635 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -236,7 +236,7 @@ procedure CommandFormInputProcessor__m_processMotionInputs_0(this)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -249,7 +249,7 @@ procedure CommandFormInputProcessor__m_processMotionInputs_0(this)
     return 0
    return 0
 end
-procedure CommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent)
+procedure CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
    local l_motionGestureEvent, l_touchMotionGestureFactory, l_motionGestureInput, l_point, l_index
     l_motionGestureEvent := p_motionGestureEvent
         l_touchMotionGestureFactory := TouchMotionGestureFactory__s_getInstance_0()
@@ -265,8 +265,8 @@ procedure CommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGe
             if (jexc ~= 0) then {
                 return 0
             }
-            if (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point) ~= 0) then {
-                l_index := jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point)
+            if (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point) ~= 0) then {
+                l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)
                 if (jexc ~= 0) then {
                     return 0
                 }

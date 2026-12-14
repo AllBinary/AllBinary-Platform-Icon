@@ -51,7 +51,7 @@ procedure SourceCollisionHelper__new_1(p_layerInterface)
     return this
    return 0
 end
-procedure SourceCollisionHelper__m_isCollidable_1__pO(this, p_layerInterface)
+procedure SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this, p_layerInterface)
    local l_layerInterface
     l_layerInterface := p_layerInterface
         if (SourceCollisionHelper__uget_sourceLayerInterface(this) ~= l_layerInterface) then {

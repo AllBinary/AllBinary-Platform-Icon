@@ -52,7 +52,7 @@ procedure UniformCameraPositionOpenGLProcessor__new_2(p_shaderComposite, p_handl
     return this
    return 0
 end
-procedure UniformCameraPositionOpenGLProcessor__m_process_2__pOO(this, p_gl, p_anyType)
+procedure UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_anyType)
    local l_gl, l_anyType
     l_gl := p_gl
     l_anyType := p_anyType

@@ -57,7 +57,7 @@ procedure LayerProcessor__new_1(p_layerManager)
     return this
    return 0
 end
-procedure LayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_index)
+procedure LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_index)
    local l_allBinaryLayerManager, l_layerInterface, l_index
     l_allBinaryLayerManager := p_allBinaryLayerManager
     l_layerInterface := p_layerInterface
@@ -69,7 +69,7 @@ procedure LayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_l
     return 0
    return 0
 end
-procedure LayerProcessor__m_isProcessorLayer_1__pO(this, p_layerInterface)
+procedure LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface)
    local l_layerInterface
     l_layerInterface := p_layerInterface
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))))
@@ -84,8 +84,8 @@ procedure LayerProcessor__m_getLayerManager_0(this)
     return 0
    return 0
 end
-procedure LayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
-   local l_allBinaryLayerManager, l_layerManager, l_size, l_index, jfirst_N69925
+procedure LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
+   local l_allBinaryLayerManager, l_layerManager, l_size, l_index, jfirst_N69940
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_layerManager := jm_getLayerManager_0(this)
         if (jexc ~= 0) then {
@@ -97,16 +97,16 @@ procedure LayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
         }
         
             l_index := 0
-            jfirst_N69925 := 1
+            jfirst_N69940 := 1
             repeat {
-                if (jfirst_N69925 = 0) then {
+                if (jfirst_N69940 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69925 := 0
+                jfirst_N69940 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
-            jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
+            jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
             if (jexc ~= 0) then {
                 break
             }

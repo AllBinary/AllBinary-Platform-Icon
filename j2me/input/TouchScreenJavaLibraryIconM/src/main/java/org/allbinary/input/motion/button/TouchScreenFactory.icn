@@ -140,7 +140,7 @@ procedure TouchScreenFactory__m_isMultiTouchDistinct_0(this)
     return 0
    return 0
 end
-procedure TouchScreenFactory__m_setTouchScreenType_1__pO(this, p_touchScreenType)
+procedure TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(this, p_touchScreenType)
    local l_touchScreenType
     l_touchScreenType := p_touchScreenType
         TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType)

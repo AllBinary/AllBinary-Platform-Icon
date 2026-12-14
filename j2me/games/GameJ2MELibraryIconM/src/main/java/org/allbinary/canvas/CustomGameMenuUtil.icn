@@ -56,7 +56,7 @@ procedure CustomGameMenuUtil__s_add_1__pO(p_canvas)
         if (jexc ~= 0) then {
             return 0
         }
-        if (AppletUtil__s_isAppletLoader_1__hO(l_canvas) ~= 0) then {
+        if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas) ~= 0) then {
         } else if (J2MEUtil__s_isHTML_0() ~= 0) then {
         } else {
             jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))

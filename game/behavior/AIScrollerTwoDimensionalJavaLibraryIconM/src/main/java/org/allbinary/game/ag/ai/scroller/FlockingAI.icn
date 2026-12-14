@@ -62,8 +62,8 @@ procedure FlockingAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput)
     return this
    return 0
 end
-procedure FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
-   local l_allBinaryLayerManager, l_maxDistance, l_farAllbinaryLayer, l_groupLayerManagerListener, l_list, l_size, l_allBinaryLayer, l_ownerLayerInterface, l_index, jfirst_N80771, l_distance
+procedure FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
+   local l_allBinaryLayerManager, l_maxDistance, l_farAllbinaryLayer, l_groupLayerManagerListener, l_list, l_size, l_allBinaryLayer, l_ownerLayerInterface, l_index, jfirst_N80907, l_distance
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_maxDistance := 0
         l_farAllbinaryLayer := AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -83,12 +83,12 @@ procedure FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
         l_ownerLayerInterface := 0
         
             l_index := 0
-            jfirst_N80771 := 1
+            jfirst_N80907 := 1
             repeat {
-                if (jfirst_N80771 = 0) then {
+                if (jfirst_N80907 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N80771 := 0
+                jfirst_N80907 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -97,7 +97,7 @@ procedure FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
                 break
             }
             if (jm_getType_0(l_allBinaryLayer) ~= WeaponLayer__s_getStaticType_0()) then {
-                l_distance := jm_getXYDistance_1__hO(this, l_allBinaryLayer)
+                l_distance := jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -145,7 +145,7 @@ procedure FlockingAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
     return 0
    return 0
 end
-procedure FlockingAI__m_getXYDistance_1__pO(this, p_allBinaryLayer)
+procedure FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(this, p_allBinaryLayer)
    local l_allBinaryLayer, l_ownerLayerInterface, l_xTotalDistance, l_yTotalDistance, l_mathUtil, l_totalDistance
     l_allBinaryLayer := p_allBinaryLayer
         l_ownerLayerInterface := jm_getOwnerLayerInterface_0(this)

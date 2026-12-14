@@ -48,7 +48,7 @@ procedure TopUBoundBounceAIFactory__new_0()
     return this
    return 0
 end
-procedure TopUBoundBounceAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
+procedure TopUBoundBounceAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
    local l_hashtable, l_ownerLayerInterface, l_gameInput, l_velocityInterfaceCompositeInterface, l_velocityInterface, l_maxDistancePerTick, l_halfWidth, l_halfHeight, l_point, l_displayInfo, l_rectangle
     l_hashtable := p_hashtable
     l_ownerLayerInterface := p_ownerLayerInterface

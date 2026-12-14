@@ -82,11 +82,11 @@ procedure SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__p
         if (jexc ~= 0) then {
             return 0
         }
-        return jm_getOrCreate_1__hA(this, l_animationInterfaceArray)
+        return jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray)
     return 0
    return 0
 end
-procedure SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(this, p_animationInterfaceArray)
+procedure SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(this, p_animationInterfaceArray)
    local l_animationInterfaceArray
     l_animationInterfaceArray := p_animationInterfaceArray
         return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
@@ -98,7 +98,7 @@ procedure SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimatio
     return 0
    return 0
 end
-procedure SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+procedure SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
    local l_scaleProperties
     l_scaleProperties := p_scaleProperties
     return 0

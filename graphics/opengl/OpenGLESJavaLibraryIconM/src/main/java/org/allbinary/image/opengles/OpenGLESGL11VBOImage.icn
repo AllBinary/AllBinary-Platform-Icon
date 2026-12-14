@@ -130,11 +130,11 @@ procedure OpenGLESGL11VBOImage__m_initVertices_0(this)
     return 0
    return 0
 end
-procedure OpenGLESGL11VBOImage__m_set_1__pO(this, p_gl)
+procedure OpenGLESGL11VBOImage__m_set_1__pO__xGL(this, p_gl)
    local l_gl, l_gl10
     l_gl := p_gl
         l_gl10 := l_gl
-        if (OpenGLESImage__m_initTexture_1__hO(this, l_gl10) ~= 0) then {
+        if (OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10) ~= 0) then {
             jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1)
             if (jexc ~= 0) then {
                 return 0
@@ -151,7 +151,7 @@ procedure OpenGLESGL11VBOImage__m_set_1__pO(this, p_gl)
     return 0
    return 0
 end
-procedure OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z)
+procedure OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z)
    local l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z
     l_gl := p_gl
     l_viewHeight := p_viewHeight
@@ -277,7 +277,7 @@ procedure OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHei
     return 0
    return 0
 end
-procedure OpenGLESGL11VBOImage__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z)
+procedure OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int(this, p_gl, p_x, p_y, p_z)
    local l_gl, l_x, l_y, l_z
     l_gl := p_gl
     l_x := p_x

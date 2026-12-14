@@ -55,16 +55,16 @@ procedure GameAdState__new_1(p_adConfiguration)
     return this
    return 0
 end
-procedure GameAdState__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent)
+procedure GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this, p_virtualKeyboardEvent)
    local l_virtualKeyboardEvent
     l_virtualKeyboardEvent := p_virtualKeyboardEvent
     return 0
    return 0
 end
-procedure GameAdState__m_onEvent_1__pO(this, p_eventObject)
+procedure GameAdState__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
-        GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+        GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if (jexc ~= 0) then {
             return 0
         }

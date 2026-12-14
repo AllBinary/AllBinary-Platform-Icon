@@ -58,10 +58,10 @@ procedure CustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal, p_cu
     return this
    return 0
 end
-procedure CustomGravityConstantVelocityMovement__m_process_1__pO(this, p_layer)
+procedure CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
    local l_layer, l_velocityProperties
     l_layer := p_layer
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
         if (jexc ~= 0) then {
             return 0
         }

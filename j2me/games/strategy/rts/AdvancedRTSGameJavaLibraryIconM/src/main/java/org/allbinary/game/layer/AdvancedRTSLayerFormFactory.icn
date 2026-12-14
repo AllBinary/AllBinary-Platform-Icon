@@ -52,7 +52,7 @@ procedure AdvancedRTSLayerFormFactory__init_2(this, p_label, p_itemArrayFactoryI
             if (jexc ~= 0) then {
                 break
             }
-            l_scrollSelectionForm := RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
+            l_scrollSelectionForm := RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items)
             if (jexc ~= 0) then {
                 break
             }
@@ -88,7 +88,7 @@ procedure AdvancedRTSLayerFormFactory__new_2(p_label, p_itemArrayFactoryInterfac
     return this
    return 0
 end
-procedure AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this, p_rtsLayer)
+procedure AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this, p_rtsLayer)
    local l_rtsLayer
     l_rtsLayer := p_rtsLayer
         return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this)

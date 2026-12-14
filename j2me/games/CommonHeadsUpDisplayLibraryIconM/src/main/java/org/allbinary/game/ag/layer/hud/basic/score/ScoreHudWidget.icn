@@ -66,7 +66,7 @@ procedure ScoreHudWidget__new_5(p_maxscore, p_location, p_direction, p_bufferZon
     return this
    return 0
 end
-procedure ScoreHudWidget__m_updateMeasurement_1__pO(this, p_graphics)
+procedure ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -77,7 +77,7 @@ procedure ScoreHudWidget__m_updateMeasurement_1__pO(this, p_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics)
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if (jexc ~= 0) then {
             return 0
         }

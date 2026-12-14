@@ -104,11 +104,11 @@ procedure AbFileSystem__m_readAsString_1__pS(this, p_fileName)
         if (jexc ~= 0) then {
             return 0
         }
-        return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+        return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
     return 0
    return 0
 end
-procedure AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
+procedure AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p_bytes)
    local l_fileName, l_bytes
     l_fileName := p_fileName
     l_bytes := p_bytes
@@ -116,7 +116,7 @@ procedure AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
     return 0
    return 0
 end
-procedure AbFileSystem__m_close_1__pO(this, p_closeable)
+procedure AbFileSystem__m_close_1__pO__xAny(this, p_closeable)
    local l_closeable, l_inputStream, l_e
     l_closeable := p_closeable
         repeat {

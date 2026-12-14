@@ -48,13 +48,13 @@ procedure SingleSensorGameUpdateProcessor__new_0()
     return this
    return 0
 end
-procedure SingleSensorGameUpdateProcessor__m_process_1__pO(this, p_anyType)
+procedure SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
     return 0
    return 0
 end
-procedure SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this, p_anyType)
+procedure SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
     return 0

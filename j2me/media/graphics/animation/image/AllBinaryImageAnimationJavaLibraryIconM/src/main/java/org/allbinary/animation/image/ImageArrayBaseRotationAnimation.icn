@@ -53,7 +53,7 @@ procedure ImageArrayBaseRotationAnimation__init_3(this, p_originalImageArray, p_
         }
         ImageArrayBaseRotationAnimation__initFields(this)
         ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray)
-        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
+        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
         if (jexc ~= 0) then {
             return 0
         }
@@ -168,7 +168,7 @@ procedure ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this, p_index2)
     return 0
    return 0
 end
-procedure ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this, p_sequence)
+procedure ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
    local l_sequence
     l_sequence := p_sequence
     return 0
@@ -179,7 +179,7 @@ procedure ImageArrayBaseRotationAnimation__m_getSequence_0(this)
     return 0
    return 0
 end
-procedure ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this, p_imageArray)
+procedure ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray)
    local l_imageArray
     l_imageArray := p_imageArray
         ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray)
@@ -191,7 +191,7 @@ procedure ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this, p_imageAr
     return 0
    return 0
 end
-procedure ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x
@@ -204,7 +204,7 @@ procedure ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p
    return 0
 end
 procedure ImageArrayBaseRotationAnimation__m_close_0(this)
-   local l_disposalUtil, l_size2, l_index, jfirst_N75155, l_size, jfirst_N75324
+   local l_disposalUtil, l_size2, l_index, jfirst_N75182, l_size, jfirst_N75351
         l_disposalUtil := DisposalUtil__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -212,12 +212,12 @@ procedure ImageArrayBaseRotationAnimation__m_close_0(this)
         l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         
             l_index := 0
-            jfirst_N75155 := 1
+            jfirst_N75182 := 1
             repeat {
-                if (jfirst_N75155 = 0) then {
+                if (jfirst_N75182 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75155 := 0
+                jfirst_N75182 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }
@@ -232,12 +232,12 @@ procedure ImageArrayBaseRotationAnimation__m_close_0(this)
         l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         
             l_index := 0
-            jfirst_N75324 := 1
+            jfirst_N75351 := 1
             repeat {
-                if (jfirst_N75324 = 0) then {
+                if (jfirst_N75351 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75324 := 0
+                jfirst_N75351 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -257,7 +257,7 @@ procedure ImageArrayBaseRotationAnimation__m_close_0(this)
    return 0
 end
 procedure ImageArrayBaseRotationAnimation__m_finalize_0(this)
-   local l_disposalUtil, l_size2, l_index, jfirst_N75613, l_size, jfirst_N75782
+   local l_disposalUtil, l_size2, l_index, jfirst_N75640, l_size, jfirst_N75809
         l_disposalUtil := DisposalUtil__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -265,12 +265,12 @@ procedure ImageArrayBaseRotationAnimation__m_finalize_0(this)
         l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         
             l_index := 0
-            jfirst_N75613 := 1
+            jfirst_N75640 := 1
             repeat {
-                if (jfirst_N75613 = 0) then {
+                if (jfirst_N75640 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75613 := 0
+                jfirst_N75640 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }
@@ -285,12 +285,12 @@ procedure ImageArrayBaseRotationAnimation__m_finalize_0(this)
         l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         
             l_index := 0
-            jfirst_N75782 := 1
+            jfirst_N75809 := 1
             repeat {
-                if (jfirst_N75782 = 0) then {
+                if (jfirst_N75809 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75782 := 0
+                jfirst_N75809 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

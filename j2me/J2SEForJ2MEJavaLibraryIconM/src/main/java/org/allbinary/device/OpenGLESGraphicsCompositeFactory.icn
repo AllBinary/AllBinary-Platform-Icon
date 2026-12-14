@@ -72,7 +72,7 @@ procedure OpenGLESGraphicsCompositeFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure OpenGLESGraphicsCompositeFactory__m_set_1__pO(this, p_openGLESGraphicsFactory)
+procedure OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this, p_openGLESGraphicsFactory)
    local l_openGLESGraphicsFactory
     l_openGLESGraphicsFactory := p_openGLESGraphicsFactory
         OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)

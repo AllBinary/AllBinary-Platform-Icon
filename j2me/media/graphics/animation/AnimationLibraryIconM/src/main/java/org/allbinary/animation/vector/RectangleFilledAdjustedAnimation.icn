@@ -44,7 +44,7 @@ procedure RectangleFilledAdjustedAnimation__init_5(this, p_width, p_height, p_of
         RectangleFilledAdjustedAnimation__initFields(this)
         RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX)
         RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
@@ -66,7 +66,7 @@ procedure RectangleFilledAdjustedAnimation__m_nextFrame_0(this)
     return 0
    return 0
 end
-procedure RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure RectangleFilledAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x
@@ -75,7 +75,7 @@ procedure RectangleFilledAdjustedAnimation__m_paintXY_3__pOII(this, p_graphics, 
         if (jexc ~= 0) then {
             return 0
         }
-        RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
+        RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this))), ji((l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this))))
         if (jexc ~= 0) then {
             return 0
         }
@@ -101,10 +101,10 @@ procedure RectangleFilledAdjustedAnimation__m_getBasicColorP_0(this)
     return 0
    return 0
 end
-procedure RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
-        RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor)
+        RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }

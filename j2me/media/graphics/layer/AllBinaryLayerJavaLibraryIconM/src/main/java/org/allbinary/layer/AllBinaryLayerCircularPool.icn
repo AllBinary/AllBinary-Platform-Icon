@@ -49,7 +49,7 @@ procedure AllBinaryLayerCircularPool__new_0()
     return this
    return 0
 end
-procedure AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this, p_allbinaryLayerFactoryInterface, p_total)
+procedure AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(this, p_allbinaryLayerFactoryInterface, p_total)
    local l_allbinaryLayerFactoryInterface, l_total, l_localIndex, jfirst_N66933
     l_allbinaryLayerFactoryInterface := p_allbinaryLayerFactoryInterface
     l_total := p_total

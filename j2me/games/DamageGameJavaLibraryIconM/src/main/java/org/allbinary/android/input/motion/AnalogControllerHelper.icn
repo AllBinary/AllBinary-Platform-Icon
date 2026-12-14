@@ -73,7 +73,7 @@ procedure AnalogControllerHelper__new_1(p_reduceTimeFactor)
     return this
    return 0
 end
-procedure AnalogControllerHelper__m_right_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+procedure AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
    local l_collidableDestroyableDamageableLayer, l_xAnalogValue
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
     l_xAnalogValue := p_xAnalogValue
@@ -87,7 +87,7 @@ procedure AnalogControllerHelper__m_right_2__pOI(this, p_collidableDestroyableDa
     return 0
    return 0
 end
-procedure AnalogControllerHelper__m_left_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+procedure AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
    local l_collidableDestroyableDamageableLayer, l_xAnalogValue
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
     l_xAnalogValue := p_xAnalogValue
@@ -101,7 +101,7 @@ procedure AnalogControllerHelper__m_left_2__pOI(this, p_collidableDestroyableDam
     return 0
    return 0
 end
-procedure AnalogControllerHelper__m_up_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+procedure AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
    local l_collidableDestroyableDamageableLayer, l_xAnalogValue
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
     l_xAnalogValue := p_xAnalogValue
@@ -115,7 +115,7 @@ procedure AnalogControllerHelper__m_up_2__pOI(this, p_collidableDestroyableDamag
     return 0
    return 0
 end
-procedure AnalogControllerHelper__m_down_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+procedure AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
    local l_collidableDestroyableDamageableLayer, l_xAnalogValue
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer
     l_xAnalogValue := p_xAnalogValue

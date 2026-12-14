@@ -82,14 +82,14 @@ procedure AdvancedRTSGameLayer__init_18(this, p_remoteInfo, p_parentLayer, p_adv
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setWaypointBehavior_1__hO(this, WaypointBehaviorBase__new_0())
+        jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this, WaypointBehaviorBase__new_0())
         if (jexc ~= 0) then {
             return 0
         }
         AdvancedRTSGameLayer__uset_shakeListener(this, jgetf_shakeListener(l_advancedRTSProperties))
         AdvancedRTSGameLayer__uset_vibration(this, jgetf_vibration(l_advancedRTSProperties))
         AdvancedRTSGameLayer__uset_duration(this, jgetf_duration(l_advancedRTSProperties))
-        jm_setParentLayer_1__hO(this, l_parentLayer)
+        jm_setParentLayer_1__hO__xPathFindingLayerInterface(this, l_parentLayer)
         if (jexc ~= 0) then {
             return 0
         }
@@ -107,10 +107,10 @@ procedure AdvancedRTSGameLayer__new_18(p_remoteInfo, p_parentLayer, p_advancedRT
     return this
    return 0
 end
-procedure AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface)
+procedure AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
    local l_geographicMapInterface
     l_geographicMapInterface := p_geographicMapInterface
-        RTSLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface)
+        RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -121,7 +121,7 @@ procedure AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this, p_geographi
     return 0
    return 0
 end
-procedure AdvancedRTSGameLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterface)
+procedure AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface)
    local l_rtsPlayerLayerInterface, l_advancedRTSPlayerLayerInterface
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface
         l_advancedRTSPlayerLayerInterface := l_rtsPlayerLayerInterface
@@ -139,14 +139,14 @@ procedure AdvancedRTSGameLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInt
     return 0
    return 0
 end
-procedure AdvancedRTSGameLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
+procedure AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface)
    local l_rtsPlayerLayerInterface
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface
-        RTSLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface)
+        RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_initVisibility_1__hO(this, l_rtsPlayerLayerInterface)
+        jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -190,7 +190,7 @@ procedure AdvancedRTSGameLayer__m_getParentLayer_0(this)
     return 0
    return 0
 end
-procedure AdvancedRTSGameLayer__m_setParentLayer_1__pO(this, p_parentLayer)
+procedure AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface(this, p_parentLayer)
    local l_parentLayer
     l_parentLayer := p_parentLayer
         AdvancedRTSGameLayer__uset_parentLayer(this, l_parentLayer)
@@ -202,7 +202,7 @@ procedure AdvancedRTSGameLayer__m_getWaypointBehavior_0(this)
     return 0
    return 0
 end
-procedure AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO(this, p_unitWaypointHelper)
+procedure AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase(this, p_unitWaypointHelper)
    local l_unitWaypointHelper
     l_unitWaypointHelper := p_unitWaypointHelper
         AdvancedRTSGameLayer__uset_waypointBehaviorBase(this, l_unitWaypointHelper)
@@ -244,7 +244,7 @@ procedure AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0(this)
     return 0
    return 0
 end
-procedure AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition)
+procedure AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition)
    local l_allbinaryLayer, l_cellPosition, l_geographicMapCellPosition, l_buildingDirection, l_angleInfo, l_angle, l_gameKeyEventFactory
     l_allbinaryLayer := p_allbinaryLayer
     l_cellPosition := p_cellPosition
@@ -252,7 +252,7 @@ procedure AdvancedRTSGameLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p
         if (jexc ~= 0) then {
             return 0
         }
-        l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+        l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
         if (jexc ~= 0) then {
             return 0
         }
@@ -402,7 +402,7 @@ procedure AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(
         if (jexc ~= 0) then {
             return 0
         }
-        jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
+        jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -449,7 +449,7 @@ procedure AdvancedRTSGameLayer__m_setSelected_1__pZ(this, p_selected)
     return 0
    return 0
 end
-procedure AdvancedRTSGameLayer__m_onDestroyed_1__pO(this, p_destroyedEvent)
+procedure AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent(this, p_destroyedEvent)
    local l_destroyedEvent, l_layerInterface, l_waypoint, l_e
     l_destroyedEvent := p_destroyedEvent
         repeat {

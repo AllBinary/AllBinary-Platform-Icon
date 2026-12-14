@@ -53,7 +53,7 @@ procedure CollisionHelper__new_1(p_sourceLayerInterface)
     return this
    return 0
 end
-procedure CollisionHelper__m_isCollidable_1__pO(this, p_layerInterface)
+procedure CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this, p_layerInterface)
    local l_layerInterface
     l_layerInterface := p_layerInterface
         return 1
@@ -65,7 +65,7 @@ procedure CollisionHelper__m_getOwnerLayerInterface_0(this)
     return 0
    return 0
 end
-procedure CollisionHelper__m_setOwnerLayerInterface_1__pO(this, p_sourceLayerInterface)
+procedure CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface)
    local l_sourceLayerInterface
     l_sourceLayerInterface := p_sourceLayerInterface
         CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface)

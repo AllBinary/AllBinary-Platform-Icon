@@ -51,7 +51,7 @@ procedure TopULayerBounds__new_1(p_rectangle)
     return this
    return 0
 end
-procedure TopULayerBounds__m_visit_1__pO(this, p_boundsVisitorInterface)
+procedure TopULayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this, p_boundsVisitorInterface)
    local l_boundsVisitorInterface
     l_boundsVisitorInterface := p_boundsVisitorInterface
         if (jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this))) then {

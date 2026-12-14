@@ -83,7 +83,7 @@ procedure MapSelectionGameInputProcessor__m_process_0(this)
     return 0
    return 0
 end
-procedure MapSelectionGameInputProcessor__m_onInput_1__pO(this, p_list)
+procedure MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_size, l_index, jfirst_N85961, l_anyType, l_key, l_selectedIndex
     l_list := p_list
         l_size := jm_size_0(l_list)
@@ -105,7 +105,7 @@ procedure MapSelectionGameInputProcessor__m_onInput_1__pO(this, p_list)
             if (jexc ~= 0) then {
                 break
             }
-            l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if (jexc ~= 0) then {
                 break
             }
@@ -132,7 +132,7 @@ procedure MapSelectionGameInputProcessor__m_onInput_1__pO(this, p_list)
                         if (jexc ~= 0) then {
                             break
                         }
-                        jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this))
+                        jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this))
                         if (jexc ~= 0) then {
                             break
                         }
@@ -156,7 +156,7 @@ procedure MapSelectionGameInputProcessor__m_onInput_1__pO(this, p_list)
     return 0
    return 0
 end
-procedure MapSelectionGameInputProcessor__m_processInput_1__pO(this, p_layerManager)
+procedure MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager)
    local l_layerManager
     l_layerManager := p_layerManager
     return 0

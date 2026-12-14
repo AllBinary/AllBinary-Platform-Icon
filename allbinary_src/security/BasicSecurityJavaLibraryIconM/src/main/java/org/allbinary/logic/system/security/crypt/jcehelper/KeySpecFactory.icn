@@ -81,7 +81,7 @@ procedure KeySpecFactory__new_0()
     return this
    return 0
 end
-procedure KeySpecFactory__m_getInstance_2__pSA(this, p_algorithm, p_keyData)
+procedure KeySpecFactory__m_getInstance_2__pSA__xString_byteA(this, p_algorithm, p_keyData)
    local l_algorithm, l_keyData, l_tsUtil, l_e, l_commonStrings
     l_algorithm := p_algorithm
     l_keyData := p_keyData

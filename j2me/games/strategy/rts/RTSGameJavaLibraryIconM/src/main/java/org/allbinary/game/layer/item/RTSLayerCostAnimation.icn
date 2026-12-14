@@ -83,7 +83,7 @@ procedure RTSLayerCostAnimation__new_2(p_image, p_layerInterfaceFactoryInterface
     return this
    return 0
 end
-procedure RTSLayerCostAnimation__m_updateMeasurement_1__pO(this, p_graphics)
+procedure RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -105,7 +105,7 @@ procedure RTSLayerCostAnimation__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure RTSLayerCostAnimation__m_onEvent_1__pO(this, p_event)
+procedure RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject(this, p_event)
    local l_event
     l_event := p_event
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -115,7 +115,7 @@ procedure RTSLayerCostAnimation__m_onEvent_1__pO(this, p_event)
     return 0
    return 0
 end
-procedure RTSLayerCostAnimation__m_onTechEvent_1__pO(this, p_event)
+procedure RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject(this, p_event)
    local l_event, l_e, l_commonStrings
     l_event := p_event
         repeat {
@@ -156,16 +156,16 @@ procedure RTSLayerCostAnimation__m_update_0(this)
     return 0
    return 0
 end
-procedure RTSLayerCostAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y, l_adjustedCostY, l_xa
     l_graphics := p_graphics
     l_x := p_x
     l_y := p_y
-        jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        Animation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y)
+        Animation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
         if (jexc ~= 0) then {
             return 0
         }

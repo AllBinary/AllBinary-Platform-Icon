@@ -54,7 +54,7 @@ procedure MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO(p_titl
         if (jexc ~= 0) then {
             return 0
         }
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
         if (jexc ~= 0) then {
             return 0
         }
@@ -96,7 +96,7 @@ procedure MultipleScrollSelectionHorizontalForm__new_6(p_title, p_items, p_formP
     return this
    return 0
 end
-procedure MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this, p_graphics)
+procedure MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
         jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this))
@@ -110,11 +110,11 @@ procedure MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this, p_graphi
     return 0
    return 0
 end
-procedure MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this, p_rectangle, p_formType)
+procedure MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(this, p_rectangle, p_formType)
    local l_rectangle, l_formType, l_formTypeFactory
     l_rectangle := p_rectangle
     l_formType := p_formType
-        ScrollSelectionForm__m_init_2__hOO(this, l_rectangle, l_formType)
+        ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
         if (jexc ~= 0) then {
             return 0
         }
@@ -142,7 +142,7 @@ procedure MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this, p_rectangle
     return 0
    return 0
 end
-procedure MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this, p_graphics)
+procedure MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -160,18 +160,18 @@ procedure MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this,
     return 0
    return 0
 end
-procedure MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy)
+procedure MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy)
    local l_graphics, l_index, l_item, l_dx, l_dy, l_dx2
     l_graphics := p_graphics
     l_index := p_index
     l_item := p_item
     l_dx := p_dx
     l_dy := p_dy
-        l_dx2 := ji((jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this)))
+        l_dx2 := ji((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this)))
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+        jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
         if (jexc ~= 0) then {
             return 0
         }
@@ -180,18 +180,18 @@ procedure MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(thi
     return 0
    return 0
 end
-procedure MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy)
+procedure MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy)
    local l_graphics, l_index, l_item, l_dx, l_dy
     l_graphics := p_graphics
     l_index := p_index
     l_item := p_item
     l_dx := p_dx
     l_dy := p_dy
-        jm_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_dx, l_dy)
+        jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
+        jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this), l_graphics, l_index, l_dx, l_dy)
         if (jexc ~= 0) then {
             return 0
         }
@@ -204,11 +204,11 @@ procedure MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this)
     return 0
    return 0
 end
-procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
-   local l_graphics, l_start, l_size, l_dx, l_dy, l_item, l_index, jfirst_N77537, l_e
+procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this, p_graphics)
+   local l_graphics, l_start, l_size, l_dx, l_dy, l_item, l_index, jfirst_N77557, l_e
     l_graphics := p_graphics
         repeat {
-            jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
             if (jexc ~= 0) then {
                 break
             }
@@ -222,7 +222,7 @@ procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
             }
             l_dx := MultipleScrollSelectionHorizontalForm__uget_x(this)
             l_dy := MultipleScrollSelectionHorizontalForm__uget_y(this)
-            jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
+            jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
             if (jexc ~= 0) then {
                 break
             }
@@ -233,12 +233,12 @@ procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
             l_item := 0
             
                 l_index := l_start
-                jfirst_N77537 := 1
+                jfirst_N77557 := 1
                 repeat {
-                    if (jfirst_N77537 = 0) then {
+                    if (jfirst_N77557 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N77537 := 0
+                    jfirst_N77557 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -256,7 +256,7 @@ procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
                         }
                     }
                 }
-                l_dx := jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
+                l_dx := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
                 if (jexc ~= 0) then {
                     break
                 }

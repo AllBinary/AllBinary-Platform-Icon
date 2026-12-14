@@ -58,7 +58,7 @@ procedure TileLayerItem__new_6(p_label, p_tiledLayer, p_layout, p_altText, p_bac
     return this
    return 0
 end
-procedure TileLayerItem__m_setOwner_1__pO(this, p_owner)
+procedure TileLayerItem__m_setOwner_1__pO__xScreen(this, p_owner)
    local l_owner
     l_owner := p_owner
     return 0
@@ -98,7 +98,7 @@ procedure TileLayerItem__m_getPrefContentWidth_1__pI(this, p_height)
     return 0
    return 0
 end
-procedure TileLayerItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x
@@ -107,14 +107,14 @@ procedure TileLayerItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics)
+        jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure TileLayerItem__m_paintUnselected_3__pOII(this, p_graphics, p_x, p_y)
+procedure TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x

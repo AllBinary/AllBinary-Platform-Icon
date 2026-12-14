@@ -104,7 +104,7 @@ procedure HighScoreNamePersistanceSingleton__m_clear_0(this)
     return 0
    return 0
 end
-procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClientInformation, p_gameInfo)
+procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(this, p_abeClientInformation, p_gameInfo)
    local l_abeClientInformation, l_gameInfo, l_size, l_index, jfirst_N72793, l_integer
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
@@ -127,7 +127,7 @@ procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClien
             if (jexc ~= 0) then {
                 break
             }
-            jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
+            jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
             if (jexc ~= 0) then {
                 break
             }
@@ -142,14 +142,14 @@ procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClien
     return 0
    return 0
 end
-procedure HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this, p_abeClientInformation)
+procedure HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
    local l_abeClientInformation
     l_abeClientInformation := p_abeClientInformation
-        return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
+        return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
     return 0
    return 0
 end
-procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this, p_abeClientInformation, p_gameInfo, p_deleteId)
+procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(this, p_abeClientInformation, p_gameInfo, p_deleteId)
    local l_abeClientInformation, l_gameInfo, l_deleteId, l_recordStore, l_e, jsave_N73241
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
@@ -160,7 +160,7 @@ procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this, p_abeClientI
             if (jexc ~= 0) then {
                 break
             }
-            l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+            l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
             if (jexc ~= 0) then {
                 break
             }
@@ -204,7 +204,7 @@ procedure HighScoreNamePersistanceSingleton__m_getIds_0(this)
     return 0
    return 0
 end
-procedure HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformation, p_gameInfo)
+procedure HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(this, p_abeClientInformation, p_gameInfo)
    local l_abeClientInformation, l_gameInfo, l_recordStore, l_LOADING_ID, l_recordEnum, l_smallIntegerSingletonFactory, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_e, jsave_N73788
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
@@ -212,7 +212,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInfo
         repeat {
             if (HighScoreNamePersistanceSingleton__uget_name(this) = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) then {
                 l_LOADING_ID := jr_str(jr_lit(jls_4d41178d8c7b5adc))
-                l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+                l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -236,7 +236,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInfo
                     if (jexc ~= 0) then {
                         break
                     }
-                    l_recordAsBytes := jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
+                    l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
                     if (jexc ~= 0) then {
                         break
                     }
@@ -271,7 +271,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInfo
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
             l_e := jexc
             jexc := 0
-            jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
+            jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -316,7 +316,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInfo
     return 0
    return 0
 end
-procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInformation, p_gameInfo, p_name)
+procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(this, p_abeClientInformation, p_gameInfo, p_name)
    local l_abeClientInformation, l_gameInfo, l_name, l_recordStore, l_byteArrayOutputStream, l_outputStream, l_savedGameBytes, l_e, jsave_N75197
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
@@ -327,7 +327,7 @@ procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInf
             if (jexc ~= 0) then {
                 break
             }
-            l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+            l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
             if (jexc ~= 0) then {
                 break
             }
@@ -347,7 +347,7 @@ procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInf
             if (jexc ~= 0) then {
                 break
             }
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
             if (jexc ~= 0) then {
                 break
             }

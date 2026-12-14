@@ -75,7 +75,7 @@ procedure StringMaker__m_appendchar_1__pC(this, p_c)
     return 0
    return 0
 end
-procedure StringMaker__m_appendCharArray_3__pAII(this, p_charArray, p_start, p_end)
+procedure StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this, p_charArray, p_start, p_end)
    local l_charArray, l_start, l_end, l_index, jfirst_N67312
     l_charArray := p_charArray
     l_start := p_start

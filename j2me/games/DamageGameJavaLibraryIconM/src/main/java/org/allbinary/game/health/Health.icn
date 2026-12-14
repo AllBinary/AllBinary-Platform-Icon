@@ -243,7 +243,7 @@ procedure Health__m_getHealth_0(this)
     return 0
    return 0
 end
-procedure Health__m_addListener_1__pO(this, p_healthGraphic)
+procedure Health__m_addListener_1__pO__xHealthListenerInterface(this, p_healthGraphic)
    local l_healthGraphic
     l_healthGraphic := p_healthGraphic
         Health__uset_healthListenerInterface(this, l_healthGraphic)

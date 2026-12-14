@@ -72,7 +72,7 @@ procedure LayerDistanceUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure LayerDistanceUtil__m_getDistance_2__pOO(this, p_layerInterface, p_layerInterface2)
+procedure LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(this, p_layerInterface, p_layerInterface2)
    local l_layerInterface, l_layerInterface2, l_dx, l_dy
     l_layerInterface := p_layerInterface
     l_layerInterface2 := p_layerInterface2
@@ -88,7 +88,7 @@ procedure LayerDistanceUtil__m_getDistance_2__pOO(this, p_layerInterface, p_laye
     return 0
    return 0
 end
-procedure LayerDistanceUtil__m_getDistance3D_2__pOO(this, p_layerInterface, p_layerInterface2)
+procedure LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(this, p_layerInterface, p_layerInterface2)
    local l_layerInterface, l_layerInterface2, l_dx, l_dy, l_dz
     l_layerInterface := p_layerInterface
     l_layerInterface2 := p_layerInterface2
@@ -108,7 +108,7 @@ procedure LayerDistanceUtil__m_getDistance3D_2__pOO(this, p_layerInterface, p_la
     return 0
    return 0
 end
-procedure LayerDistanceUtil__m_getDistanceAt_2__pOO(this, p_layerInterface, p_point)
+procedure LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(this, p_layerInterface, p_point)
    local l_layerInterface, l_point, l_dx, l_dy
     l_layerInterface := p_layerInterface
     l_point := p_point

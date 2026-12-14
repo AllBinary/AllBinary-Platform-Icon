@@ -54,7 +54,7 @@ procedure ImmutableBasicArrayList__new_2(p_name, p_size)
     return this
    return 0
 end
-procedure ImmutableBasicArrayList__m_add_1__pO(this, p_e)
+procedure ImmutableBasicArrayList__m_add_1__pO__xAny(this, p_e)
    local l_e
     l_e := p_e
         ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
@@ -65,7 +65,7 @@ procedure ImmutableBasicArrayList__m_add_1__pO(this, p_e)
     return 0
    return 0
 end
-procedure ImmutableBasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
+procedure ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this, p_index, p_element)
    local l_index, l_element
     l_index := p_index
     l_element := p_element

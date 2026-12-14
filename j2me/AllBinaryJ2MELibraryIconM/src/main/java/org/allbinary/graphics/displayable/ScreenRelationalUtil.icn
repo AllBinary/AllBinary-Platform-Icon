@@ -53,7 +53,7 @@ procedure ScreenRelationalUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure ScreenRelationalUtil__m_getScaleImage_1__pO(this, p_image)
+procedure ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(this, p_image)
    local l_image
     l_image := p_image
         return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image))

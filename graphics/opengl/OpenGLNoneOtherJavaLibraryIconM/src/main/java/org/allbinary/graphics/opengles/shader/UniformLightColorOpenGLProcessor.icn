@@ -52,7 +52,7 @@ procedure UniformLightColorOpenGLProcessor__new_2(p_shaderComposite, p_handleInd
     return this
    return 0
 end
-procedure UniformLightColorOpenGLProcessor__m_process_2__pOO(this, p_gl, p_unused)
+procedure UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_unused)
    local l_gl, l_unused
     l_gl := p_gl
     l_unused := p_unused

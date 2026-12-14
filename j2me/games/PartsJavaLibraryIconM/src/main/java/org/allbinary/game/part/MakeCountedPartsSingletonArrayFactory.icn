@@ -76,7 +76,7 @@ procedure MakeCountedPartsSingletonArrayFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partInterfaceArray)
+procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this, p_partInterfaceArray)
    local l_partInterfaceArray, l_index, jfirst_N69594, l_countedBasicArrayList, l_layerInterfaceFactoryInterface, l_size, jfirst_N69846, l_stringBuffer, l_commonStrings, l_newPartInterfaceArray, l_newSize, jfirst_N70449
     l_partInterfaceArray := p_partInterfaceArray
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
@@ -126,7 +126,7 @@ procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_part
             if (jexc ~= 0) then {
                 break
             }
-            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+            jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
             if (jexc ~= 0) then {
                 break
             }

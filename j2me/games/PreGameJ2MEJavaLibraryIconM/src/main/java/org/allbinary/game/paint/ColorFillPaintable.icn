@@ -56,7 +56,7 @@ procedure ColorFillPaintable__new_1(p_basicColor)
     return this
    return 0
 end
-procedure ColorFillPaintable__m_paint_1__pO(this, p_graphics)
+procedure ColorFillPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
         jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this))

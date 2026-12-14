@@ -124,7 +124,7 @@ procedure ApplicationConfiguration__m_write_0(this)
     return 0
    return 0
 end
-procedure ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
+procedure ApplicationConfiguration__m_update_1__pO__xFeature(this, p_gameFeature)
    local l_gameFeature, l_features
     l_gameFeature := p_gameFeature
         if (l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())) then {
@@ -132,7 +132,7 @@ procedure ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
             if (jexc ~= 0) then {
                 return 0
             }
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
                 if (jm_isFullscreen_0(this) = 0) then {
                     jm_setFullscreen_1__hZ(this, 1)
                     if (jexc ~= 0) then {

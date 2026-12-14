@@ -72,7 +72,7 @@ procedure LockedUtil__m_isLocked_0(this)
     return 0
    return 0
 end
-procedure LockedUtil__m_isLockedFeature_1__pO(this, p_lockableFeatrue)
+procedure LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this, p_lockableFeatrue)
    local l_lockableFeatrue
     l_lockableFeatrue := p_lockableFeatrue
         return 1

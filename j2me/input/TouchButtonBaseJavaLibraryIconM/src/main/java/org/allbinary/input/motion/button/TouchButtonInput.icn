@@ -77,7 +77,7 @@ procedure TouchButtonInput__new_2(p_id, p_name)
     return this
    return 0
 end
-procedure TouchButtonInput__m_update_1__pO(this, p_inputToGameKeyMapping)
+procedure TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
    local l_inputToGameKeyMapping, l_gameKey, l_e, l_commonStrings
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
         repeat {

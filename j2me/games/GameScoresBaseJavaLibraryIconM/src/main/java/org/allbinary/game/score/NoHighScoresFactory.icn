@@ -77,7 +77,7 @@ procedure NoHighScoresFactory__new_0()
     return this
    return 0
 end
-procedure NoHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResultsListener)
+procedure NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this, p_gameInfo, p_highScoresResultsListener)
    local l_gameInfo, l_highScoresResultsListener
     l_gameInfo := p_gameInfo
     l_highScoresResultsListener := p_highScoresResultsListener

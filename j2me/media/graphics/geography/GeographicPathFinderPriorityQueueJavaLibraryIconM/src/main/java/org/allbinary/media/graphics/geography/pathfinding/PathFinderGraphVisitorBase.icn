@@ -48,7 +48,7 @@ procedure PathFinderGraphVisitorBase__new_0()
     return this
    return 0
 end
-procedure PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList)
+procedure PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList)
    local l_graph, l_startPathFindingNodeList, l_endPathFindingNodeList
     l_graph := p_graph
     l_startPathFindingNodeList := p_startPathFindingNodeList
@@ -60,7 +60,7 @@ procedure PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPath
     return 0
    return 0
 end
-procedure PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList)
+procedure PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList)
    local l_startPathFindingNodeList, l_endPathFindingNodeList, l_pathList
     l_startPathFindingNodeList := p_startPathFindingNodeList
     l_endPathFindingNodeList := p_endPathFindingNodeList
@@ -72,7 +72,7 @@ procedure PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFinding
     return 0
    return 0
 end
-procedure PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath)
+procedure PathFinderGraphVisitorBase__m_isValid_1__pO__xAny(this, p_graphPath)
    local l_graphPath
     l_graphPath := p_graphPath
         jthrow(RuntimeException__new_0())
@@ -82,7 +82,7 @@ procedure PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath)
     return 0
    return 0
 end
-procedure PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(this, p_graphPath)
+procedure PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny(this, p_graphPath)
    local l_graphPath
     l_graphPath := p_graphPath
         jthrow(RuntimeException__new_0())

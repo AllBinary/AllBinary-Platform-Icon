@@ -392,7 +392,7 @@ procedure PCKeyFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isSubmission_1__pO(this, p_input)
+procedure PCKeyFactory__m_isSubmission_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = PCKeyFactory__uget_ENTER(this)) then {
@@ -402,7 +402,7 @@ procedure PCKeyFactory__m_isSubmission_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isDelete_1__pO(this, p_input)
+procedure PCKeyFactory__m_isDelete_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = PCKeyFactory__uget_DEL(this)) then {
@@ -412,7 +412,7 @@ procedure PCKeyFactory__m_isDelete_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isBackSpace_1__pO(this, p_input)
+procedure PCKeyFactory__m_isBackSpace_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = PCKeyFactory__uget_BACK_SPACE(this)) then {
@@ -422,7 +422,7 @@ procedure PCKeyFactory__m_isBackSpace_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isUp_1__pO(this, p_input)
+procedure PCKeyFactory__m_isUp_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (if (l_input = PCKeyFactory__uget_DPAD_UP(this)) then &null else (l_input = PCKeyFactory__uget_DPAD_UP2(this))) then {
@@ -432,7 +432,7 @@ procedure PCKeyFactory__m_isUp_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isDown_1__pO(this, p_input)
+procedure PCKeyFactory__m_isDown_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (if (l_input = PCKeyFactory__uget_DPAD_DOWN(this)) then &null else (l_input = PCKeyFactory__uget_DPAD_DOWN2(this))) then {
@@ -442,7 +442,7 @@ procedure PCKeyFactory__m_isDown_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isLeft_1__pO(this, p_input)
+procedure PCKeyFactory__m_isLeft_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (if (l_input = PCKeyFactory__uget_DPAD_LEFT(this)) then &null else (l_input = PCKeyFactory__uget_DPAD_LEFT2(this))) then {
@@ -452,7 +452,7 @@ procedure PCKeyFactory__m_isLeft_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isRight_1__pO(this, p_input)
+procedure PCKeyFactory__m_isRight_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (if (l_input = PCKeyFactory__uget_DPAD_RIGHT(this)) then &null else (l_input = PCKeyFactory__uget_DPAD_RIGHT2(this))) then {
@@ -462,7 +462,7 @@ procedure PCKeyFactory__m_isRight_1__pO(this, p_input)
     return 0
    return 0
 end
-procedure PCKeyFactory__m_isEnter_1__pO(this, p_input)
+procedure PCKeyFactory__m_isEnter_1__pO__xInput(this, p_input)
    local l_input
     l_input := p_input
         if (l_input = PCKeyFactory__uget_ENTER(this)) then {

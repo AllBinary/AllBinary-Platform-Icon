@@ -61,7 +61,7 @@ procedure ABStringComponent__m_getForegroundBasicColor_0(this)
     return 0
    return 0
 end
-procedure ABStringComponent__m_setForegroundBasicColor_1__pO(this, p_foregroundBasicColor)
+procedure ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(this, p_foregroundBasicColor)
    local l_foregroundBasicColor
     l_foregroundBasicColor := p_foregroundBasicColor
     return 0

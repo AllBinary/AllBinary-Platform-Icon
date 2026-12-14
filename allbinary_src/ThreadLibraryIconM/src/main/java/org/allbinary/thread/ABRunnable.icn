@@ -53,7 +53,7 @@ procedure ABRunnable__new_0()
     return this
    return 0
 end
-procedure ABRunnable__m_setThread_1__pO(this, p_thread)
+procedure ABRunnable__m_setThread_1__pO__xThread(this, p_thread)
    local l_thread
     l_thread := p_thread
     return 0

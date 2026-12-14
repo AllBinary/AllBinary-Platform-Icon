@@ -80,7 +80,7 @@ procedure TimeUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure TimeUtil__m_setCalendar_5__pOSSSS(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString)
+procedure TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString)
    local l_calendar, l_yearString, l_monthString, l_dayString, l_hourString, l_year, l_month, l_day, l_hour
     l_calendar := p_calendar
     l_yearString := p_yearString
@@ -110,7 +110,7 @@ procedure TimeUtil__m_setCalendar_5__pOSSSS(this, p_calendar, p_yearString, p_mo
     return 0
    return 0
 end
-procedure TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString, p_minuteString, p_secondString)
+procedure TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this, p_calendar, p_yearString, p_monthString, p_dayString, p_hourString, p_minuteString, p_secondString)
    local l_calendar, l_yearString, l_monthString, l_dayString, l_hourString, l_minuteString, l_secondString, l_year, l_month, l_day, l_hour, l_minute, l_second
     l_calendar := p_calendar
     l_yearString := p_yearString
@@ -150,7 +150,7 @@ procedure TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this, p_calendar, p_yearSt
     return 0
    return 0
 end
-procedure TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this, p_calendar, p_yearsString, p_monthsString, p_daysString, p_hoursString, p_minutesString, p_secondsString)
+procedure TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this, p_calendar, p_yearsString, p_monthsString, p_daysString, p_hoursString, p_minutesString, p_secondsString)
    local l_calendar, l_yearsString, l_monthsString, l_daysString, l_hoursString, l_minutesString, l_secondsString, l_year, l_month, l_day, l_hour, l_minute, l_second
     l_calendar := p_calendar
     l_yearsString := p_yearsString

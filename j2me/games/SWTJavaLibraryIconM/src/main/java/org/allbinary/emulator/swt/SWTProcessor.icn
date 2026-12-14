@@ -73,7 +73,7 @@ procedure SWTProcessor__new_0()
     return this
    return 0
 end
-procedure SWTProcessor__m_process_1__pO(this, p_display)
+procedure SWTProcessor__m_process_1__pO__xEclipseDisplay(this, p_display)
    local l_display
     l_display := p_display
         jm_sleep_0(l_display)

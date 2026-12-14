@@ -62,13 +62,13 @@ procedure LayerBounds__m_getRectangleP_0(this)
     return 0
    return 0
 end
-procedure LayerBounds__m_visit_1__pO(this, p_boundsVisitorInterface)
+procedure LayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this, p_boundsVisitorInterface)
    local l_boundsVisitorInterface
     l_boundsVisitorInterface := p_boundsVisitorInterface
     return 0
    return 0
 end
-procedure LayerBounds__m_onEvent_1__pO(this, p_eventObject)
+procedure LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -78,7 +78,7 @@ procedure LayerBounds__m_onEvent_1__pO(this, p_eventObject)
     return 0
    return 0
 end
-procedure LayerBounds__m_onBoundsChangeEvent_1__pO(this, p_boundsChangeEvent)
+procedure LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent(this, p_boundsChangeEvent)
    local l_boundsChangeEvent
     l_boundsChangeEvent := p_boundsChangeEvent
         LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))

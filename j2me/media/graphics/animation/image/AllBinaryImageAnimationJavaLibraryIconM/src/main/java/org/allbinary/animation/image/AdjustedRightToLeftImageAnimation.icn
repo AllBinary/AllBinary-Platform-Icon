@@ -68,12 +68,12 @@ procedure AdjustedRightToLeftImageAnimation__m_init_2__pII(this, p_dx, p_dy)
     return 0
    return 0
 end
-procedure AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+procedure AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
    local l_graphics, l_x, l_y
     l_graphics := p_graphics
     l_x := p_x
     l_y := p_y
-        RightToLeftImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AdjustedRightToLeftImageAnimation__uget_dx(this))), ji((l_y + AdjustedRightToLeftImageAnimation__uget_dy(this))))
+        RightToLeftImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AdjustedRightToLeftImageAnimation__uget_dx(this))), ji((l_y + AdjustedRightToLeftImageAnimation__uget_dy(this))))
         if (jexc ~= 0) then {
             return 0
         }

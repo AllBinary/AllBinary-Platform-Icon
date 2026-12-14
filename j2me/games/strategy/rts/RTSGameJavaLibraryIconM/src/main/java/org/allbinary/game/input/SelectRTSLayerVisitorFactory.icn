@@ -68,7 +68,7 @@ procedure SelectRTSLayerVisitorFactory__new_0()
     return this
    return 0
 end
-procedure SelectRTSLayerVisitorFactory__m_create_1__pO(this, p_selectedRTSLayersPlayerGameInput)
+procedure SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(this, p_selectedRTSLayersPlayerGameInput)
    local l_selectedRTSLayersPlayerGameInput
     l_selectedRTSLayersPlayerGameInput := p_selectedRTSLayersPlayerGameInput
         return SelectRTSLayerVisitor__new_0()

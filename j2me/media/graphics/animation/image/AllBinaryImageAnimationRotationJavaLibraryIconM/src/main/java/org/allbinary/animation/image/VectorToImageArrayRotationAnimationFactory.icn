@@ -95,7 +95,7 @@ procedure VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0(this
     return 0
    return 0
 end
-procedure VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+procedure VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
    local l_scaleProperties
     l_scaleProperties := p_scaleProperties
     return 0

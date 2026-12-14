@@ -174,7 +174,7 @@ procedure OpenGLCapabilities__m_requireInitialization_0(this)
     return 0
    return 0
 end
-procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
+procedure OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this, p_gl)
    local l_gl, l_METHOD_NAME, l_features, l_openGLFeatureFactory, l_openGLImageSpecificFactory, l_stringBuffer, l_GL_SHADING_LANGUAGE_VERSION, l_startIndex, l_e, l_commonStrings, l_stringUtil, l_maxTextureSizeArray
     l_gl := p_gl
         l_METHOD_NAME := jr_str(jr_lit(jls_bbe89c68f33dede6))
@@ -320,7 +320,7 @@ procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
             }
             if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) ~= 0) then {
                 if (OpenGLCapabilities__uget_vertexBufferObjectSupport(this) ~= 0) then {
-                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                    jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                     if (jexc ~= 0) then {
                         break
                     }
@@ -341,7 +341,7 @@ procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
                     if (jexc ~= 0) then {
                         break
                     }
-                    jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                    jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                     if (jexc ~= 0) then {
                         break
                     }
@@ -359,7 +359,7 @@ procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 if (jexc ~= 0) then {
                     break
                 }
@@ -368,7 +368,7 @@ procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
             if (jexc ~= 0) then {
                 break
             }
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
             if (jexc ~= 0) then {
                 break
             }
@@ -397,7 +397,7 @@ procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
     return 0
    return 0
 end
-procedure OpenGLCapabilities__m_isExtension_1__pO(this, p_gameFeature)
+procedure OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this, p_gameFeature)
    local l_gameFeature, l_index
     l_gameFeature := p_gameFeature
         l_index := jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
@@ -504,7 +504,7 @@ procedure OpenGLCapabilities__m_isTextureSizeValid_1__pI(this, p_widthAndHeight)
    return 0
 end
 procedure OpenGLCapabilities__m_toString_0(this)
-   local l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N79144, l_e, l_commonStrings
+   local l_commonSeps, l_stringBuffer, l_tokenizer, l_list, l_size, l_index, jfirst_N80327, l_e, l_commonStrings
         l_commonSeps := CommonSeps__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -594,7 +594,7 @@ procedure OpenGLCapabilities__m_toString_0(this)
             if (jexc ~= 0) then {
                 break
             }
-            l_list := jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
+            l_list := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
             if (jexc ~= 0) then {
                 break
             }
@@ -604,12 +604,12 @@ procedure OpenGLCapabilities__m_toString_0(this)
             }
             
                 l_index := 0
-                jfirst_N79144 := 1
+                jfirst_N80327 := 1
                 repeat {
-                    if (jfirst_N79144 = 0) then {
+                    if (jfirst_N80327 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N79144 := 0
+                    jfirst_N80327 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

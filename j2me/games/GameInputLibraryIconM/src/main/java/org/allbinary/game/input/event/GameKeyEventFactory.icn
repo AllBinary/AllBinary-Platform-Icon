@@ -136,7 +136,7 @@ procedure GameKeyEventFactory__m_init_0(this)
     return 0
    return 0
 end
-procedure GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key)
+procedure GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this, p_anyType, p_key)
    local l_anyType, l_key, l_gameKeyEvent
     l_anyType := p_anyType
     l_key := p_key
@@ -148,7 +148,7 @@ procedure GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key
     return 0
    return 0
 end
-procedure GameKeyEventFactory__m_getInstanceForInput_2__pOO(this, p_anyType, p_input)
+procedure GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this, p_anyType, p_input)
    local l_anyType, l_input, l_gameKeyEvent
     l_anyType := p_anyType
     l_input := p_input

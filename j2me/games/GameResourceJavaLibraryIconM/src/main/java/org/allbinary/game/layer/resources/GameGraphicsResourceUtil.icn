@@ -134,11 +134,11 @@ procedure GameGraphicsResourceUtil__m_getString_0(this)
         } else if (jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)) ~= 0) then {
             l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
         }
-        return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+        return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
     return 0
    return 0
 end
-procedure GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this, p_graphicsFeature)
+procedure GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this, p_graphicsFeature)
    local l_graphicsFeature, l_stringBuffer, l_graphicsFeatureFactory, l_features
     l_graphicsFeature := p_graphicsFeature
         l_stringBuffer := StringMaker__new_0()

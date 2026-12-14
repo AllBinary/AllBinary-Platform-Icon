@@ -82,7 +82,7 @@ procedure CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanc
         if (jexc ~= 0) then {
             return 0
         }
-        return jm_createAnimation_1__hA(this, l_animationInterfaceArray)
+        return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray)
     return 0
    return 0
 end
@@ -93,7 +93,7 @@ procedure CompoundAnimationInterfaceFactory__m_createArray_1__pI(this, p_size)
     return 0
    return 0
 end
-procedure CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray)
+procedure CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this, p_animationInterfaceArray)
    local l_animationInterfaceArray
     l_animationInterfaceArray := p_animationInterfaceArray
         return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
@@ -105,7 +105,7 @@ procedure CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactory
     return 0
    return 0
 end
-procedure CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+procedure CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
    local l_scaleProperties, l_size, l_index, jfirst_N67688
     l_scaleProperties := p_scaleProperties
         l_size := jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
@@ -120,7 +120,7 @@ procedure CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_sca
                 if (not (l_index < l_size)) then {
                     break
                 }
-            jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
+            jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties)
             if (jexc ~= 0) then {
                 break
             }

@@ -61,7 +61,7 @@ procedure BouncyCastleProvider__new_0()
     return this
    return 0
 end
-procedure BouncyCastleProvider__m_setParameter_2__pSO(this, p_parameterName, p_parameter)
+procedure BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this, p_parameterName, p_parameter)
    local l_parameterName, l_parameter
     l_parameterName := p_parameterName
     l_parameter := p_parameter

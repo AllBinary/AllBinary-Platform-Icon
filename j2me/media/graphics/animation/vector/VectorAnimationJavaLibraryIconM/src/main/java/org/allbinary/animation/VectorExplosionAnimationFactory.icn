@@ -48,7 +48,7 @@ procedure VectorExplosionAnimationFactory__init_2(this, p_basicColor, p_animatio
     }
     VectorExplosionAnimationFactory__initFields(this)
         VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
@@ -66,7 +66,7 @@ procedure VectorExplosionAnimationFactory__new_2(p_basicColor, p_animationBehavi
     return this
    return 0
 end
-procedure VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
+procedure VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface)
    local l_animationInterface, l_vectorRotationAnimationInterface, l_frame, l_framePoints, l_points
     l_animationInterface := p_animationInterface
         l_vectorRotationAnimationInterface := l_animationInterface
@@ -86,7 +86,7 @@ procedure VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_
     return 0
    return 0
 end
-procedure VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
         VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor)

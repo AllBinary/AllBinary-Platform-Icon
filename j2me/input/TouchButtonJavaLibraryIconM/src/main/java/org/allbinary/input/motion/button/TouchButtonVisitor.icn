@@ -48,7 +48,7 @@ procedure TouchButtonVisitor__new_0()
     return this
    return 0
 end
-procedure TouchButtonVisitor__m_process_2__pOS(this, p_touchButtonInput, p_string)
+procedure TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this, p_touchButtonInput, p_string)
    local l_touchButtonInput, l_string
     l_touchButtonInput := p_touchButtonInput
     l_string := p_string

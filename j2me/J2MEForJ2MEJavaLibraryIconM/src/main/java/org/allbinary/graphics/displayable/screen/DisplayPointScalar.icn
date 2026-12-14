@@ -81,7 +81,7 @@ procedure DisplayPointScalar__m_processY_1__pI(this, p_value)
     return 0
    return 0
 end
-procedure DisplayPointScalar__m_process_1__pO(this, p_point)
+procedure DisplayPointScalar__m_process_1__pO__xGPoint(this, p_point)
    local l_point
     l_point := p_point
         return l_point

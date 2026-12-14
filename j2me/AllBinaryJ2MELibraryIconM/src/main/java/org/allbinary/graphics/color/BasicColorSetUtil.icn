@@ -68,7 +68,7 @@ procedure BasicColorSetUtil__new_0()
     return this
    return 0
 end
-procedure BasicColorSetUtil__m_setBasicColorP_2__pOO(this, p_graphics, p_basicColor)
+procedure BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this, p_graphics, p_basicColor)
    local l_graphics, l_basicColor
     l_graphics := p_graphics
     l_basicColor := p_basicColor
@@ -79,7 +79,7 @@ procedure BasicColorSetUtil__m_setBasicColorP_2__pOO(this, p_graphics, p_basicCo
     return 0
    return 0
 end
-procedure BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this, p_graphics, p_basicColor, p_value)
+procedure BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this, p_graphics, p_basicColor, p_value)
    local l_graphics, l_basicColor, l_value
     l_graphics := p_graphics
     l_basicColor := p_basicColor

@@ -14,11 +14,18 @@
 # Then icont -u -c translates the program (a syntax error fails) and icont -u -o jrun.bat links it to an icode file (no
 # executable: a small batch header and the icode, run by iconx.exe): an undeclared identifier (a procedure or a variable
 # nothing declares; icont only warns and exits 0), an unresolved link reference or any other output fails the module.
-# Then iconx runs it (Tier 3, as Unicon): main (IconProgramGenerator -clinits) runs every static initializer; a Java
-# exception one leaves is reported ("Icon static initializer X left exception E", every such line is printed here) and
-# reset, an Icon run-time error (nonzero exit) fails the module, and so does a run without the count line
-# "Icon static initializers run: N (K left an exception)" or "Icon program initialized". The run output is kept in
-# <object>/run.out.
+# Then iconx runs it (Tier 3; Icon integration s1 check strength, Io/BBC BASIC/Wave newt1 precedent): the generator's
+# output goes to a file (CR stripped) and its exit status is checked; it must print "Icon generator findings: 0",
+# "Icon static initializers to run: N" and a random "Icon check key: <32 hex>" line (new for every generation). main
+# (IconProgramGenerator -clinits) runs every static initializer; a Java exception one leaves is reported ("Icon static
+# initializer X left exception E (reset)", every such line is printed here) and reset, and the run goes on. The run
+# (stdin closed, timeout -k 10 ICON_RUN_TIMEOUT, default 1200 s) writes stdout to <object>/run.out and stderr to
+# <object>/run.err (CR stripped). The module passes only when iconx exits 0 (an Icon run-time error, stop(), exit(n) with
+# n != 0, a crash and a timeout give another status) and the last three non-empty lines of run.out are exactly
+# "Icon program initialized", the key line and "Icon static initializers run: N (K left an exception)" with N = the
+# generator's to-run count and K = the reset lines printed (exit(0) inside an initializer, a fake count or reset line
+# fail). main also fails the run (exit 1) when the runtime set up left an exception or an Icon run-time error was turned
+# into a failure (&error / &errornumber). No retries.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -114,67 +121,91 @@ short_tree="$(mktemp -d /tmp/iconXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xmx2g "$generator" . jprogram.icn -clinits)" || { echo "$generated"; exit 1; }
-echo "$generated" | grep -v -E '^Icon (missing class|unresolved|arity):' | head -20
-echo "$generated" | grep -E '^Icon (missing class|unresolved|arity):' | head -200
+
+fail() {
+    echo "Icon static initializer run failed: $artifact ($1)"
+    echo "Icon build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
+
+# The generator: output to a file (CR stripped), its own exit status
+java -Xmx2g "$generator" . jprogram.icn -clinits > "$object_dir/generator.raw" 2>&1
+gen_status=$?
+tr -d '\r' < "$object_dir/generator.raw" > "$object_dir/generator.out"
+grep -v -E '^Icon (missing class|unresolved|arity):' "$object_dir/generator.out" | head -20
+grep -E '^Icon (missing class|unresolved|arity):' "$object_dir/generator.out" | head -200
+[ "$gen_status" = "0" ] || fail "generator exit $gen_status"
+[ -f jprogram.icn ] || fail "no jprogram.icn"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.icn' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^# j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.icn' . | while IFS= read -r line; do echo "${line##* }"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.icn "$object_dir/"
 
-# Only Icon: a function, keyword or operator icont knows from Unicon fails the module
-language="$(java "$checker" jprogram.icn)" || { echo "$language"; exit 1; }
-echo "$language" | grep -E '^Icon non-Icon ' | head -100
-language_findings="$(echo "$language" | grep -c -E '^Icon non-Icon ')"
-
-errors=0
-compile_status=0
-link_status="not run"
-# -u at -c too: it marks the undeclared identifiers that the link reports (without it the link is silent)
-compile_output="$("$compiler" "${compiler_flags[@]}" -u -c jprogram.icn 2>&1)"
-compile_status=$?
-if [ "$compile_status" != "0" ] || [ -n "$(echo "$compile_output" | tr -d '[:space:]')" ]; then
-    echo "$compile_output" | head -100
-    errors=$((errors + 1 + $(echo "$compile_output" | grep -c -E ' # |error')))
-else
-    # -o jrun.bat: an icode file with a batch header (no executable); any output (an undeclared identifier warning, an
-    # unresolved reference, an inconsistent redeclaration) is an error
-    link_output="$("$compiler" "${compiler_flags[@]}" -u -o jrun.bat jprogram.u 2>&1)"
-    link_status=$?
-    if [ "$link_status" != "0" ] || [ -n "$(echo "$link_output" | tr -d '[:space:]')" ]; then
-        echo "$link_output" | head -200
-        errors=$((errors + 1 + $(echo "$link_output" | grep -c -E 'undeclared identifier|cannot resolve reference|redeclaration')))
-    fi
-fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have or a call with a wrong argument count: the module fails so the
 # dependency is added or the converter fixed
-findings="$(echo "$generated" | grep -c -E '^Icon (missing class|unresolved|arity):')"
-errors=$((errors + findings + language_findings))
-run_status="not run"
-if [ "$errors" = "0" ] && [ -f jrun.bat ]; then
-    # Every static initializer runs (Tier 3); iconx keeps the exit code of the program
-    timeout "${ICON_RUN_TIMEOUT:-1200}" "$(dirname "$compiler")/iconx.exe" jrun.bat < /dev/null > "$object_dir/run.out" 2>&1
-    run_status=$?
-    tr -d '\r' < "$object_dir/run.out" | grep -a -E '^Icon static initializer .* left exception ' || true
-    count_line="$(tr -d '\r' < "$object_dir/run.out" | grep -a -E '^Icon static initializers run: [0-9]+ \([0-9]+ left an exception\)$' | tail -1)"
-    initialized="$(tr -d '\r' < "$object_dir/run.out" | grep -a -c -E '^Icon program initialized$')"
-    if [ "$run_status" != "0" ] || [ -z "$count_line" ] || [ "$initialized" = "0" ]; then
-        tr -d '\r' < "$object_dir/run.out" | grep -a -v -E '^Icon static initializer .* left exception ' | tail -40
-        [ -z "$count_line" ] && echo "Icon static initializers count line missing (run exit $run_status)"
-        [ "$initialized" = "0" ] && echo "Icon program initialized line missing (run exit $run_status)"
-        errors=$((errors + 1))
-    else
-        echo "$count_line"
-        echo "Icon program initialized"
-    fi
+findings="$(grep -c -E '^Icon (missing class|unresolved|arity):' "$object_dir/generator.out")"
+[ "$findings" = "0" ] || fail "generator findings $findings"
+[ "$(grep -c -x 'Icon generator findings: 0' "$object_dir/generator.out")" = "1" ] || fail "no 'Icon generator findings: 0' line"
+to_run_lines="$(grep -c -E '^Icon static initializers to run: [0-9]+$' "$object_dir/generator.out")"
+key_lines="$(grep -c -E '^Icon check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+[ "$to_run_lines" = "1" ] && [ "$key_lines" = "1" ] || fail "generator to-run/key lines $to_run_lines/$key_lines"
+to_run_line="$(grep -E '^Icon static initializers to run: [0-9]+$' "$object_dir/generator.out")"
+to_run="${to_run_line##* }"
+key_line="$(grep -E '^Icon check key: [0-9a-f]{32}$' "$object_dir/generator.out")"
+
+# Only Icon: a function, keyword or operator icont knows from Unicon fails the module
+java "$checker" jprogram.icn > "$object_dir/checker.raw" 2>&1
+checker_status=$?
+tr -d '\r' < "$object_dir/checker.raw" > "$object_dir/checker.out"
+grep -E '^Icon non-Icon ' "$object_dir/checker.out" | head -100
+language_findings="$(grep -c -E '^Icon non-Icon ' "$object_dir/checker.out")"
+[ "$checker_status" = "0" ] || { head -20 "$object_dir/checker.out"; fail "language checker exit $checker_status"; }
+[ "$language_findings" = "0" ] || fail "Icon language findings $language_findings"
+
+# -u at -c too: it marks the undeclared identifiers that the link reports (without it the link is silent)
+"$compiler" "${compiler_flags[@]}" -u -c jprogram.icn > "$object_dir/compile.raw" 2>&1
+compile_status=$?
+tr -d '\r' < "$object_dir/compile.raw" > "$object_dir/compile.out"
+if [ "$compile_status" != "0" ] || [ -n "$(tr -d '[:space:]' < "$object_dir/compile.out")" ]; then
+    head -100 "$object_dir/compile.out"
+    fail "icont -c exit $compile_status"
 fi
-if [ "$errors" = "0" ]; then
-    echo "Icon checked: $artifact ($(grep -c '^procedure ' jprogram.icn) procedures)"
-    exit 0
+# -o jrun.bat: an icode file with a batch header (no executable); any output (an undeclared identifier warning, an
+# unresolved reference, an inconsistent redeclaration) is an error
+"$compiler" "${compiler_flags[@]}" -u -o jrun.bat jprogram.u > "$object_dir/link.raw" 2>&1
+link_status=$?
+tr -d '\r' < "$object_dir/link.raw" > "$object_dir/link.out"
+if [ "$link_status" != "0" ] || [ -n "$(tr -d '[:space:]' < "$object_dir/link.out")" ]; then
+    head -200 "$object_dir/link.out"
+    fail "icont link exit $link_status"
 fi
-echo "Icon errors: $errors (generator findings $findings, Icon language findings $language_findings, icont -c exit $compile_status, link exit $link_status, run exit $run_status)"
-echo "Icon build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
+[ -f jrun.bat ] || fail "no jrun.bat"
+
+# The run (stdin closed): every static initializer (Tier 3); iconx keeps the exit code of the program
+timeout -k 10 "${ICON_RUN_TIMEOUT:-1200}" "$(dirname "$compiler")/iconx.exe" jrun.bat < /dev/null > "$object_dir/run.raw" 2> "$object_dir/run.errraw"
+run_status=$?
+tr -d '\r' < "$object_dir/run.raw" > "$object_dir/run.out"
+tr -d '\r' < "$object_dir/run.errraw" > "$object_dir/run.err"
+grep -a -v -E '^Icon static initializer [A-Za-z0-9_$]+__clinit left exception .* \(reset\)$' "$object_dir/run.out" | head -60
+grep -a -E '^Icon static initializer [A-Za-z0-9_$]+__clinit left exception .* \(reset\)$' "$object_dir/run.out"
+head -60 "$object_dir/run.err"
+[ "$run_status" = "0" ] || fail "iconx run exit $run_status"
+resets="$(grep -a -c -E '^Icon static initializer [A-Za-z0-9_$]+__clinit left exception .* \(reset\)$' "$object_dir/run.out")"
+expected_count="Icon static initializers run: $to_run ($resets left an exception)"
+last_three=()
+while IFS= read -r line || [ -n "$line" ]; do
+    [ -n "$line" ] || continue
+    last_three+=("$line")
+    [ "${#last_three[@]}" -gt 3 ] && last_three=("${last_three[@]:1}")
+done < "$object_dir/run.out"
+[ "${#last_three[@]}" = "3" ] || fail "fewer than 3 run lines"
+[ "${last_three[0]}" = "Icon program initialized" ] || fail "third last run line is not 'Icon program initialized': ${last_three[0]}"
+[ "${last_three[1]}" = "$key_line" ] || fail "second last run line is not the key line: ${last_three[1]}"
+[ "${last_three[2]}" = "$expected_count" ] || fail "last run line is not '$expected_count': ${last_three[2]}"
+echo "$expected_count"
+echo "Icon run checked: $artifact ($to_run static initializers, $resets left an exception)"
+echo "Icon checked: $artifact ($(grep -c '^procedure ' jprogram.icn) procedures)"
 exit 0

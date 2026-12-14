@@ -71,7 +71,7 @@ procedure BaseCircularPool__m_getNextInstance_0(this)
     return 0
    return 0
 end
-procedure BaseCircularPool__m_init_1__pO(this, p_allBinaryObjectFactoryInterface)
+procedure BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this, p_allBinaryObjectFactoryInterface)
    local l_allBinaryObjectFactoryInterface, l_size, l_index, jfirst_N66710
     l_allBinaryObjectFactoryInterface := p_allBinaryObjectFactoryInterface
         jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)

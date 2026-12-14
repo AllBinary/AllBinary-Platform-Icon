@@ -69,7 +69,7 @@ procedure AllBinaryVisualDebugVibration__new_0()
     return this
    return 0
 end
-procedure AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this, p_graphics)
+procedure AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -96,12 +96,12 @@ procedure AllBinaryVisualDebugVibration__m_vibrate_3__pIII(this, p_duration, p_t
     return 0
    return 0
 end
-procedure AllBinaryVisualDebugVibration__m_paint_1__pO(this, p_graphics)
+procedure AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
         if (jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)) ~= 0) then {
             jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
-            jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
             if (jexc ~= 0) then {
                 return 0
             }

@@ -72,7 +72,7 @@ procedure HighScoresCanvasLevelChangeInputProcessor__new_1(p_highScoresCanvas)
     return this
    return 0
 end
-procedure HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(this, p_graphics)
+procedure HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
@@ -107,7 +107,7 @@ procedure HighScoresCanvasLevelChangeInputProcessor__m_close_0(this)
    return 0
 end
 procedure HighScoresCanvasLevelChangeInputProcessor__m_update_0(this)
-   local l_list, l_size, l_index, jfirst_N79925, l_anyType, l_key
+   local l_list, l_size, l_index, jfirst_N80030, l_anyType, l_key
         l_list := jm_getGameKeyEventList_0(this)
         if (jexc ~= 0) then {
             return 0
@@ -118,12 +118,12 @@ procedure HighScoresCanvasLevelChangeInputProcessor__m_update_0(this)
         }
         
             l_index := 0
-            jfirst_N79925 := 1
+            jfirst_N80030 := 1
             repeat {
-                if (jfirst_N79925 = 0) then {
+                if (jfirst_N80030 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N79925 := 0
+                jfirst_N80030 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -131,7 +131,7 @@ procedure HighScoresCanvasLevelChangeInputProcessor__m_update_0(this)
             if (jexc ~= 0) then {
                 break
             }
-            l_key := GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            l_key := GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             if (jexc ~= 0) then {
                 break
             }
@@ -161,10 +161,10 @@ procedure HighScoresCanvasLevelChangeInputProcessor__m_update_0(this)
     return 0
    return 0
 end
-procedure HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this, p_graphics)
+procedure HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_width, l_topScoresWidth
     l_graphics := p_graphics
-        jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }

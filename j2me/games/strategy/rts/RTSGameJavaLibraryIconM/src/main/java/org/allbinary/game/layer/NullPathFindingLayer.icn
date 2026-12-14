@@ -101,7 +101,7 @@ procedure NullPathFindingLayer__m_getHudPaintable_0(this)
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_handleCost_1__pO(this, p_ownerLayer)
+procedure NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this, p_ownerLayer)
    local l_ownerLayer
     l_ownerLayer := p_ownerLayer
         jthrow(RuntimeException__new_0())
@@ -127,7 +127,7 @@ procedure NullPathFindingLayer__m_getRTSLayer2LogHelper_0(this)
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_setTarget_1__pO(this, p_targetGameLayer)
+procedure NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this, p_targetGameLayer)
    local l_targetGameLayer
     l_targetGameLayer := p_targetGameLayer
         jthrow(RuntimeException__new_0())
@@ -137,7 +137,7 @@ procedure NullPathFindingLayer__m_setTarget_1__pO(this, p_targetGameLayer)
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_init_2__pOO(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList)
+procedure NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList)
    local l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList
     l_geographicMapCellHistory := p_geographicMapCellHistory
     l_geographicMapCellPositionBasicArrayList := p_geographicMapCellPositionBasicArrayList
@@ -148,7 +148,7 @@ procedure NullPathFindingLayer__m_init_2__pOO(this, p_geographicMapCellHistory, 
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geographicMapCellPosition)
+procedure NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
    local l_geographicMapCellPosition
     l_geographicMapCellPosition := p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
@@ -158,7 +158,7 @@ procedure NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geogra
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(this, p_pathsList)
+procedure NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this, p_pathsList)
    local l_pathsList
     l_pathsList := p_pathsList
         jthrow(RuntimeException__new_0())
@@ -168,7 +168,7 @@ procedure NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(this,
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_teleportTo_1__pO(this, p_geographicMapCellPosition)
+procedure NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
    local l_geographicMapCellPosition
     l_geographicMapCellPosition := p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
@@ -241,7 +241,7 @@ procedure NullPathFindingLayer__m_trackToDXY_2__pII(this, p_dx, p_dy)
     return 0
    return 0
 end
-procedure NullPathFindingLayer__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition)
+procedure NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition)
    local l_allbinaryLayer, l_cellPosition
     l_allbinaryLayer := p_allbinaryLayer
     l_cellPosition := p_cellPosition

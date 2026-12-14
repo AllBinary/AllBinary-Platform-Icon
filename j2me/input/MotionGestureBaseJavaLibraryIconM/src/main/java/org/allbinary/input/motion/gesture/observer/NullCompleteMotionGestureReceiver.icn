@@ -63,7 +63,7 @@ procedure NullCompleteMotionGestureReceiver__new_0()
     return this
    return 0
 end
-procedure NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this, p_list)
+procedure NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this, p_list)
    local l_list
     l_list := p_list
     return 0

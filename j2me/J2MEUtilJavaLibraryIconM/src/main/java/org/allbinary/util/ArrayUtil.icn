@@ -58,7 +58,7 @@ procedure ArrayUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOf_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this, p_original, p_newLength)
    local l_original, l_newLength
     l_original := p_original
     l_newLength := p_newLength
@@ -66,7 +66,7 @@ procedure ArrayUtil__m_copyOf_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfType_3__pAIO(this, p_original, p_newLength, p_newType)
+procedure ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this, p_original, p_newLength, p_newType)
    local l_original, l_newLength, l_newType, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -83,7 +83,7 @@ procedure ArrayUtil__m_copyOfType_3__pAIO(this, p_original, p_newLength, p_newTy
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfbyte_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -99,7 +99,7 @@ procedure ArrayUtil__m_copyOfbyte_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfshort_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -115,7 +115,7 @@ procedure ArrayUtil__m_copyOfshort_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfint_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOfint_2__pAI__xintA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -131,7 +131,7 @@ procedure ArrayUtil__m_copyOfint_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOflong_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -147,7 +147,7 @@ procedure ArrayUtil__m_copyOflong_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfchar_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -163,7 +163,7 @@ procedure ArrayUtil__m_copyOfchar_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOffloat_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -179,7 +179,7 @@ procedure ArrayUtil__m_copyOffloat_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfdouble_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -195,7 +195,7 @@ procedure ArrayUtil__m_copyOfdouble_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_copyOfboolean_2__pAI(this, p_original, p_newLength)
+procedure ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this, p_original, p_newLength)
    local l_original, l_newLength, l_copy
     l_original := p_original
     l_newLength := p_newLength
@@ -211,7 +211,7 @@ procedure ArrayUtil__m_copyOfboolean_2__pAI(this, p_original, p_newLength)
     return 0
    return 0
 end
-procedure ArrayUtil__m_reverse_1__pA(this, p_intArray)
+procedure ArrayUtil__m_reverse_1__pA__xintA(this, p_intArray)
    local l_intArray, l_length, l_temp, l_size, l_index, jfirst_N70021
     l_intArray := p_intArray
         l_length := ji((jr_alen(l_intArray) - 1))
@@ -247,7 +247,7 @@ procedure ArrayUtil__m_reverse_1__pA(this, p_intArray)
     return 0
    return 0
 end
-procedure ArrayUtil__m_flip_3__pAII(this, p_intArray, p_width, p_height)
+procedure ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_height)
    local l_intArray, l_width, l_height, l_length, l_temp, l_index, l_rowIndex, l_y, jfirst_N70424, l_x, jfirst_N70432
     l_intArray := p_intArray
     l_width := p_width
@@ -303,7 +303,7 @@ procedure ArrayUtil__m_flip_3__pAII(this, p_intArray, p_width, p_height)
     return 0
    return 0
 end
-procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this, p_twoDimensionalIntArray)
+procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoDimensionalIntArray)
    local l_twoDimensionalIntArray, l_stringBuffer, l_commonSeps, l_endIndex, l_endIndex2, l_index, jfirst_N71144, l_index2, jfirst_N71191
     l_twoDimensionalIntArray := p_twoDimensionalIntArray
         l_stringBuffer := StringMaker__new_0()
@@ -373,7 +373,7 @@ procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this, p_twoDimension
     return 0
    return 0
 end
-procedure ArrayUtil__m_toStringFromObjectArray_1__pA(this, p_objectArray)
+procedure ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray)
    local l_objectArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N71693
     l_objectArray := p_objectArray
         l_stringBuffer := StringMaker__new_0()
@@ -411,7 +411,7 @@ procedure ArrayUtil__m_toStringFromObjectArray_1__pA(this, p_objectArray)
     return 0
    return 0
 end
-procedure ArrayUtil__m_toStringFromByteArray_1__pA(this, p_byteArray)
+procedure ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this, p_byteArray)
    local l_byteArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N72073
     l_byteArray := p_byteArray
         l_stringBuffer := StringMaker__new_0()

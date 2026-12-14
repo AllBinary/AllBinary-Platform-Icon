@@ -104,7 +104,7 @@ procedure CollidableCompositeLayer__m_getCollidableInferface_0(this)
     return 0
    return 0
 end
-procedure CollidableCompositeLayer__m_setCollidableInferface_1__pO(this, p_collidableInferface)
+procedure CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this, p_collidableInferface)
    local l_collidableInferface
     l_collidableInferface := p_collidableInferface
         CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
@@ -116,14 +116,14 @@ procedure CollidableCompositeLayer__m_implmentsCollidableInterface_0(this)
     return 0
    return 0
 end
-procedure CollidableCompositeLayer__m_toStringAppend_1__pO(this, p_stringBuffer)
+procedure CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer)
    local l_stringBuffer, l_commonSeps
     l_stringBuffer := p_stringBuffer
         l_commonSeps := CommonSeps__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
         }
-        AllBinaryGameLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+        AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if (jexc ~= 0) then {
             return 0
         }
@@ -144,7 +144,7 @@ procedure CollidableCompositeLayer__m_toString_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer)
         if (jexc ~= 0) then {
             return 0
         }

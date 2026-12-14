@@ -79,7 +79,7 @@ procedure DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this)
     return 0
    return 0
 end
-procedure DemoGameMidlet__m_createGameCanvasRunnable_1__pO(this, p_allBinaryGameLayerManager)
+procedure DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
    local l_allBinaryGameLayerManager
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this))))
@@ -116,7 +116,7 @@ procedure DemoGameMidlet__m_setDemo_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
+        jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
         if (jexc ~= 0) then {
             return 0
         }
@@ -146,7 +146,7 @@ procedure DemoGameMidlet__m_createGame_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
+        jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
         if (jexc ~= 0) then {
             return 0
         }

@@ -80,14 +80,14 @@ procedure WebCommandProcessor__s_getInstance_0()
     return 0
    return 0
 end
-procedure WebCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_command, p_canvas)
+procedure WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this, p_midletCommandListener, p_command, p_canvas)
    local l_midletCommandListener, l_command, l_canvas, l_e, l_commonStrings
     l_midletCommandListener := p_midletCommandListener
     l_command := p_command
     l_canvas := p_canvas
         repeat {
             if ((Desktop__s_isDesktopSupported_0() ~= 0) & (jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())) ~= 0)) then {
-                jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
+                jm_browse_1__hO__xURI(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0)))
                 if (jexc ~= 0) then {
                     break
                 }

@@ -70,7 +70,7 @@ procedure RandomPatrolAI__m_updateRandomDistance_0(this)
     return 0
    return 0
 end
-procedure RandomPatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+procedure RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager
     l_allBinaryLayerManager := p_allBinaryLayerManager
         BasePatrolAI__m_update_0(this)

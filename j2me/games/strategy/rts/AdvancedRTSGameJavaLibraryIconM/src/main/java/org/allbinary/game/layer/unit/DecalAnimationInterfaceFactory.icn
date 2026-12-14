@@ -67,7 +67,7 @@ procedure DecalAnimationInterfaceFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this, p_basicGameResources, p_basicColor)
+procedure DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(this, p_basicGameResources, p_basicColor)
    local l_basicGameResources, l_basicColor, l_animationInterfaceFactoryInterface
     l_basicGameResources := p_basicGameResources
     l_basicColor := p_basicColor

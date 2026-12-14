@@ -111,7 +111,7 @@ procedure RawKeyEventHandler__m_removeAllListeners_0(this)
     return 0
    return 0
 end
-procedure RawKeyEventHandler__m_addListeners_1__pO(this, p_vector)
+procedure RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this, p_vector)
    local l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68223
     l_vector := p_vector
         l_eventListenerInterface := 0
@@ -134,7 +134,7 @@ procedure RawKeyEventHandler__m_addListeners_1__pO(this, p_vector)
             if (jexc ~= 0) then {
                 break
             }
-            jm_addListener_1__hO(this, l_eventListenerInterface)
+            jm_addListener_1__hO__xRawKeyEventListener(this, l_eventListenerInterface)
             if (jexc ~= 0) then {
                 break
             }
@@ -145,11 +145,11 @@ procedure RawKeyEventHandler__m_addListeners_1__pO(this, p_vector)
     return 0
    return 0
 end
-procedure RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+procedure RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
    local l_eventListenerInterface
     l_eventListenerInterface := p_eventListenerInterface
-        if (jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then {
-            jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        if (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then {
+            jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -157,11 +157,11 @@ procedure RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventLis
     return 0
    return 0
 end
-procedure RawKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface)
+procedure RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
    local l_eventListenerInterface
     l_eventListenerInterface := p_eventListenerInterface
-        if (jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then {
-            jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        if (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then {
+            jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -169,20 +169,20 @@ procedure RawKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface
     return 0
    return 0
 end
-procedure RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+procedure RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
    local l_eventListenerInterface
     l_eventListenerInterface := p_eventListenerInterface
-        jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure RawKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+procedure RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
    local l_eventListenerInterface
     l_eventListenerInterface := p_eventListenerInterface
-        jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -202,7 +202,7 @@ procedure RawKeyEventHandler__m_fireEvent_3__pIIZ(this, p_keyCode, p_deviceId, p
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
+                jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -231,7 +231,7 @@ procedure RawKeyEventHandler__m_fireEvent_3__pIIZ(this, p_keyCode, p_deviceId, p
     return 0
    return 0
 end
-procedure RawKeyEventHandler__m_process_4__pIIZO(this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface)
+procedure RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface)
    local l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface
     l_keyCode := p_keyCode
     l_deviceId := p_deviceId

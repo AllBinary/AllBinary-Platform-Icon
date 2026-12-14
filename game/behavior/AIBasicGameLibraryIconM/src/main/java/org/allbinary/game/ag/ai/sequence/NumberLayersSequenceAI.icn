@@ -56,7 +56,7 @@ procedure NumberLayersSequenceAI__new_4(p_numberOfEnemiesLeft, p_artificialIntel
     return this
    return 0
 end
-procedure NumberLayersSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+procedure NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager
     l_allBinaryLayerManager := p_allBinaryLayerManager
         if (jm_getIndex_0(this) = 0) then {
@@ -67,7 +67,7 @@ procedure NumberLayersSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManage
                 }
             }
         }
-        SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager)
+        SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
         if (jexc ~= 0) then {
             return 0
         }

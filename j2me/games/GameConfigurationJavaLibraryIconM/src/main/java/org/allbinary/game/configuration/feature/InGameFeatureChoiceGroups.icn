@@ -97,11 +97,11 @@ procedure InGameFeatureChoiceGroups__m_get_0(this)
     return 0
    return 0
 end
-procedure InGameFeatureChoiceGroups__m_add_2__pSO(this, p_name, p_list)
+procedure InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this, p_name, p_list)
    local l_name, l_list
     l_name := p_name
     l_list := p_list
-        jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+        jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
         if (jexc ~= 0) then {
             return 0
         }

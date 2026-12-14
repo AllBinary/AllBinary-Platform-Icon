@@ -73,7 +73,7 @@ procedure ImageRotationUtil__new_0()
     return this
    return 0
 end
-procedure ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rotationInDegrees)
+procedure ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this, p_originalImage, p_rotationInDegrees)
    local l_originalImage, l_rotationInDegrees
     l_originalImage := p_originalImage
     l_rotationInDegrees := p_rotationInDegrees

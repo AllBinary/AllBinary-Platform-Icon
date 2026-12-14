@@ -182,7 +182,7 @@ procedure UnitWaypointBehavior2__m_isRunning_0(this)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_processTick_1__pO(this, p_allBinaryLayerManager)
+procedure UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager
     l_allBinaryLayerManager := p_allBinaryLayerManager
         if (jm_isRunning_0(UnitWaypointBehavior2__uget_waypointPathRunnable(this)) ~= 0) then {
@@ -197,7 +197,7 @@ procedure UnitWaypointBehavior2__m_processTick_1__pO(this, p_allBinaryLayerManag
                         return 0
                     }
                 } else if (UnitWaypointBehavior2__uget_waitingOnWaypointPath(this) ~= 0) then {
-                    jm_setWaypointPath_1__hO(this, jm_getTargetLayer_0(UnitWaypointBehavior2__uget_waypointPathRunnable(this)))
+                    jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(this, jm_getTargetLayer_0(UnitWaypointBehavior2__uget_waypointPathRunnable(this)))
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -242,7 +242,7 @@ procedure UnitWaypointBehavior2__m_processTick_1__pO(this, p_allBinaryLayerManag
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_onEnemyMovement_1__pO(this, p_layerInterface)
+procedure UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer(this, p_layerInterface)
    local l_layerInterface, l_anotherTargetDistance
     l_layerInterface := p_layerInterface
         l_anotherTargetDistance := jm_getDistance_2__hUO(UnitWaypointBehavior2__uget_layerDistanceUtil(this), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_layerInterface)
@@ -255,7 +255,7 @@ procedure UnitWaypointBehavior2__m_onEnemyMovement_1__pO(this, p_layerInterface)
                 return 0
             }
         } else {
-            jm_processPossibleTarget_2__hOI(this, l_layerInterface, l_anotherTargetDistance)
+            jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int(this, l_layerInterface, l_anotherTargetDistance)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -263,7 +263,7 @@ procedure UnitWaypointBehavior2__m_onEnemyMovement_1__pO(this, p_layerInterface)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this, p_layerInterface, p_anotherTargetDistance)
+procedure UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int(this, p_layerInterface, p_anotherTargetDistance)
    local l_layerInterface, l_anotherTargetDistance, l_isShorterThanCurrentTargetDistance, l_isCurrentTargetDestroyed
     l_layerInterface := p_layerInterface
     l_anotherTargetDistance := p_anotherTargetDistance
@@ -279,21 +279,21 @@ procedure UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(this, p_layerInt
         if (jexc ~= 0) then {
             return 0
         }
-        if (((jm_isWaypointListEmptyOrOnlyTargets_0(this) ~= 0) & (jm_isInSensorRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance) ~= 0)) & ((if (l_isShorterThanCurrentTargetDistance ~= 0) then &null else (l_isCurrentTargetDestroyed ~= 0)))) then {
+        if (((jm_isWaypointListEmptyOrOnlyTargets_0(this) ~= 0) & (jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int(this, l_layerInterface, l_anotherTargetDistance) ~= 0)) & ((if (l_isShorterThanCurrentTargetDistance ~= 0) then &null else (l_isCurrentTargetDestroyed ~= 0)))) then {
             jm_processSetTarget_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), this, l_layerInterface, l_anotherTargetDistance)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_setTarget_2__hOI(this, l_layerInterface, l_anotherTargetDistance)
+            jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(this, l_layerInterface, l_anotherTargetDistance)
             if (jexc ~= 0) then {
                 return 0
             }
-        } else if ((jm_isCloseRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance) ~= 0) & ((if (l_isShorterThanCurrentTargetDistance ~= 0) then &null else (l_isCurrentTargetDestroyed ~= 0)))) then {
+        } else if ((jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(this, l_layerInterface, l_anotherTargetDistance) ~= 0) & ((if (l_isShorterThanCurrentTargetDistance ~= 0) then &null else (l_isCurrentTargetDestroyed ~= 0)))) then {
             jm_processPossibleTargetCloser_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), this, l_layerInterface, l_anotherTargetDistance)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_setTarget_2__hOI(this, l_layerInterface, l_anotherTargetDistance)
+            jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(this, l_layerInterface, l_anotherTargetDistance)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -315,7 +315,7 @@ procedure UnitWaypointBehavior2__m_teleportIfNoProgress_0(this)
                 if (jexc ~= 0) then {
                     return 0
                 }
-                jm_teleportTo_1__hO(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_geographicMapCellPosition)
+                jm_teleportTo_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_geographicMapCellPosition)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -324,7 +324,7 @@ procedure UnitWaypointBehavior2__m_teleportIfNoProgress_0(this)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_setTarget_2__pOI(this, p_layerInterface, p_anotherTargetDistance)
+procedure UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int(this, p_layerInterface, p_anotherTargetDistance)
    local l_layerInterface, l_anotherTargetDistance, l_geographicMapCellPosition, l_pathFindingLayerInterface, l_waypoint, l_list
     l_layerInterface := p_layerInterface
     l_anotherTargetDistance := p_anotherTargetDistance
@@ -344,7 +344,7 @@ procedure UnitWaypointBehavior2__m_setTarget_2__pOI(this, p_layerInterface, p_an
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCurrentTargetLayerInterface_1__hO(this, l_layerInterface)
+        jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(this, l_layerInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -356,7 +356,7 @@ procedure UnitWaypointBehavior2__m_setTarget_2__pOI(this, p_layerInterface, p_an
         if (jexc ~= 0) then {
             return 0
         }
-        if ((jm_isCloseRange_2__hOI(this, l_layerInterface, l_anotherTargetDistance) = 0) & (jm_canInsertWaypoint_2__hIU(this, 0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this)) ~= 0)) then {
+        if ((jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(this, l_layerInterface, l_anotherTargetDistance) = 0) & (jm_canInsertWaypoint_2__hIU(this, 0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this)) ~= 0)) then {
             l_geographicMapCellPosition := jm_getCurrentGeographicMapCellPosition_0(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this))
             if (jexc ~= 0) then {
                 return 0
@@ -366,11 +366,11 @@ procedure UnitWaypointBehavior2__m_setTarget_2__pOI(this, p_layerInterface, p_an
             if (jexc ~= 0) then {
                 return 0
             }
-            l_list := jm_getPathsListFromCacheOnly_1__hO(l_waypoint, l_geographicMapCellPosition)
+            l_list := jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(l_waypoint, l_geographicMapCellPosition)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_setWaypointPathsList_1__hO(this, l_list)
+            jm_setWaypointPathsList_1__hO__xBasicArrayList(this, l_list)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -421,7 +421,7 @@ procedure UnitWaypointBehavior2__m_setTargetPath_0(this)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO(this, p_geographicMapCellPositionBasicArrayList)
+procedure UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList(this, p_geographicMapCellPositionBasicArrayList)
    local l_geographicMapCellPositionBasicArrayList
     l_geographicMapCellPositionBasicArrayList := p_geographicMapCellPositionBasicArrayList
         jm_setCurrentPathGeographicMapCellPosition_1__hU(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
@@ -429,7 +429,7 @@ procedure UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO(this, p
             return 0
         }
         UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
-        UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO(this, l_geographicMapCellPositionBasicArrayList)
+        UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this, l_geographicMapCellPositionBasicArrayList)
         if (jexc ~= 0) then {
             return 0
         }
@@ -456,7 +456,7 @@ procedure UnitWaypointBehavior2__m_processWaypoint_0(this)
                 if (jexc ~= 0) then {
                     return 0
                 }
-                jm_removeWaypoint_2__hOS(this, l_targetLayer, jgetf_WAYPOINT_DESTROYED(UnitWaypointBehavior2__uget_unitWaypointStrings(this)))
+                jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(this, l_targetLayer, jgetf_WAYPOINT_DESTROYED(UnitWaypointBehavior2__uget_unitWaypointStrings(this)))
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -470,7 +470,7 @@ procedure UnitWaypointBehavior2__m_processWaypoint_0(this)
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    if (jm_visitIfAtMidPoint_1__hO(this, l_geographicMapCellPosition) ~= 0) then {
+                    if (jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) ~= 0) then {
                         jm_processWaypointTrackedVisit_2__hUO(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_geographicMapCellPosition)
                         if (jexc ~= 0) then {
                             return 0
@@ -486,17 +486,17 @@ procedure UnitWaypointBehavior2__m_processWaypoint_0(this)
                         if (jexc ~= 0) then {
                             return 0
                         }
-                        jm_removeWaypoint_2__hOS(this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this), jgetf_ALL_VISITED(UnitWaypointBehavior2__uget_unitWaypointStrings(this)))
+                        jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this), jgetf_ALL_VISITED(UnitWaypointBehavior2__uget_unitWaypointStrings(this)))
                         if (jexc ~= 0) then {
                             return 0
                         }
                     }
                 } else if (if (UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this) = 0) then &null else (UnitWaypointBehavior2__uget_waypointOverridesAttacking(this) ~= 0)) then {
-                    l_list := jm_getPathsListFromCacheOnly_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(l_targetLayer)), l_geographicMapCellPosition)
+                    l_list := jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(l_targetLayer)), l_geographicMapCellPosition)
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    jm_setWaypointPathsList_1__hO(this, l_list)
+                    jm_setWaypointPathsList_1__hO__xBasicArrayList(this, l_list)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -506,13 +506,13 @@ procedure UnitWaypointBehavior2__m_processWaypoint_0(this)
                         if (jexc ~= 0) then {
                             return 0
                         }
-                        jm_runWaypointPathTask_1__hO(this, l_targetLayer)
+                        jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(this, l_targetLayer)
                         if (jexc ~= 0) then {
                             return 0
                         }
                         return 0
                     }
-                    jm_setWaypointPath_1__hO(this, l_targetLayer)
+                    jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(this, l_targetLayer)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -560,7 +560,7 @@ procedure UnitWaypointBehavior2__m_wander_0(this)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(this, p_geographicMapCellPosition)
+procedure UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
    local l_geographicMapCellPosition, l_unitLayer, l_point, l_afterNextPoint, l_beyondMidPoint
     l_geographicMapCellPosition := p_geographicMapCellPosition
         l_unitLayer := UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this)
@@ -595,7 +595,7 @@ procedure UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(this, p_geographicMap
                 }
             }
             if (l_beyondMidPoint ~= 0) then {
-                return jm_visit_1__hO(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this), l_geographicMapCellPosition)
+                return jm_visit_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this), l_geographicMapCellPosition)
             }
         }
         return 0
@@ -603,19 +603,19 @@ procedure UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(this, p_geographicMap
    return 0
 end
 procedure UnitWaypointBehavior2__m_processTargetList_0(this)
-   local l_index, jfirst_N88514, l_layerInterface
+   local l_index, jfirst_N88529, l_layerInterface
         UnitWaypointBehavior2__uset_targetWithoutCachedPathLayerInterface(this, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := ji((jm_size_0(jm_getPossibleTargetList_0(this)) - 1))
-            jfirst_N88514 := 1
+            jfirst_N88529 := 1
             repeat {
-                if (jfirst_N88514 = 0) then {
+                if (jfirst_N88529 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N88514 := 0
+                jfirst_N88529 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -624,12 +624,12 @@ procedure UnitWaypointBehavior2__m_processTargetList_0(this)
                 break
             }
             if (jm_isDestroyed_0(l_layerInterface) ~= 0) then {
-                jm_remove_1__hO(jm_getPossibleTargetList_0(this), l_layerInterface)
+                jm_remove_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(this), l_layerInterface)
                 if (jexc ~= 0) then {
                     break
                 }
             } else {
-                jm_onEnemyMovement_1__hO(this, l_layerInterface)
+                jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer(this, l_layerInterface)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -644,7 +644,7 @@ procedure UnitWaypointBehavior2__m_processTargetList_0(this)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_runWaypointPathTask_1__hO(this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this))
+            jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(this, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -763,11 +763,11 @@ procedure UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0(
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_setWaypointPath_1__pO(this, p_waypointLayer)
+procedure UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer(this, p_waypointLayer)
    local l_waypointLayer, l_MAX
     l_waypointLayer := p_waypointLayer
         if (jm_size_0(UnitWaypointBehavior2__uget_waypointPathsListP(this)) ~= 0) then {
-            jm_setCurrentTargetLayerInterface_1__hO(this, l_waypointLayer)
+            jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(this, l_waypointLayer)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -789,7 +789,7 @@ procedure UnitWaypointBehavior2__m_setWaypointPath_1__pO(this, p_waypointLayer)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_removeWaypoint_2__hOS(this, l_waypointLayer, jgetf_ALREADY_THERE(UnitWaypointBehavior2__uget_unitWaypointStrings(this)))
+            jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(this, l_waypointLayer, jgetf_ALREADY_THERE(UnitWaypointBehavior2__uget_unitWaypointStrings(this)))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -797,7 +797,7 @@ procedure UnitWaypointBehavior2__m_setWaypointPath_1__pO(this, p_waypointLayer)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(this, p_waypointLayer)
+procedure UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer(this, p_waypointLayer)
    local l_waypointLayer
     l_waypointLayer := p_waypointLayer
         jm_setWaypointPathsList_1__hO(this, UnitWaypointBehavior2__sget_runningWaypointPathList())
@@ -818,7 +818,7 @@ procedure UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(this, p_waypointLay
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setTargetLayer_1__hO(UnitWaypointBehavior2__uget_waypointPathRunnable(this), l_waypointLayer)
+        jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior2__uget_waypointPathRunnable(this), l_waypointLayer)
         if (jexc ~= 0) then {
             return 0
         }
@@ -829,7 +829,7 @@ procedure UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(this, p_waypointLay
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_removeWaypoint_2__pOS(this, p_waypointLayer, p_reason)
+procedure UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String(this, p_waypointLayer, p_reason)
    local l_waypointLayer, l_reason
     l_waypointLayer := p_waypointLayer
     l_reason := p_reason
@@ -837,7 +837,7 @@ procedure UnitWaypointBehavior2__m_removeWaypoint_2__pOS(this, p_waypointLayer, 
         if (jexc ~= 0) then {
             return 0
         }
-        jm_remove_1__hO(UnitWaypointBehavior2__uget_targetList(this), l_waypointLayer)
+        jm_remove_1__hO__xRTSLayer(UnitWaypointBehavior2__uget_targetList(this), l_waypointLayer)
         if (jexc ~= 0) then {
             return 0
         }
@@ -885,19 +885,19 @@ procedure UnitWaypointBehavior2__m_clearTarget_0(this)
    return 0
 end
 procedure UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this)
-   local l_list, l_index, jfirst_N91934, l_layerInterface
+   local l_list, l_index, jfirst_N91949, l_layerInterface
         l_list := UnitWaypointBehavior2__uget_targetList(this)
         if (jm_size_0(l_list) = 0) then {
             return 1
         }
         
             l_index := ji((jm_size_0(l_list) - 1))
-            jfirst_N91934 := 1
+            jfirst_N91949 := 1
             repeat {
-                if (jfirst_N91934 = 0) then {
+                if (jfirst_N91949 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N91934 := 0
+                jfirst_N91949 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -916,7 +916,7 @@ procedure UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(this)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_isCloseRange_2__pOI(this, p_layerInterface, p_targetDistance)
+procedure UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int(this, p_layerInterface, p_targetDistance)
    local l_layerInterface, l_targetDistance
     l_layerInterface := p_layerInterface
     l_targetDistance := p_targetDistance
@@ -924,7 +924,7 @@ procedure UnitWaypointBehavior2__m_isCloseRange_2__pOI(this, p_layerInterface, p
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_isInSensorRange_2__pOI(this, p_layerInterface, p_targetDistance)
+procedure UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_layerInterface, p_targetDistance)
    local l_layerInterface, l_targetDistance
     l_layerInterface := p_layerInterface
     l_targetDistance := p_targetDistance
@@ -972,7 +972,7 @@ procedure UnitWaypointBehavior2__m_getCurrentTargetingStateString_0(this)
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(this, p_advancedRTSGameLayer)
+procedure UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer(this, p_advancedRTSGameLayer)
    local l_advancedRTSGameLayer
     l_advancedRTSGameLayer := p_advancedRTSGameLayer
         if (jm_isDestroyed_0(l_advancedRTSGameLayer) ~= 0) then {
@@ -989,7 +989,7 @@ procedure UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(this, p_advancedRTS
         if (jexc ~= 0) then {
             return 0
         }
-        jm_add_1__hO(UnitWaypointBehavior2__uget_targetList(this), l_advancedRTSGameLayer)
+        jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior2__uget_targetList(this), l_advancedRTSGameLayer)
         if (jexc ~= 0) then {
             return 0
         }
@@ -1000,16 +1000,16 @@ procedure UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(this, p_advancedRTS
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_addBuildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition)
+procedure UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition)
    local l_allbinaryLayer, l_cellPosition
     l_allbinaryLayer := p_allbinaryLayer
     l_cellPosition := p_cellPosition
-        if (jm_contains_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer) = 0) then {
-            jm_add_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer)
+        if (jm_contains_1__hO__xAllBinaryLayer(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer) = 0) then {
+            jm_add_1__hO__xAllBinaryLayer(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_allbinaryLayer)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_add_1__hO(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_cellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this)), l_cellPosition)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -1023,11 +1023,11 @@ procedure UnitWaypointBehavior2__m_addBuildingChase_2__pOO(this, p_allbinaryLaye
     return 0
    return 0
 end
-procedure UnitWaypointBehavior2__m_buildingChase_2__pOO(this, p_allbinaryLayer, p_cellPosition)
+procedure UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this, p_allbinaryLayer, p_cellPosition)
    local l_allbinaryLayer, l_cellPosition
     l_allbinaryLayer := p_allbinaryLayer
     l_cellPosition := p_cellPosition
-        return jm_buildingChase_2__hOO(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_allbinaryLayer, l_cellPosition)
+        return jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this), l_allbinaryLayer, l_cellPosition)
     return 0
    return 0
 end
@@ -1072,7 +1072,7 @@ procedure BuildingSteeringVisitor__new_1(p_jouter)
     return this
    return 0
 end
-procedure BuildingSteeringVisitor__m_visit_1__pO(this, p_anyType)
+procedure BuildingSteeringVisitor__m_visit_1__pO__xAny(this, p_anyType)
    local l_anyType, l_logUtil, l_allbinaryLayer, l_cellPosition, l_clear, l_e, l_commonStrings
     l_anyType := p_anyType
             l_logUtil := LogUtil__s_getInstance_0()
@@ -1089,7 +1089,7 @@ procedure BuildingSteeringVisitor__m_visit_1__pO(this, p_anyType)
                     if (jexc ~= 0) then {
                         break
                     }
-                    l_clear := jm_buildingChase_2__hOO(BuildingSteeringVisitor__uget_jouter(this), l_allbinaryLayer, l_cellPosition)
+                    l_clear := jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(BuildingSteeringVisitor__uget_jouter(this), l_allbinaryLayer, l_cellPosition)
                     if (jexc ~= 0) then {
                         break
                     }

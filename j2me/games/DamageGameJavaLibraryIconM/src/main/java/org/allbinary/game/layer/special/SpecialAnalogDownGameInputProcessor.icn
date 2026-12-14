@@ -51,7 +51,7 @@ procedure SpecialAnalogDownGameInputProcessor__new_1(p_collidableDestroyableDama
     return this
    return 0
 end
-procedure SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue)
+procedure SpecialAnalogDownGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue)
    local l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_gameKeyEvent := p_gameKeyEvent

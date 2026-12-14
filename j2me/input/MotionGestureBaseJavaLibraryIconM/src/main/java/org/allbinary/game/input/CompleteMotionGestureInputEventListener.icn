@@ -34,13 +34,13 @@ procedure CompleteMotionGestureInputEventListener__new_0()
     return this
    return 0
 end
-procedure CompleteMotionGestureInputEventListener__m_onEvent_1__pO(this, p_eventObject)
+procedure CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
     return 0
    return 0
 end
-procedure CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent)
+procedure CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent)
    local l_completeMotionGestureInputEvent
     l_completeMotionGestureInputEvent := p_completeMotionGestureInputEvent
     return 0

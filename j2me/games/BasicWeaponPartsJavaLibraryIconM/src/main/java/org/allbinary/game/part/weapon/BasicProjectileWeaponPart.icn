@@ -67,7 +67,7 @@ procedure BasicProjectileWeaponPart__new_6(p_animationInterface, p_sourceLayerIn
     return this
    return 0
 end
-procedure BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
+procedure BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
    local l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_weaponLayer
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_angle := p_angle

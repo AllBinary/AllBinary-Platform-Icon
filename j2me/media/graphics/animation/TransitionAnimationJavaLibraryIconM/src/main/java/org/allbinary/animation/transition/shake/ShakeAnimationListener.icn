@@ -60,7 +60,7 @@ procedure ShakeAnimationListener__m_onLargeShakeEvent_0(this)
     return 0
    return 0
 end
-procedure ShakeAnimationListener__m_onShakeEvent_1__pO(this, p_shakeEvent)
+procedure ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(this, p_shakeEvent)
    local l_shakeEvent
     l_shakeEvent := p_shakeEvent
     return 0

@@ -98,7 +98,7 @@ procedure PathFindingInfoFactory__new_0()
     return this
    return 0
 end
-procedure PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_geographicMapInterface, p_mapArray)
+procedure PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this, p_geographicMapInterface, p_mapArray)
    local l_geographicMapInterface, l_mapArray, l_pathFindingInfo
     l_geographicMapInterface := p_geographicMapInterface
     l_mapArray := p_mapArray
@@ -110,11 +110,11 @@ procedure PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_ge
         if (jexc ~= 0) then {
             return 0
         }
-        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
+        jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface)
         if (jexc ~= 0) then {
             return 0
         }
@@ -126,23 +126,23 @@ procedure PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_ge
     return 0
    return 0
 end
-procedure PathFindingInfoFactory__m_init_3__pOOA(this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray)
+procedure PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray)
    local l_geographicMapInterface, l_pathFindingInfo, l_mapArray
     l_geographicMapInterface := p_geographicMapInterface
     l_pathFindingInfo := p_pathFindingInfo
     l_mapArray := p_mapArray
-        BasePathFindingInfoFactory__m_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_buildPathFindingNodes_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO(this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray, p_cellPosition)
+procedure PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray, p_cellPosition)
    local l_geographicMapInterface, l_pathFindingInfo, l_mapArray, l_cellPosition
     l_geographicMapInterface := p_geographicMapInterface
     l_pathFindingInfo := p_pathFindingInfo
@@ -151,7 +151,7 @@ procedure PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOA
     return 0
    return 0
 end
-procedure PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray)
+procedure PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, p_geographicMapInterface, p_pathFindingInfo, p_mapArray)
    local l_geographicMapInterface, l_pathFindingInfo, l_mapArray, l_geographicMapCellPositionFactory, l_allBinaryTiledLayer, l_totalColumns, l_totalRows, l_column, jfirst_N71926, l_row, jfirst_N71934
     l_geographicMapInterface := p_geographicMapInterface
     l_pathFindingInfo := p_pathFindingInfo

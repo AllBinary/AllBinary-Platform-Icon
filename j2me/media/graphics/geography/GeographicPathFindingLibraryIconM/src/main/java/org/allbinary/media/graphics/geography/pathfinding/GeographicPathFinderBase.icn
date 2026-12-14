@@ -66,7 +66,7 @@ procedure GeographicPathFinderBase__new_0()
     return this
    return 0
 end
-procedure GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths)
+procedure GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths)
    local l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths
     l_startPathFindingNodeList := p_startPathFindingNodeList
     l_endPathFindingNodeList := p_endPathFindingNodeList
@@ -78,7 +78,7 @@ procedure GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this, p_startPathF
     return 0
    return 0
 end
-procedure GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState)
+procedure GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState)
    local l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState
     l_startPathFindingNodeList := p_startPathFindingNodeList
     l_endPathFindingNodeList := p_endPathFindingNodeList

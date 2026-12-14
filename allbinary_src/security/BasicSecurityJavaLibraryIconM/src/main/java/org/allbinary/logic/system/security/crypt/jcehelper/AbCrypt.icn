@@ -70,7 +70,7 @@ procedure AbCrypt__m_init_1__pS(this, p_keyAsString)
         }
         repeat {
             repeat {
-                Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+                Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
                 if (jexc ~= 0) then {
                     break
                 }
@@ -91,7 +91,7 @@ procedure AbCrypt__m_init_1__pS(this, p_keyAsString)
             if (jexc ~= 0) then {
                 break
             }
-            l_keySpec := jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
+            l_keySpec := jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key)
             if (jexc ~= 0) then {
                 break
             }
@@ -99,7 +99,7 @@ procedure AbCrypt__m_init_1__pS(this, p_keyAsString)
             if (jexc ~= 0) then {
                 break
             }
-            l_secretKey := jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+            l_secretKey := jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
             if (jexc ~= 0) then {
                 break
             }
@@ -127,11 +127,11 @@ procedure AbCrypt__m_init_1__pS(this, p_keyAsString)
     return 0
    return 0
 end
-procedure AbCrypt__m_encrypt_1__pA(this, p_array)
+procedure AbCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
    local l_array, l_e
     l_array := p_array
         repeat {
-            return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+            return jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -149,11 +149,11 @@ procedure AbCrypt__m_encrypt_1__pA(this, p_array)
     return 0
    return 0
 end
-procedure AbCrypt__m_decrypt_1__pA(this, p_array)
+procedure AbCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
    local l_array, l_e
     l_array := p_array
         repeat {
-            return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array)
+            return jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

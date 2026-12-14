@@ -71,7 +71,7 @@ procedure AllBinaryEventObject__m_getSource_0(this)
     return 0
    return 0
 end
-procedure AllBinaryEventObject__m_setSource_1__pO(this, p_source)
+procedure AllBinaryEventObject__m_setSource_1__pO__xAny(this, p_source)
    local l_source
     l_source := p_source
         AllBinaryEventObject__uset_source(this, l_source)

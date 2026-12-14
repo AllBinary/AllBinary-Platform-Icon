@@ -235,7 +235,7 @@ procedure DemoCanvas__init_7(this, p_abeClientInformation, p_commandListener, p_
         }
         DemoCanvas__uset_overlayPaintable(this, l_overlayPaintable)
         DemoCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface)
-        jm_setDefaultPaintableInterface_1__hO(this, l_paintable)
+        jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable)
         if (jexc ~= 0) then {
             return 0
         }
@@ -277,7 +277,7 @@ procedure DemoCanvas__new_7(p_abeClientInformation, p_commandListener, p_highSco
     return this
    return 0
 end
-procedure DemoCanvas__m_onEvent_1__pO(this, p_eventObject)
+procedure DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -287,7 +287,7 @@ procedure DemoCanvas__m_onEvent_1__pO(this, p_eventObject)
     return 0
    return 0
 end
-procedure DemoCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChangeEvent)
+procedure DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this, p_displayChangeEvent)
    local l_displayChangeEvent, l_scrollSelectionForm, l_formType, l_rectangle, l_e
     l_displayChangeEvent := p_displayChangeEvent
         repeat {
@@ -308,7 +308,7 @@ procedure DemoCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChangeEvent)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+                jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -363,7 +363,7 @@ procedure DemoCanvas__m_getCustomCommands_0(this)
                 if (jexc ~= 0) then {
                     return 0
                 }
-                if ((jm_size_0(l_list) > 0) & (jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) = 0)) then {
+                if ((jm_size_0(l_list) > 0) & (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) = 0)) then {
                     jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
                     if (jexc ~= 0) then {
                         return 0
@@ -420,8 +420,8 @@ procedure DemoCanvas__m_getCustomCommands_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_initCommands_1__pO(this, p_cmdListener)
-   local l_cmdListener, l_commandArray, l_size, l_index, jfirst_N106225
+procedure DemoCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
+   local l_cmdListener, l_commandArray, l_size, l_index, jfirst_N106765
     l_cmdListener := p_cmdListener
         jm_removeAllCommands_0(this)
         if (jexc ~= 0) then {
@@ -434,16 +434,16 @@ procedure DemoCanvas__m_initCommands_1__pO(this, p_cmdListener)
         l_size := jr_alen(l_commandArray)
         
             l_index := 0
-            jfirst_N106225 := 1
+            jfirst_N106765 := 1
             repeat {
-                if (jfirst_N106225 = 0) then {
+                if (jfirst_N106765 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N106225 := 0
+                jfirst_N106765 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
-            jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index))
+            jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
             if (jexc ~= 0) then {
                 break
             }
@@ -455,7 +455,7 @@ procedure DemoCanvas__m_initCommands_1__pO(this, p_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -474,7 +474,7 @@ procedure DemoCanvas__m_mediaInit_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_itemStateChanged_1__pO(this, p_item)
+procedure DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem(this, p_item)
    local l_item
     l_item := p_item
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this)), this)
@@ -514,7 +514,7 @@ procedure DemoCanvas__m_initMenu_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setMenuForm_1__hO(this, l_scrollSelectionForm)
+        jm_setMenuForm_1__hO__xScrollSelectionForm(this, l_scrollSelectionForm)
         if (jexc ~= 0) then {
             return 0
         }
@@ -526,12 +526,12 @@ procedure DemoCanvas__m_initMenu_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle2, l_formType2)
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle2, l_formType2)
         if (jexc ~= 0) then {
             return 0
         }
         if (jm_getMenuForm_0(this) ~= ScrollSelectionFormNoneFactory__s_getInstance_0()) then {
-            jm_setMenuInputProcessor_1__hO(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, jm_getMenuForm_0(this)))
+            jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(this, CommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, jm_getMenuForm_0(this)))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -651,7 +651,7 @@ procedure DemoCanvas__m_addGameKeyEvent_2__pIZ(this, p_keyCode, p_repeated)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -694,7 +694,7 @@ procedure DemoCanvas__m_removeGameKeyEvent_2__pIZ(this, p_keyCode, p_repeated)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -775,7 +775,7 @@ procedure DemoCanvas__m_isGameOver_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setLoadStateHashtable_1__pO(this, p_hashtable)
+procedure DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this, p_hashtable)
    local l_hashtable
     l_hashtable := p_hashtable
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jr_str(jr_lit(jls_df99f27a4cd8c76a)), this, jr_str(jr_lit(jls_e48f269ad7358895)))
@@ -809,48 +809,48 @@ procedure DemoCanvas__m_setHighScoreSubmitted_1__pZ(this, p_isNotUsed)
     return 0
    return 0
 end
-procedure DemoCanvas__m_paint_1__pO(this, p_graphics)
+procedure DemoCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        jm_paint_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics)
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
+        jm_paintXY_3__hOII__xGraphics_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(DemoCanvas__uget_highScoresPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_highScoresPaintable(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics)
+        jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(DemoCanvas__uget_overlayPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_overlayPaintable(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(DemoCanvas__uget_fullscreenPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_fullscreenPaintable(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(DemoCanvas__uget_progressPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(DemoCanvas__uget_progressPaintable(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure DemoCanvas__m_paintThreed_1__pO(this, p_graphics)
+procedure DemoCanvas__m_paintThreed_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        jm_paintThreed_1__hO(DemoCanvas__uget_paintableInterface(this), l_graphics)
+        jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintThreedXYZ_4__hOIII(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(DemoCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0, 0, 0)
         if (jexc ~= 0) then {
             return 0
         }
@@ -881,7 +881,7 @@ procedure DemoCanvas__m_demoStateChange_0(this)
                 if (l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()) then {
                     l_newState := 0
                 } else {
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores)
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -1018,11 +1018,11 @@ end
 procedure DemoCanvas__m_start_0(this)
    local l_gameCanvas
         l_gameCanvas := DemoCanvas__uget_gameCanvas(this)
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_08db6608c310a9f8))), jm_toString_1__hO(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_08db6608c310a9f8))), jm_toString_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_stringUtil(this), l_gameCanvas))), this, jgetf_START(DemoCanvas__uget_commonStrings(this)))
         if (jexc ~= 0) then {
             return 0
         }
-        DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas))
+        DemoCanvas__uset_canvasThread(this, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(DemoCanvas__uget_threadFactoryUtil(this), l_gameCanvas))
         if (jexc ~= 0) then {
             return 0
         }
@@ -1129,11 +1129,11 @@ procedure DemoCanvas__m_process_0(this)
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    jm_setThread_1__hO(DemoCanvas__uget_demoGameRunnable(this), l_thread)
+                    jm_setThread_1__hO__xThread(DemoCanvas__uget_demoGameRunnable(this), l_thread)
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    jm_start_1__hO(DemoCanvas__uget_threadFactoryUtil(this), l_thread)
+                    jm_start_1__hO__xThread(DemoCanvas__uget_threadFactoryUtil(this), l_thread)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -1321,7 +1321,7 @@ procedure DemoCanvas__m_run_0(this)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
+                jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -1343,7 +1343,7 @@ procedure DemoCanvas__m_run_0(this)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_setRunnable_1__hO(l_currentDisplayableFactory, l_demoGameRunnable)
+                jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory, l_demoGameRunnable)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -1352,16 +1352,7 @@ procedure DemoCanvas__m_run_0(this)
                     break
                 }
             } else {
-                while (jm_isRunning_0(this) ~= 0) do {
-                    jm_run3_0(this)
-                    if (jexc ~= 0) then {
-                        break
-                    }
-                }
-                if (jexc ~= 0) then {
-                    break
-                }
-                jm_end_0(this)
+                jm_runCanvasLoop_0(this)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -1380,6 +1371,23 @@ procedure DemoCanvas__m_run_0(this)
             return 0
         }
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(DemoCanvas__uget_commonStrings(this)), this, jgetf_RUN(DemoCanvas__uget_commonStrings(this)))
+        if (jexc ~= 0) then {
+            return 0
+        }
+    return 0
+   return 0
+end
+procedure DemoCanvas__m_runCanvasLoop_0(this)
+        while (jm_isRunning_0(this) ~= 0) do {
+            jm_run3_0(this)
+            if (jexc ~= 0) then {
+                break
+            }
+        }
+        if (jexc ~= 0) then {
+            return 0
+        }
+        jm_end_0(this)
         if (jexc ~= 0) then {
             return 0
         }
@@ -1494,7 +1502,7 @@ procedure DemoCanvas__m_end_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setGameState_1__pO(this, p_gameState)
+procedure DemoCanvas__m_setGameState_1__pO__xGameState(this, p_gameState)
    local l_gameState
     l_gameState := p_gameState
     return 0
@@ -1548,7 +1556,7 @@ procedure DemoCanvas__m_getRealHighScoresPaintable_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setSpecialAnimationInterface_1__pO(this, p_specialAnimationInterface)
+procedure DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this, p_specialAnimationInterface)
    local l_specialAnimationInterface
     l_specialAnimationInterface := p_specialAnimationInterface
         jm_setFrame_1__hI(l_specialAnimationInterface, 0)
@@ -1564,7 +1572,7 @@ procedure DemoCanvas__m_getSpecialAnimationInterface_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setPaintableInterface_1__pO(this, p_paintableInterface)
+procedure DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this, p_paintableInterface)
    local l_paintableInterface
     l_paintableInterface := p_paintableInterface
         DemoCanvas__uset_paintableInterface(this, l_paintableInterface)
@@ -1576,7 +1584,7 @@ procedure DemoCanvas__m_getPaintableInterface_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setDefaultPaintableInterface_1__pO(this, p_defaultPaintableInterface)
+procedure DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this, p_defaultPaintableInterface)
    local l_defaultPaintableInterface
     l_defaultPaintableInterface := p_defaultPaintableInterface
         DemoCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface)
@@ -1593,7 +1601,7 @@ procedure DemoCanvas__m_getHighScoresFactoryInterface_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setMenuInputProcessor_1__pO(this, p_menuInputProcessor)
+procedure DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this, p_menuInputProcessor)
    local l_menuInputProcessor
     l_menuInputProcessor := p_menuInputProcessor
         DemoCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
@@ -1610,7 +1618,7 @@ procedure DemoCanvas__m_getMenuForm_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setMenuForm_1__pO(this, p_menuForm)
+procedure DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this, p_menuForm)
    local l_menuForm
     l_menuForm := p_menuForm
         DemoCanvas__uset_menuForm(this, l_menuForm)
@@ -1627,7 +1635,7 @@ procedure DemoCanvas__m_getOverlayPaintable_0(this)
     return 0
    return 0
 end
-procedure DemoCanvas__m_setBasicGameDemoPaintable_1__pO(this, p_basicGameDemoPaintable)
+procedure DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this, p_basicGameDemoPaintable)
    local l_basicGameDemoPaintable
     l_basicGameDemoPaintable := p_basicGameDemoPaintable
         DemoCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable)

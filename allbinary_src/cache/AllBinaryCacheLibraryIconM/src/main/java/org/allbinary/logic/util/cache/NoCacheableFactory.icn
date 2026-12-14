@@ -49,7 +49,7 @@ procedure NoCacheableFactory__new_0()
     return this
    return 0
 end
-procedure NoCacheableFactory__m_getInstance_1__pO(this, p_key)
+procedure NoCacheableFactory__m_getInstance_1__pO__xAny(this, p_key)
    local l_key
     l_key := p_key
         jthrow(Exception__new_1(jr_str(jr_lit(jls_f9f5b0c7570a42cd))))

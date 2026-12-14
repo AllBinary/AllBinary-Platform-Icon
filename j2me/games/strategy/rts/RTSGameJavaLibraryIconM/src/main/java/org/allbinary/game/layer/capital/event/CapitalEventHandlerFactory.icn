@@ -29,7 +29,7 @@ procedure CapitalEventHandlerFactory__sset_capitalEventHandlerArray(v)
    return 0
 end
 procedure CapitalEventHandlerFactory__clinit()
-   local l_index, jfirst_N67645
+   local l_index, jfirst_N68855
     if (CapitalEventHandlerFactory__sinit ~= 0) then {
         return 0
     }
@@ -38,12 +38,12 @@ procedure CapitalEventHandlerFactory__clinit()
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray := jr_newArray(10)
         
             l_index := ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-            jfirst_N67645 := 1
+            jfirst_N68855 := 1
             repeat {
-                if (jfirst_N67645 = 0) then {
+                if (jfirst_N68855 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67645 := 0
+                jfirst_N68855 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -94,16 +94,16 @@ procedure CapitalEventHandlerFactory__s_getInstance_1__pO(p_groupInterface)
    return 0
 end
 procedure CapitalEventHandlerFactory__s_removeAll_0()
-   local l_index, jfirst_N67944
+   local l_index, jfirst_N69154
     CapitalEventHandlerFactory__clinit()
         
             l_index := ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-            jfirst_N67944 := 1
+            jfirst_N69154 := 1
             repeat {
-                if (jfirst_N67944 = 0) then {
+                if (jfirst_N69154 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67944 := 0
+                jfirst_N69154 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

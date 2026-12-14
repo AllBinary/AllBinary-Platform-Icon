@@ -45,7 +45,7 @@ procedure VectorAnimationInterfaceFactory__init_3(this, p_currentPoints, p_basic
     }
     VectorAnimationInterfaceFactory__initFields(this)
         VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints)
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc ~= 0) then {
             return 0
         }
@@ -71,7 +71,7 @@ procedure VectorAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanceI
     return 0
    return 0
 end
-procedure VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this, p_basicColor)
+procedure VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
    local l_basicColor
     l_basicColor := p_basicColor
         VectorAnimationInterfaceFactory__uset_basicColor(this, l_basicColor)
@@ -83,7 +83,7 @@ procedure VectorAnimationInterfaceFactory__m_getBasicColorP_0(this)
     return 0
    return 0
 end
-procedure VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+procedure VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
    local l_scaleProperties
     l_scaleProperties := p_scaleProperties
     return 0

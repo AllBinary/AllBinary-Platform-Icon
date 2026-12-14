@@ -59,7 +59,7 @@ procedure LimitCommandsVisitor__new_0()
     return this
    return 0
 end
-procedure LimitCommandsVisitor__m_visit_1__pO(this, p_anyType)
+procedure LimitCommandsVisitor__m_visit_1__pO__xAny(this, p_anyType)
    local l_anyType, l_command, l_booleanFactory
     l_anyType := p_anyType
         l_command := l_anyType

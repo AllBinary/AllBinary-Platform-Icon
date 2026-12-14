@@ -48,7 +48,7 @@ procedure AnalogControllerVisitor__new_0()
     return this
    return 0
 end
-procedure AnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
+procedure AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
    local l_allbinaryLayerManager, l_analogLocationInputProcessor
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_analogLocationInputProcessor := p_analogLocationInputProcessor

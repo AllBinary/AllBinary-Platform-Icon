@@ -72,7 +72,7 @@ procedure ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this,
     return 0
    return 0
 end
-procedure ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
+procedure ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface)
    local l_animationInterface
     l_animationInterface := p_animationInterface
         return jm_getInstance_1__hI(this, 0)

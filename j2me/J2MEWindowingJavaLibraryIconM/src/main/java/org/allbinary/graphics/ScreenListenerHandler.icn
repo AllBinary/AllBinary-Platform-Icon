@@ -72,7 +72,7 @@ procedure ScreenListenerHandler__s_getInstance_0()
     return 0
    return 0
 end
-procedure ScreenListenerHandler__m_setListener_1__pO(this, p_screenListenerInterface)
+procedure ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this, p_screenListenerInterface)
    local l_screenListenerInterface
     l_screenListenerInterface := p_screenListenerInterface
         ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface)

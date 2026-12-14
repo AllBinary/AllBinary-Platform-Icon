@@ -14,14 +14,14 @@
 # 
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
-# jclass NullJ2SEControl extends Control
+# jclass NullJ2SEControl extends SoundControl
 # jglobal NullJ2SEControl__sinit 0
 procedure NullJ2SEControl__clinit()
     if (NullJ2SEControl__sinit ~= 0) then {
         return 0
     }
     NullJ2SEControl__sinit := 1
-    Control__clinit()
+    SoundControl__clinit()
     return 0
    return 0
 end
@@ -32,7 +32,7 @@ end
 procedure NullJ2SEControl__init_1(this, p_type)
    local l_type
     l_type := p_type
-        Control__init_1(this, l_type)
+        SoundControl__init_1(this, l_type)
         if (jexc ~= 0) then {
             return 0
         }

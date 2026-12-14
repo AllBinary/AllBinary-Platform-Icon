@@ -109,7 +109,7 @@ procedure RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(this)
     return 0
    return 0
 end
-procedure RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType)
+procedure RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType)
    local l_cellType
     l_cellType := p_cellType
         if ((l_cellType ~= RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this)) & (l_cellType ~= RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this))) then {

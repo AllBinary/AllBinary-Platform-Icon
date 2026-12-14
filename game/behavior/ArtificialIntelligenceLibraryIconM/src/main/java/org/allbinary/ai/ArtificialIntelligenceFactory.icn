@@ -48,7 +48,7 @@ procedure ArtificialIntelligenceFactory__new_0()
     return this
    return 0
 end
-procedure ArtificialIntelligenceFactory__m_getInstance_1__pO(this, p_anyType)
+procedure ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
         jthrow(RuntimeException__new_0())

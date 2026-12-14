@@ -76,7 +76,7 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__p
    return 0
 end
 procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII(this, p_resource, p_x, p_y)
-   local l_resource, l_x, l_y, l_pointFactory, l_list, l_scale, l_size, l_index, jfirst_N69182, l_featureInterface, l_rectangle
+   local l_resource, l_x, l_y, l_pointFactory, l_list, l_scale, l_size, l_index, jfirst_N69194, l_featureInterface, l_rectangle
     l_resource := p_resource
     l_x := p_x
     l_y := p_y
@@ -98,12 +98,12 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3_
         }
         
             l_index := 0
-            jfirst_N69182 := 1
+            jfirst_N69194 := 1
             repeat {
-                if (jfirst_N69182 = 0) then {
+                if (jfirst_N69194 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69182 := 0
+                jfirst_N69194 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -146,7 +146,7 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pS(this, p
    return 0
 end
 procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(this, p_resource)
-   local l_resource, l_list, l_resourceTypeAvailableList, l_size, l_featureInterface, l_animationInterfaceFactoryInterface, l_index, jfirst_N70174, l_NO_ANIMATION_AVAILABLE_FROM, l_FOR_FACTORIES, l_FOR_RESOURCE, l_HAS_KEY, l_RESOURCES_LABEL, l_stringBuffer, l_size2, jfirst_N71419, jfirst_N71660, jfirst_N70538, l_result
+   local l_resource, l_list, l_resourceTypeAvailableList, l_size, l_featureInterface, l_animationInterfaceFactoryInterface, l_index, jfirst_N70186, l_NO_ANIMATION_AVAILABLE_FROM, l_FOR_FACTORIES, l_FOR_RESOURCE, l_HAS_KEY, l_RESOURCES_LABEL, l_stringBuffer, l_size2, jfirst_N71431, jfirst_N71672, jfirst_N70550, l_result
     l_resource := p_resource
         l_list := jm_getList_0(this)
         if (jexc ~= 0) then {
@@ -164,12 +164,12 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
         l_animationInterfaceFactoryInterface := 0
         
             l_index := 0
-            jfirst_N70174 := 1
+            jfirst_N70186 := 1
             repeat {
-                if (jfirst_N70174 = 0) then {
+                if (jfirst_N70186 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70174 := 0
+                jfirst_N70186 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -178,7 +178,7 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
                 break
             }
             if (jm_isFeature_0(l_featureInterface) ~= 0) then {
-                jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface)
+                jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -230,12 +230,12 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
             }
             
                 l_index := 0
-                jfirst_N71419 := 1
+                jfirst_N71431 := 1
                 repeat {
-                    if (jfirst_N71419 = 0) then {
+                    if (jfirst_N71431 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N71419 := 0
+                    jfirst_N71431 := 0
                     if (not (l_index < l_size2)) then {
                         break
                     }
@@ -261,12 +261,12 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
             }
             
                 l_index := 0
-                jfirst_N71660 := 1
+                jfirst_N71672 := 1
                 repeat {
-                    if (jfirst_N71660 = 0) then {
+                    if (jfirst_N71672 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N71660 := 0
+                    jfirst_N71672 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -279,7 +279,7 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
                     break
                 }
                 if (jm_isFeature_0(l_featureInterface) ~= 0) then {
-                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface))
                     if (jexc ~= 0) then {
                         break
                     }
@@ -311,12 +311,12 @@ procedure FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimation
             }
             
                 l_index := 0
-                jfirst_N70538 := 1
+                jfirst_N70550 := 1
                 repeat {
-                    if (jfirst_N70538 = 0) then {
+                    if (jfirst_N70550 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N70538 := 0
+                    jfirst_N70550 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

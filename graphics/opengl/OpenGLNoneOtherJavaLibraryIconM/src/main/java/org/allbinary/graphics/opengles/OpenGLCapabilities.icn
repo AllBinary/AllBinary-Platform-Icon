@@ -122,7 +122,7 @@ procedure OpenGLCapabilities__m_isInitialized_0(this)
     return 0
    return 0
 end
-procedure OpenGLCapabilities__m_initCapabilities_1__pO(this, p_gl)
+procedure OpenGLCapabilities__m_initCapabilities_1__pO__xAny(this, p_gl)
    local l_gl
     l_gl := p_gl
     return 0

@@ -57,7 +57,7 @@ procedure GameFeatureItemCommandListener__new_1(p_gameOptionsForm)
     return this
    return 0
 end
-procedure GameFeatureItemCommandListener__m_commandAction_2__pOO(this, p_command, p_item)
+procedure GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this, p_command, p_item)
    local l_command, l_item, l_itemLabel, l_e, l_commonStrings
     l_command := p_command
     l_item := p_item

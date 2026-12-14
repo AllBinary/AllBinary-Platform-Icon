@@ -273,7 +273,7 @@ procedure OpenGLConfiguration__m_read_0(this)
    return 0
 end
 procedure OpenGLConfiguration__m_write_0(this)
-   local l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N75077
+   local l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N75197
         l_closeable := NullCloseable__sget_NULL_CLOSEABLE()
         repeat {
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_6bcb755cd2c2cbdb)), jm_toString_0(this)), this, jr_str(jr_lit(jls_80d0afcb851477df)))
@@ -334,14 +334,14 @@ procedure OpenGLConfiguration__m_write_0(this)
                 return 0
             }
         }
-        jsave_N75077 := jexc
+        jsave_N75197 := jexc
         jexc := 0
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+            jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc ~= 0) then {
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N75077
+            jexc := jsave_N75197
         }
         if (jexc ~= 0) then {
             return 0
@@ -431,7 +431,7 @@ procedure OpenGLConfiguration__m_init_0(this)
     return 0
    return 0
 end
-procedure OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked)
+procedure OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this, p_gameFeature, p_colorLocked)
    local l_gameFeature, l_colorLocked, l_features, l_openGLFeatureFactory, l_modified
     l_gameFeature := p_gameFeature
     l_colorLocked := p_colorLocked
@@ -445,7 +445,7 @@ procedure OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocke
         }
         l_modified := 0
         if (l_gameFeature = jgetf_OPENGL(l_openGLFeatureFactory)) then {
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
                 if (jm_isOpenGL_0(this) = 0) then {
                     jm_setOpenGL_1__hZ(this, 1)
                     if (jexc ~= 0) then {
@@ -464,9 +464,9 @@ procedure OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocke
             }
         }
         if (if (l_gameFeature = jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory)) then &null else (l_gameFeature = jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) then {
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
                 if (l_gameFeature ~= jm_getType_0(this)) then {
-                    jm_setType_1__hO(this, l_gameFeature)
+                    jm_setType_1__hO__xOpenGLFeature(this, l_gameFeature)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -475,9 +475,9 @@ procedure OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocke
             }
         }
         if (if (if (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) then &null else (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory))) then &null else (l_gameFeature = jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory))) then {
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
                 if (jm_getImageColor_0(this) ~= l_gameFeature) then {
-                    jm_setImageColor_1__hO(this, l_gameFeature)
+                    jm_setImageColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -504,9 +504,9 @@ procedure OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocke
             }
         }
         if (if (if (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory)) then &null else (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))) then &null else (l_gameFeature = jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))) then {
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
                 if (jm_getColor_0(this) ~= l_gameFeature) then {
-                    jm_setColor_1__hO(this, l_gameFeature)
+                    jm_setColor_1__hO__xOpenGLFeature(this, l_gameFeature)
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -515,8 +515,8 @@ procedure OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocke
             }
         }
         if (if (l_gameFeature = jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)) then &null else (l_gameFeature = jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))) then {
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
-                jm_setVersionSelector_1__hO(this, l_gameFeature)
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
+                jm_setVersionSelector_1__hO__xOpenGLFeature(this, l_gameFeature)
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -544,7 +544,7 @@ procedure OpenGLConfiguration__m_isOpenGL_0(this)
     return 0
    return 0
 end
-procedure OpenGLConfiguration__m_setImageColor_1__pO(this, p_imageColor)
+procedure OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this, p_imageColor)
    local l_imageColor
     l_imageColor := p_imageColor
         OpenGLConfiguration__uset_imageColor(this, l_imageColor)
@@ -556,7 +556,7 @@ procedure OpenGLConfiguration__m_getImageColor_0(this)
     return 0
    return 0
 end
-procedure OpenGLConfiguration__m_setColor_1__pO(this, p_color)
+procedure OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this, p_color)
    local l_color
     l_color := p_color
         OpenGLConfiguration__uset_color(this, l_color)
@@ -568,7 +568,7 @@ procedure OpenGLConfiguration__m_getColor_0(this)
     return 0
    return 0
 end
-procedure OpenGLConfiguration__m_setVersionSelector_1__pO(this, p_versionSelector)
+procedure OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this, p_versionSelector)
    local l_versionSelector
     l_versionSelector := p_versionSelector
         OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
@@ -580,7 +580,7 @@ procedure OpenGLConfiguration__m_getVersionSelector_0(this)
     return 0
    return 0
 end
-procedure OpenGLConfiguration__m_setType_1__pO(this, p_type)
+procedure OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this, p_type)
    local l_type
     l_type := p_type
         OpenGLConfiguration__uset_type(this, l_type)

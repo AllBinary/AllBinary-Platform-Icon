@@ -53,7 +53,7 @@ procedure ThirdPartyStore__new_1(p_name)
     return this
    return 0
 end
-procedure ThirdPartyStore__m_authorize_1__pO(this, p_clientInformationInterface)
+procedure ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this, p_clientInformationInterface)
    local l_clientInformationInterface
     l_clientInformationInterface := p_clientInformationInterface
     return 0

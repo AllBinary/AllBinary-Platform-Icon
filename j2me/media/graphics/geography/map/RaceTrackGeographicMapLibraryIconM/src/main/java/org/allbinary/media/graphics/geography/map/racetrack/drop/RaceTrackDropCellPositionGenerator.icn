@@ -82,10 +82,10 @@ procedure RaceTrackDropCellPositionGenerator__m_init_0(this)
     return 0
    return 0
 end
-procedure RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this, p_geographicMapCellPosition)
+procedure RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
    local l_geographicMapCellPosition, l_raceTrackGeographicMapCellType, l_raceTrackGeographicMapCellTypeFactory
     l_geographicMapCellPosition := p_geographicMapCellPosition
-        l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
+        l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
         if (jexc ~= 0) then {
             return 0
         }
@@ -97,7 +97,7 @@ procedure RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this, p_ge
     return 0
    return 0
 end
-procedure RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
+procedure RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
    local l_allBinaryGameLayerManager, l_geographicMapInterface, l_baseRaceTrackGeographicMap, l_roadGeographicMapCellHistory, l_trackedList, l_geographicMapCellPosition, l_lastIndex, l_total, l_ahead, l_index, jfirst_N72918, l_size, jfirst_N73353
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager
     l_geographicMapInterface := p_geographicMapInterface
@@ -143,10 +143,10 @@ procedure RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryG
             }
             l_total := 0
             l_ahead := l_index
-            while (jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead)) ~= 0) do {
+            while (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead)) ~= 0) do {
                 l_total := ji((l_total + 1))
                 if (l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)) then {
-                    jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
+                    jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition)
                     if (jexc ~= 0) then {
                         break
                     }
@@ -179,7 +179,7 @@ procedure RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryG
                 if (not (l_index >= 0)) then {
                     break
                 }
-            jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index)
+            jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index)
             if (jexc ~= 0) then {
                 break
             }
@@ -190,7 +190,7 @@ procedure RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryG
     return 0
    return 0
 end
-procedure RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLayerManager)
+procedure RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager, l_index
     l_allBinaryLayerManager := p_allBinaryLayerManager
         if (jm_isTime_1__hL(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) ~= 0) then {
@@ -198,7 +198,7 @@ procedure RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this, p_allBin
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index)
+            jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -206,7 +206,7 @@ procedure RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this, p_allBin
     return 0
    return 0
 end
-procedure RaceTrackDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryLayerManager, p_index)
+procedure RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this, p_allBinaryLayerManager, p_index)
    local l_allBinaryLayerManager, l_index
     l_allBinaryLayerManager := p_allBinaryLayerManager
     l_index := p_index

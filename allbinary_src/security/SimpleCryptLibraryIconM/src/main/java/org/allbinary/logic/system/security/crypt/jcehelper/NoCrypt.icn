@@ -48,14 +48,14 @@ procedure NoCrypt__new_0()
     return this
    return 0
 end
-procedure NoCrypt__m_encrypt_1__pA(this, p_array)
+procedure NoCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
    local l_array
     l_array := p_array
         return l_array
     return 0
    return 0
 end
-procedure NoCrypt__m_decrypt_1__pA(this, p_array)
+procedure NoCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
    local l_array
     l_array := p_array
         return l_array

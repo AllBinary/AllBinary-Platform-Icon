@@ -137,7 +137,7 @@ procedure BasicGeographicMapCellPositionFactory__m_init_0(this)
     return 0
    return 0
 end
-procedure BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographicMapCelPositionFactoryInitVisitorInterface)
+procedure BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(this, p_geographicMapCelPositionFactoryInitVisitorInterface)
    local l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_columns, l_rows, l_cellPosition, l_column, jfirst_N70970, l_row, jfirst_N70978, l_e, l_commonSeps
     l_geographicMapCelPositionFactoryInitVisitorInterface := p_geographicMapCelPositionFactoryInitVisitorInterface
         l_tiledLayer := BasicGeographicMapCellPositionFactory__uget_tiledLayer(this)
@@ -177,7 +177,7 @@ procedure BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographi
                     if (jexc ~= 0) then {
                         break
                     }
-                    jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                    jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                     if (jexc ~= 0) then {
                         break
                     }
@@ -221,7 +221,7 @@ procedure BasicGeographicMapCellPositionFactory__m_getAt_2__pII(this, p_i_column
     return 0
    return 0
 end
-procedure BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(this, p_anotherMapGeographicMapCellPosition)
+procedure BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(this, p_anotherMapGeographicMapCellPosition)
    local l_anotherMapGeographicMapCellPosition
     l_anotherMapGeographicMapCellPosition := p_anotherMapGeographicMapCellPosition
         return jm_getAt_2__hII(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition))

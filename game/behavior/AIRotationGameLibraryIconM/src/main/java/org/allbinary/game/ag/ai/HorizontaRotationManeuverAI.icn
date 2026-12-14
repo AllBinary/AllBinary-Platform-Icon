@@ -113,7 +113,7 @@ procedure HorizontaRotationManeuverAI__m_transition_0(this)
     return 0
    return 0
 end
-procedure HorizontaRotationManeuverAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+procedure HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager, l_rotationAnimationInterface, l_angleIncrementInfo, l_frame, l_ownerLayerInterface, l_displayInfo, l_index
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_rotationAnimationInterface := (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this))

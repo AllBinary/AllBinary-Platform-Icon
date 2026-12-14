@@ -67,7 +67,7 @@ procedure TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1
     return 0
    return 0
 end
-procedure TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this, p_imageCache, p_level)
+procedure TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this, p_imageCache, p_level)
    local l_imageCache, l_level
     l_imageCache := p_imageCache
     l_level := p_level

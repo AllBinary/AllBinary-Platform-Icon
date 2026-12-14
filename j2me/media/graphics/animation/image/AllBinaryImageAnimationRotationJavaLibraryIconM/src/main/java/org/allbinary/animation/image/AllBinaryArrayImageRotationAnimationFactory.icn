@@ -122,7 +122,7 @@ procedure AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII(this, p_
    return 0
 end
 procedure AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, p_instanceId)
-   local l_instanceId, l_scaledImageArray, l_size, l_image, l_index, jfirst_N74391
+   local l_instanceId, l_scaledImageArray, l_size, l_image, l_index, jfirst_N74418
     l_instanceId := p_instanceId
         l_scaledImageArray := jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)))
         if (jexc ~= 0) then {
@@ -135,16 +135,16 @@ procedure AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this,
         }
         
             l_index := 0
-            jfirst_N74391 := 1
+            jfirst_N74418 := 1
             repeat {
-                if (jfirst_N74391 = 0) then {
+                if (jfirst_N74418 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N74391 := 0
+                jfirst_N74418 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
-            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
+            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
             if (jexc ~= 0) then {
                 break
             }
@@ -164,7 +164,7 @@ procedure AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this,
     return 0
    return 0
 end
-procedure AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(this, p_imageArray)
+procedure AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(this, p_imageArray)
    local l_imageArray
     l_imageArray := p_imageArray
         AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray)

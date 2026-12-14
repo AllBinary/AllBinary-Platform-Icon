@@ -51,7 +51,7 @@ procedure ImageArrayRotationAnimation__init_4(this, p_imageArray, p_angleInfo, p
             return 0
         }
         ImageArrayRotationAnimation__initFields(this)
-        jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle)
+        jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this, l_imageArray, l_angleInfo, l_totalAngle)
         if (jexc ~= 0) then {
             return 0
         }
@@ -69,7 +69,7 @@ procedure ImageArrayRotationAnimation__new_4(p_imageArray, p_angleInfo, p_totalA
     return this
    return 0
 end
-procedure ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this, p_imageArray, p_angleInfo, p_totalAngle)
+procedure ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int(this, p_imageArray, p_angleInfo, p_totalAngle)
    local l_imageArray, l_angleInfo, l_totalAngle
     l_imageArray := p_imageArray
     l_angleInfo := p_angleInfo
@@ -91,10 +91,10 @@ procedure ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this, p_imageArr
     return 0
    return 0
 end
-procedure ImageArrayRotationAnimation__m_setImageArray_1__pA(this, p_imageArray)
+procedure ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray)
    local l_imageArray
     l_imageArray := p_imageArray
-        ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray)
+        ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this, l_imageArray)
         if (jexc ~= 0) then {
             return 0
         }

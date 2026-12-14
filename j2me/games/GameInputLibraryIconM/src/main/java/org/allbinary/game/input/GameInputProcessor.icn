@@ -68,21 +68,21 @@ procedure GameInputProcessor__new_0()
     return this
    return 0
 end
-procedure GameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
+procedure GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent)
    local l_allbinaryLayerManager, l_gameKeyEvent
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_gameKeyEvent := p_gameKeyEvent
     return 0
    return 0
 end
-procedure GameInputProcessor__m_processReleasedEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
+procedure GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent)
    local l_allbinaryLayerManager, l_gameKeyEvent
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_gameKeyEvent := p_gameKeyEvent
     return 0
    return 0
 end
-procedure GameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue)
+procedure GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue)
    local l_allbinaryLayerManager, l_gameKeyEvent, l_analogValue
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_gameKeyEvent := p_gameKeyEvent
@@ -90,14 +90,14 @@ procedure GameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerMana
     return 0
    return 0
 end
-procedure GameInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_keyAsInteger)
+procedure GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this, p_allbinaryLayerManager, p_keyAsInteger)
    local l_allbinaryLayerManager, l_keyAsInteger
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_keyAsInteger := p_keyAsInteger
     return 0
    return 0
 end
-procedure GameInputProcessor__m_processReleased_2__pOO(this, p_allbinaryLayerManager, p_keyAsInteger)
+procedure GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this, p_allbinaryLayerManager, p_keyAsInteger)
    local l_allbinaryLayerManager, l_keyAsInteger
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_keyAsInteger := p_keyAsInteger

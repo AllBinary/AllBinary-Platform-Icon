@@ -73,7 +73,7 @@ procedure Globals__new_0()
     return this
    return 0
 end
-procedure Globals__m_init_2__pOS(this, p_classLoader, p_pathString)
+procedure Globals__m_init_2__pOS__xClassLoader_String(this, p_classLoader, p_pathString)
    local l_classLoader, l_pathString, l_commonStrings, l_appUrlGlobals, l_stringBuffer, l_stringValidationUtil
     l_classLoader := p_classLoader
     l_pathString := p_pathString
@@ -89,11 +89,11 @@ procedure Globals__m_init_2__pOS(this, p_classLoader, p_pathString)
         if (jexc ~= 0) then {
             return 0
         }
-        URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
         if (jexc ~= 0) then {
             return 0
         }
-        WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+        WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
         if (jexc ~= 0) then {
             return 0
         }

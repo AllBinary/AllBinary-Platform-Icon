@@ -57,7 +57,7 @@ procedure HighScoresHelperBase__new_0()
     return this
    return 0
 end
-procedure HighScoresHelperBase__m_setHighScoresArray_1__pA(this, p_highScoresArrayP)
+procedure HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this, p_highScoresArrayP)
    local l_highScoresArrayP, l_commonStrings
     l_highScoresArrayP := p_highScoresArrayP
         if (l_highScoresArrayP ~= 0) then {
@@ -96,7 +96,7 @@ procedure HighScoresHelperBase__m_isAnyHighScores_0(this)
     return 0
    return 0
 end
-procedure HighScoresHelperBase__m_setSelectedHighScores_1__pO(this, p_selectedHighScores)
+procedure HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this, p_selectedHighScores)
    local l_selectedHighScores
     l_selectedHighScores := p_selectedHighScores
     return 0

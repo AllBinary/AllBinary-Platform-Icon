@@ -72,7 +72,7 @@ procedure TimedFireAI__new_3(p_delay, p_ownerLayerInterface, p_gameInput)
     return this
    return 0
 end
-procedure TimedFireAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+procedure TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
    local l_allBinaryLayerManager, l_timeFiredInterface
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_timeFiredInterface := jm_getOwnerLayerInterface_0(this)

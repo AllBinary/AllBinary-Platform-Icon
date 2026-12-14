@@ -95,7 +95,7 @@ procedure PartnerIdentifierFileUtil__m_get_0(this)
             if (jexc ~= 0) then {
                 break
             }
-            l_size := jm_read_1__hA(l_inputStreamReader, l_chars)
+            l_size := jm_read_1__hA__xcharA(l_inputStreamReader, l_chars)
             if (jexc ~= 0) then {
                 break
             }

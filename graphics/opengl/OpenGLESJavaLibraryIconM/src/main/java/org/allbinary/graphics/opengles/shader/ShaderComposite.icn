@@ -123,7 +123,7 @@ procedure ShaderComposite__new_8(p_requiresOpenGLVersion, p_shaderArray, p_compo
     return this
    return 0
 end
-procedure ShaderComposite__m_init_1__pO(this, p_gl)
+procedure ShaderComposite__m_init_1__pO__xGL10(this, p_gl)
    local l_gl
     l_gl := p_gl
         ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this))))

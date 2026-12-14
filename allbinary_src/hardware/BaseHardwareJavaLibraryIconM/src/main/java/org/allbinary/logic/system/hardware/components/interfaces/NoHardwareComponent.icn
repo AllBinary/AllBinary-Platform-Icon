@@ -67,7 +67,7 @@ procedure NoHardwareComponent__s_getInstance_0()
     return 0
    return 0
 end
-procedure NoHardwareComponent__m_compareTo_1__pO(this, p_componentInterface)
+procedure NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this, p_componentInterface)
    local l_componentInterface
     l_componentInterface := p_componentInterface
         if (this = l_componentInterface) then {

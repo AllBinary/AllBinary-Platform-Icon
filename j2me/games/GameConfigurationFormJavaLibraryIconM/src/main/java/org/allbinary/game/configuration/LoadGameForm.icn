@@ -53,7 +53,7 @@ procedure LoadGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasi
         if (jexc ~= 0) then {
             return 0
         }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -71,7 +71,7 @@ procedure LoadGameForm__new_4(p_commandListener, p_title, p_backgrounBasicColor,
     return this
    return 0
 end
-procedure LoadGameForm__m_initCommands_1__pO(this, p_cmdListener)
+procedure LoadGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener, l_gameCommandsFactory
     l_cmdListener := p_cmdListener
         l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0()
@@ -94,7 +94,7 @@ procedure LoadGameForm__m_initCommands_1__pO(this, p_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -112,7 +112,7 @@ procedure LoadGameForm__m_update_0(this)
             return 0
         }
         if (jm_size_0(l_list) > 0) then {
-            jm_add_3__hOSI(this, l_list, jr_str(jr_lit(jls_42f6c435eac3d83b)), Choice__sget_EXCLUSIVE())
+            jm_add_3__hOSI__xBasicArrayList_String_int(this, l_list, jr_str(jr_lit(jls_42f6c435eac3d83b)), Choice__sget_EXCLUSIVE())
             if (jexc ~= 0) then {
                 return 0
             }
@@ -131,12 +131,12 @@ procedure LoadGameForm__m_update_0(this)
     return 0
    return 0
 end
-procedure LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option)
+procedure LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
    local l_list, l_name, l_option, l_choiceGroup
     l_list := p_list
     l_name := p_name
     l_option := p_option
-        l_choiceGroup := jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+        l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
         if (jexc ~= 0) then {
             return 0
         }
@@ -153,8 +153,8 @@ procedure LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option)
     return 0
    return 0
 end
-procedure LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
-   local l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N80747, l_anyType
+procedure LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
+   local l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N81226, l_anyType
     l_list := p_list
     l_name := p_name
     l_option := p_option
@@ -170,12 +170,12 @@ procedure LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
         }
         
             l_index := 0
-            jfirst_N80747 := 1
+            jfirst_N81226 := 1
             repeat {
-                if (jfirst_N80747 = 0) then {
+                if (jfirst_N81226 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N80747 := 0
+                jfirst_N81226 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

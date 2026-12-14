@@ -60,11 +60,11 @@ procedure ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList, p_player
     return this
    return 0
 end
-procedure ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_gameKeyEvent)
+procedure ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent)
    local l_gameKeyEvent, l_e
     l_gameKeyEvent := p_gameKeyEvent
         repeat {
-            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc ~= 0) then {
                 break
             }
@@ -94,11 +94,11 @@ procedure ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, 
     return 0
    return 0
 end
-procedure ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent)
+procedure ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent)
    local l_gameKeyEvent, l_e
     l_gameKeyEvent := p_gameKeyEvent
         repeat {
-            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc ~= 0) then {
                 break
             }
@@ -128,11 +128,11 @@ procedure ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p
     return 0
    return 0
 end
-procedure ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent)
+procedure ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this, p_gameKeyEvent)
    local l_gameKeyEvent, l_e
     l_gameKeyEvent := p_gameKeyEvent
         repeat {
-            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc ~= 0) then {
                 break
             }
@@ -162,11 +162,11 @@ procedure ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_g
     return 0
    return 0
 end
-procedure ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this, p_motionGestureEvent)
+procedure ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
    local l_motionGestureEvent, l_e
     l_motionGestureEvent := p_motionGestureEvent
         repeat {
-            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc ~= 0) then {
                 break
             }

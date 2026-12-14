@@ -62,7 +62,7 @@ procedure ScoreComparator__m_getBestScore_0(this)
     return 0
    return 0
 end
-procedure ScoreComparator__m_compare_2__pAA(this, p_recordOne, p_recordTwo)
+procedure ScoreComparator__m_compare_2__pAA__xbyteA_byteA(this, p_recordOne, p_recordTwo)
    local l_recordOne, l_recordTwo, l_byteArrayInputStreamOne, l_inputStreamOne, l_byteArrayInputStreamTwo, l_inputStreamTwo, l_scoreOne, l_scoreTwo, l_e, l_commonStrings
     l_recordOne := p_recordOne
     l_recordTwo := p_recordTwo

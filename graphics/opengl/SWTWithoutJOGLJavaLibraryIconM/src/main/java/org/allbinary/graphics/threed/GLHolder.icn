@@ -54,13 +54,13 @@ procedure GLHolder__new_0()
     return this
    return 0
 end
-procedure GLHolder__m_runOnSurfaceCreated_1__pO(this, p_renderer)
+procedure GLHolder__m_runOnSurfaceCreated_1__pO__xAny(this, p_renderer)
    local l_renderer
     l_renderer := p_renderer
     return 0
    return 0
 end
-procedure GLHolder__m_runOnSurfaceChanged_3__pOII(this, p_renderer, p_width, p_height)
+procedure GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(this, p_renderer, p_width, p_height)
    local l_renderer, l_width, l_height
     l_renderer := p_renderer
     l_width := p_width
@@ -68,7 +68,7 @@ procedure GLHolder__m_runOnSurfaceChanged_3__pOII(this, p_renderer, p_width, p_h
     return 0
    return 0
 end
-procedure GLHolder__m_run_1__pO(this, p_renderer)
+procedure GLHolder__m_run_1__pO__xAny(this, p_renderer)
    local l_renderer
     l_renderer := p_renderer
     return 0

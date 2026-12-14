@@ -296,8 +296,8 @@ procedure ScrollMapPlayerGameInput__m_processInputKey_1__pI(this, p_key)
     return 0
    return 0
 end
-procedure ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager)
-   local l_layerManager, l_size, l_key, l_index, jfirst_N81940, l_gameKeyEvent, l_e
+procedure ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager)
+   local l_layerManager, l_size, l_key, l_index, jfirst_N82018, l_gameKeyEvent, l_e
     l_layerManager := p_layerManager
         repeat {
             l_size := jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this))
@@ -307,12 +307,12 @@ procedure ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager)
             l_key := 0
             
                 l_index := 0
-                jfirst_N81940 := 1
+                jfirst_N82018 := 1
                 repeat {
-                    if (jfirst_N81940 = 0) then {
+                    if (jfirst_N82018 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N81940 := 0
+                    jfirst_N82018 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

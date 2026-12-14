@@ -44,13 +44,13 @@ procedure OpenGLESGraphics__new_0()
     return this
    return 0
 end
-procedure OpenGLESGraphics__m_updateGL_1__pO(this, p_gl)
+procedure OpenGLESGraphics__m_updateGL_1__pO__xGL(this, p_gl)
    local l_gl
     l_gl := p_gl
     return 0
    return 0
 end
-procedure OpenGLESGraphics__m_set_1__pO(this, p_gl)
+procedure OpenGLESGraphics__m_set_1__pO__xGL(this, p_gl)
    local l_gl
     l_gl := p_gl
     return 0
@@ -77,7 +77,7 @@ procedure OpenGLESGraphics__m_getGl10_0(this)
     return 0
    return 0
 end
-procedure OpenGLESGraphics__m_setFontDebug_2__pOO(this, p_font, p_fontDebug)
+procedure OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this, p_font, p_fontDebug)
    local l_font, l_fontDebug
     l_font := p_font
     l_fontDebug := p_fontDebug

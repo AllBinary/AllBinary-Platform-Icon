@@ -87,10 +87,10 @@ procedure LifePickedUpLayerInterfaceFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure LifePickedUpLayerInterfaceFactory__m_process_1__pO(this, p_sourceLayerInterface)
+procedure LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface)
    local l_sourceLayerInterface
     l_sourceLayerInterface := p_sourceLayerInterface
-        jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+        jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
         if (jexc ~= 0) then {
             return 0
         }

@@ -67,7 +67,7 @@ procedure AnimationFrameToImageUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width, p_height, p_animationInterface)
+procedure AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this, p_width, p_height, p_animationInterface)
    local l_width, l_height, l_animationInterface, l_image, l_graphics, l_tranlateX, l_tranlateY
     l_width := p_width
     l_height := p_height
@@ -86,7 +86,7 @@ procedure AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_widt
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
         if (jexc ~= 0) then {
             return 0
         }
@@ -98,7 +98,7 @@ procedure AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_widt
     return 0
    return 0
 end
-procedure AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_height, p_animationInterface)
+procedure AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this, p_width, p_height, p_animationInterface)
    local l_width, l_height, l_animationInterface, l_image, l_graphics
     l_width := p_width
     l_height := p_height
@@ -111,7 +111,7 @@ procedure AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_he
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
         if (jexc ~= 0) then {
             return 0
         }

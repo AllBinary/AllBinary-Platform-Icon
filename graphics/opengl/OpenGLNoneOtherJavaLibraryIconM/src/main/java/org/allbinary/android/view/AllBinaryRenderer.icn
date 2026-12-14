@@ -67,7 +67,7 @@ procedure AllBinaryRenderer__s_getInstance_0()
     return 0
    return 0
 end
-procedure AllBinaryRenderer__m_setRunnable_1__pO(this, p_runnable)
+procedure AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this, p_runnable)
    local l_runnable
     l_runnable := p_runnable
     return 0

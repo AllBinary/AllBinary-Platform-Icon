@@ -68,10 +68,10 @@ procedure NullRTSGameLayerPositionFinder__new_0()
     return this
    return 0
 end
-procedure NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this, p_geographicMapCellPosition)
+procedure NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
    local l_geographicMapCellPosition, l_layerInterface
     l_geographicMapCellPosition := p_geographicMapCellPosition
-        l_layerInterface := jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         if (jexc ~= 0) then {
             return 0
         }

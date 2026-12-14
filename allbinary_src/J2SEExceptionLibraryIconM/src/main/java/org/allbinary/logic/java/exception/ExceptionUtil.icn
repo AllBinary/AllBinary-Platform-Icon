@@ -86,7 +86,7 @@ procedure ExceptionUtil__new_0()
     return this
    return 0
 end
-procedure ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
+procedure ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e)
    local l_e, l_byteArrayOutputStream, l_printStream, l_output
     l_e := p_e
         if (l_e ~= 0) then {
@@ -98,7 +98,7 @@ procedure ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
             if (jexc ~= 0) then {
                 return 0
             }
-            jm_printStackTrace_1__hO(l_e, l_printStream)
+            jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
             if (jexc ~= 0) then {
                 return 0
             }

@@ -135,22 +135,22 @@ procedure MyCanvas__m_getCommandStack_0(this)
     return 0
    return 0
 end
-procedure MyCanvas__m_isCommand_1__pO(this, p_command)
+procedure MyCanvas__m_isCommand_1__pO__xCommand(this, p_command)
    local l_command
     l_command := p_command
-        return jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command)
+        return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
     return 0
    return 0
 end
-procedure MyCanvas__m_addCommand_1__pO(this, p_command)
+procedure MyCanvas__m_addCommand_1__pO__xCommand(this, p_command)
    local l_command
     l_command := p_command
-        if (jm_contains_1__hO(MyCanvas__uget_commandStack(this), l_command) = 0) then {
-            jm_push_1__hO(MyCanvas__uget_commandStack(this), l_command)
+        if (jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) = 0) then {
+            jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
             if (jexc ~= 0) then {
                 return 0
             }
-            Canvas__m_addCommand_1__hO(this, l_command)
+            Canvas__m_addCommand_1__hO__xCommand(this, l_command)
             if (jexc ~= 0) then {
                 return 0
             }
@@ -158,14 +158,14 @@ procedure MyCanvas__m_addCommand_1__pO(this, p_command)
     return 0
    return 0
 end
-procedure MyCanvas__m_removeCommand_1__pO(this, p_command)
+procedure MyCanvas__m_removeCommand_1__pO__xCommand(this, p_command)
    local l_command
     l_command := p_command
-        jm_removeElement_1__hO(MyCanvas__uget_commandStack(this), l_command)
+        jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
         if (jexc ~= 0) then {
             return 0
         }
-        Canvas__m_removeCommand_1__hO(this, l_command)
+        Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
         if (jexc ~= 0) then {
             return 0
         }
@@ -173,23 +173,23 @@ procedure MyCanvas__m_removeCommand_1__pO(this, p_command)
    return 0
 end
 procedure MyCanvas__m_removeAllCommands_0(this)
-   local l_size, l_index, jfirst_N80596
+   local l_size, l_index, jfirst_N80708
         l_size := jm_size_0(MyCanvas__uget_commandStack(this))
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := 0
-            jfirst_N80596 := 1
+            jfirst_N80708 := 1
             repeat {
-                if (jfirst_N80596 = 0) then {
+                if (jfirst_N80708 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N80596 := 0
+                jfirst_N80708 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
-            Canvas__m_removeCommand_1__hO(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+            Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
             if (jexc ~= 0) then {
                 break
             }
@@ -200,10 +200,10 @@ procedure MyCanvas__m_removeAllCommands_0(this)
     return 0
    return 0
 end
-procedure MyCanvas__m_setCommandListener_1__pO(this, p_l)
+procedure MyCanvas__m_setCommandListener_1__pO__xCommandListener(this, p_l)
    local l_l
     l_l := p_l
-        Canvas__m_setCommandListener_1__hO(this, l_l)
+        Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
         if (jexc ~= 0) then {
             return 0
         }
@@ -277,19 +277,19 @@ procedure MyCanvas__m_process_0(this)
     return 0
    return 0
 end
-procedure MyCanvas__m_paint_1__pO(this, p_graphics)
+procedure MyCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0
    return 0
 end
-procedure MyCanvas__m_draw_1__pO(this, p_graphics)
+procedure MyCanvas__m_draw_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
     return 0
    return 0
 end
-procedure MyCanvas__m_hasChild_1__pO(this, p_displayable)
+procedure MyCanvas__m_hasChild_1__pO__xMyCanvas(this, p_displayable)
    local l_displayable
     l_displayable := p_displayable
         return jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable))
@@ -365,7 +365,7 @@ procedure MyCanvas__m_pointerReleased_2__pII(this, p_x, p_y)
     return 0
    return 0
 end
-procedure MyCanvas__m_nextSong_3__pOII(this, p_nextSongSound, p_leftVolume, p_rightVolume)
+procedure MyCanvas__m_nextSong_3__pOII__xSound_int_int(this, p_nextSongSound, p_leftVolume, p_rightVolume)
    local l_nextSongSound, l_leftVolume, l_rightVolume
     l_nextSongSound := p_nextSongSound
     l_leftVolume := p_leftVolume

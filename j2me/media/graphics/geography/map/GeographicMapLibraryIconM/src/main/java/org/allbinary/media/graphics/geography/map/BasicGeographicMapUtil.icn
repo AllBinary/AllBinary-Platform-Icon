@@ -72,7 +72,7 @@ procedure BasicGeographicMapUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_oldGeographicMapCellPosition)
+procedure BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition(this, p_direction, p_oldGeographicMapCellPosition)
    local l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N69721, jswitch_N69721
     l_direction := p_direction
     l_oldGeographicMapCellPosition := p_oldGeographicMapCellPosition
@@ -102,7 +102,7 @@ procedure BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction, p_oldGeographicMapCellPosition)
+procedure BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition(this, p_direction, p_oldGeographicMapCellPosition)
    local l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N70056, jswitch_N70056
     l_direction := p_direction
     l_oldGeographicMapCellPosition := p_oldGeographicMapCellPosition
@@ -132,7 +132,7 @@ procedure BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction,
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+procedure BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
    local l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow
     l_fromGeographicMapCellPosition := p_fromGeographicMapCellPosition
     l_toGeographicMapCellPosition := p_toGeographicMapCellPosition
@@ -160,18 +160,18 @@ procedure BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeogra
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this, p_geographicMapInterfaceArray)
+procedure BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA(this, p_geographicMapInterfaceArray)
    local l_geographicMapInterfaceArray, l_tiledLayerArray
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
         l_tiledLayerArray := jr_newArray(jr_alen(l_geographicMapInterfaceArray))
         if (jexc ~= 0) then {
             return 0
         }
-        return jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
+        return jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex)
+procedure BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex)
    local l_geographicMapInterfaceArray, l_tiledLayerArray, l_startIndex, l_geographicMapInterface, l_size, l_count, l_index, jfirst_N70989
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
     l_tiledLayerArray := p_tiledLayerArray
@@ -203,7 +203,7 @@ procedure BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceArray, p_dx, p_dy)
+procedure BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int(this, p_geographicMapInterfaceArray, p_dx, p_dy)
    local l_geographicMapInterfaceArray, l_dx, l_dy, l_geographicMapInterface, l_size, l_index, jfirst_N71357
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
     l_dx := p_dx
@@ -233,7 +233,7 @@ procedure BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceA
     return 0
    return 0
 end
-procedure BasicGeographicMapUtil__m_setPosition_3__pAII(this, p_geographicMapInterfaceArray, p_x, p_y)
+procedure BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int(this, p_geographicMapInterfaceArray, p_x, p_y)
    local l_geographicMapInterfaceArray, l_x, l_y, l_geographicMapInterface, l_size, l_index, jfirst_N71678
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
     l_x := p_x

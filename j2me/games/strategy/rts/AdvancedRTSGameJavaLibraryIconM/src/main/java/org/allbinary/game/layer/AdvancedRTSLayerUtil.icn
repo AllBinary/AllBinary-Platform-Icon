@@ -66,10 +66,10 @@ procedure AdvancedRTSLayerUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this, p_baseRaceTrackGeographicMap)
+procedure AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(this, p_baseRaceTrackGeographicMap)
    local l_baseRaceTrackGeographicMap, l_hashtable
     l_baseRaceTrackGeographicMap := p_baseRaceTrackGeographicMap
-        l_hashtable := jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+        l_hashtable := jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
         if (jexc ~= 0) then {
             return 0
         }

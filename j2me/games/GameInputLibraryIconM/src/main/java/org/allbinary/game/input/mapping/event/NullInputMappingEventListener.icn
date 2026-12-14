@@ -61,13 +61,13 @@ procedure NullInputMappingEventListener__new_0()
     return this
    return 0
 end
-procedure NullInputMappingEventListener__m_onInputMappingEvent_1__pO(this, p_inputMappingEvent)
+procedure NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this, p_inputMappingEvent)
    local l_inputMappingEvent
     l_inputMappingEvent := p_inputMappingEvent
     return 0
    return 0
 end
-procedure NullInputMappingEventListener__m_onEvent_1__pO(this, p_eventObject)
+procedure NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
     return 0

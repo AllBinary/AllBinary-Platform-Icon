@@ -48,7 +48,7 @@ procedure DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0()
     return this
    return 0
 end
-procedure DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this, p_diveBombAI)
+procedure DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(this, p_diveBombAI)
    local l_diveBombAI
     l_diveBombAI := p_diveBombAI
         return Visitor__s_getInstance_0()

@@ -43,7 +43,7 @@ procedure ObjectPermutationVisitor__new_1(p_data)
     return this
    return 0
 end
-procedure ObjectPermutationVisitor__m_visit_1__pO(this, p_anyType)
+procedure ObjectPermutationVisitor__m_visit_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
         jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this)))
@@ -58,21 +58,21 @@ procedure ObjectPermutationVisitor__m_visit_1__pO(this, p_anyType)
     return 0
    return 0
 end
-procedure ObjectPermutationVisitor__m_print_1__pA(this, p_data)
+procedure ObjectPermutationVisitor__m_print_1__pA__xAnyA(this, p_data)
    local l_data, l_stringBuilder
     l_data := p_data
         l_stringBuilder := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
         }
-        jm_print_2__hAO(this, l_data, l_stringBuilder)
+        jm_print_2__hAO__xAnyA_StringMaker(this, l_data, l_stringBuilder)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure ObjectPermutationVisitor__m_print_2__pAO(this, p_data, p_stringBuilder)
+procedure ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker(this, p_data, p_stringBuilder)
    local l_data, l_stringBuilder, l_tsUtil, l_size, l_i, jfirst_N67577
     l_data := p_data
     l_stringBuilder := p_stringBuilder

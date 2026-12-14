@@ -61,7 +61,7 @@ procedure PlatformBitmapBaseFactory__new_0()
     return this
    return 0
 end
-procedure PlatformBitmapBaseFactory__m_createBitmap_1__pO(this, p_image)
+procedure PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(this, p_image)
    local l_image
     l_image := p_image
         return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE()

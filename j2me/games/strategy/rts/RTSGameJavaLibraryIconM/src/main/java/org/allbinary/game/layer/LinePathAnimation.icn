@@ -67,7 +67,7 @@ procedure LinePathAnimation__s_getInstance_0()
     return 0
    return 0
 end
-procedure LinePathAnimation__m_paint_4__pOOOO(this, p_graphics, p_point, p_nextPoint, p_tiledLayer)
+procedure LinePathAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer(this, p_graphics, p_point, p_nextPoint, p_tiledLayer)
    local l_graphics, l_point, l_nextPoint, l_tiledLayer
     l_graphics := p_graphics
     l_point := p_point

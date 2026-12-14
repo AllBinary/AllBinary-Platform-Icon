@@ -48,7 +48,7 @@ procedure HighScoresCanvasNoInputProcessorFactory__new_0()
     return this
    return 0
 end
-procedure HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO(this, p_highScoresCanvas)
+procedure HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(this, p_highScoresCanvas)
    local l_highScoresCanvas
     l_highScoresCanvas := p_highScoresCanvas
         return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas)

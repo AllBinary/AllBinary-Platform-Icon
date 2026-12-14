@@ -124,7 +124,7 @@ procedure GameCommandCanvas__init_4(this, p_cmdListener, p_name, p_backgroundBas
         if (jexc ~= 0) then {
             return 0
         }
-        jm_initCommands_1__hO(this, l_cmdListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -166,7 +166,7 @@ procedure GameCommandCanvas__new_4(p_cmdListener, p_name, p_backgroundBasicColor
     return this
    return 0
 end
-procedure GameCommandCanvas__m_updateMeasurement_1__pO(this, p_graphics)
+procedure GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
    local l_graphics, l_font, l_rectangle, l_e
     l_graphics := p_graphics
         repeat {
@@ -174,7 +174,7 @@ procedure GameCommandCanvas__m_updateMeasurement_1__pO(this, p_graphics)
             if (jexc ~= 0) then {
                 break
             }
-            jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
+            jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
             if (jexc ~= 0) then {
                 break
             }
@@ -214,7 +214,7 @@ procedure GameCommandCanvas__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure GameCommandCanvas__m_onEvent_1__pO(this, p_eventObject)
+procedure GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -224,7 +224,7 @@ procedure GameCommandCanvas__m_onEvent_1__pO(this, p_eventObject)
     return 0
    return 0
 end
-procedure GameCommandCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChangeEvent)
+procedure GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this, p_displayChangeEvent)
    local l_displayChangeEvent
     l_displayChangeEvent := p_displayChangeEvent
         jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(GameCommandCanvas__uget_canvasStrings(this)))
@@ -235,7 +235,7 @@ procedure GameCommandCanvas__m_onDisplayChangeEvent_1__pO(this, p_displayChangeE
     return 0
    return 0
 end
-procedure GameCommandCanvas__m_initCommands_1__pO(this, p_cmdListener)
+procedure GameCommandCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener
     l_cmdListener := p_cmdListener
         jm_removeAllCommands_0(this)
@@ -246,7 +246,7 @@ procedure GameCommandCanvas__m_initCommands_1__pO(this, p_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -261,7 +261,7 @@ procedure GameCommandCanvas__m_initMenu_0(this)
         }
         GameCommandCanvas__uset_menuForm(this, l_form)
         if (l_form ~= ScrollSelectionFormNoneFactory__s_getInstance_0()) then {
-            jm_setMenuInputProcessor_1__hO(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
+            jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), (-1), this, l_form))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -448,11 +448,11 @@ procedure GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(this, p_keyCode, p_device
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -493,11 +493,11 @@ procedure GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this, p_keyCode, p_dev
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
                 if (jexc ~= 0) then {
                     break
                 }
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
                 if (jexc ~= 0) then {
                     break
                 }
@@ -523,14 +523,14 @@ procedure GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this, p_keyCode, p_dev
     return 0
    return 0
 end
-procedure GameCommandCanvas__m_paint_1__pO(this, p_graphics)
+procedure GameCommandCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
    local l_graphics
     l_graphics := p_graphics
-        jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
+        jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(this), l_graphics)
         if (jexc ~= 0) then {
             return 0
         }
@@ -541,7 +541,7 @@ procedure GameCommandCanvas__m_paint_1__pO(this, p_graphics)
     return 0
    return 0
 end
-procedure GameCommandCanvas__m_setMenuInputProcessor_1__pO(this, p_menuInputProcessor)
+procedure GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this, p_menuInputProcessor)
    local l_menuInputProcessor
     l_menuInputProcessor := p_menuInputProcessor
         GameCommandCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)

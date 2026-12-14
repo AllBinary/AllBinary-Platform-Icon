@@ -48,7 +48,7 @@ procedure ItemPaintable__new_0()
     return this
    return 0
 end
-procedure ItemPaintable__m_paint_4__pOIII(this, p_graphics, p_currentIndex, p_x, p_y)
+procedure ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_currentIndex, p_x, p_y)
    local l_graphics, l_currentIndex, l_x, l_y
     l_graphics := p_graphics
     l_currentIndex := p_currentIndex

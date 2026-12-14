@@ -67,7 +67,7 @@ procedure ImageCompleteUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure ImageCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name)
+procedure ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this, p_image, p_name)
    local l_image, l_name
     l_image := p_image
     l_name := p_name

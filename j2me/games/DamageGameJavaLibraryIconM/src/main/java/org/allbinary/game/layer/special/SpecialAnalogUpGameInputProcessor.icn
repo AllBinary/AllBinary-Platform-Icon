@@ -51,7 +51,7 @@ procedure SpecialAnalogUpGameInputProcessor__new_1(p_collidableDestroyableDamage
     return this
    return 0
 end
-procedure SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue)
+procedure SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_yAnalogValue)
    local l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_gameKeyEvent := p_gameKeyEvent

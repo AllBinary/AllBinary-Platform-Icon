@@ -86,7 +86,7 @@ procedure ExceptionUtil__new_0()
     return this
    return 0
 end
-procedure ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
+procedure ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e)
    local l_e
     l_e := p_e
         jm_printStackTrace_0(l_e)

@@ -64,10 +64,10 @@ procedure TechRTSFormInput__new_1(p_groupInterface)
     return this
    return 0
 end
-procedure TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+procedure TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
    local l_allBinaryGameLayerManager, l_geographicMapCompositeInterface, l_geographicMapInterface
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager
-        RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager)
+        RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if (jexc ~= 0) then {
             return 0
         }
@@ -83,14 +83,14 @@ procedure TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBina
     return 0
    return 0
 end
-procedure TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex)
+procedure TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex)
    local l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex, l_commonStrings, l_stringMaker, l_technologyRTSInterfaceImageItem, l_rtsInterface, l_cost, l_capital
     l_associatedRtsLayer := p_associatedRtsLayer
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface
     l_layerManager := p_layerManager
     l_item := p_item
     l_itemIndex := p_itemIndex
-        RTSFormInput__m_process_1__hO(this, l_layerManager)
+        RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager)
         if (jexc ~= 0) then {
             return 0
         }

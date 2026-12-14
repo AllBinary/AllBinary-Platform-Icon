@@ -129,7 +129,7 @@ procedure ChoiceGroupImageFactory__m_getImageArray_0(this)
     return 0
    return 0
 end
-procedure ChoiceGroupImageFactory__m_init_1__pA(this, p_imageArray)
+procedure ChoiceGroupImageFactory__m_init_1__pA__xImageA(this, p_imageArray)
    local l_imageArray
     l_imageArray := p_imageArray
         ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0))

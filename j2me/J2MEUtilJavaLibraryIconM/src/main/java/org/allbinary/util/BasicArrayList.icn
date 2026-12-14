@@ -60,7 +60,7 @@ procedure BasicArrayList__new_1(p_objectArray)
     return this
    return 0
 end
-procedure BasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
+procedure BasicArrayList__m_addAt_2__pIO__xint_Any(this, p_index, p_element)
    local l_index, l_element, l_stringBuffer
     l_index := p_index
     l_element := p_element
@@ -106,7 +106,7 @@ procedure BasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
     return 0
    return 0
 end
-procedure BasicArrayList__m_add_1__pO(this, p_anyType)
+procedure BasicArrayList__m_add_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
         jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + 1)))
@@ -169,7 +169,7 @@ procedure BasicArrayList__m_removeAt_1__pI(this, p_index)
     return 0
    return 0
 end
-procedure BasicArrayList__m_remove_1__pO(this, p_anyType)
+procedure BasicArrayList__m_remove_1__pO__xAny(this, p_anyType)
    local l_anyType, l_index, jfirst_N69308, l_numMoved, jfirst_N68906
     l_anyType := p_anyType
         if (l_anyType = 0) then {
@@ -237,7 +237,7 @@ procedure BasicArrayList__m_remove_1__pO(this, p_anyType)
     return 0
    return 0
 end
-procedure BasicArrayList__m_removeAll2_1__pO(this, p_list)
+procedure BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_result, l_size, l_index, jfirst_N69795
     l_list := p_list
         l_result := 1
@@ -268,7 +268,7 @@ procedure BasicArrayList__m_removeAll2_1__pO(this, p_list)
     return 0
    return 0
 end
-procedure BasicArrayList__m_addAll2_1__pO(this, p_list)
+procedure BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_listSize, l_index, jfirst_N70110
     l_list := p_list
         jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list))))
@@ -299,18 +299,18 @@ procedure BasicArrayList__m_addAll2_1__pO(this, p_list)
     return 0
    return 0
 end
-procedure BasicArrayList__m_addAllList_1__pO(this, p_list)
+procedure BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_newObjectArray
     l_list := p_list
         l_newObjectArray := jm_toArray_0(l_list)
         if (jexc ~= 0) then {
             return 0
         }
-        return jm_addAll_1__hA(this, l_newObjectArray)
+        return jm_addAll_1__hA__xAnyA(this, l_newObjectArray)
     return 0
    return 0
 end
-procedure BasicArrayList__m_addAll_1__pA(this, p_newObjectArray)
+procedure BasicArrayList__m_addAll_1__pA__xAnyA(this, p_newObjectArray)
    local l_newObjectArray, l_numSize
     l_newObjectArray := p_newObjectArray
         l_numSize := jr_alen(l_newObjectArray)
@@ -356,7 +356,7 @@ procedure BasicArrayList__m_trimToSize_0(this)
     return 0
    return 0
 end
-procedure BasicArrayList__m_indexOf_1__pO(this, p_anyType)
+procedure BasicArrayList__m_indexOf_1__pO__xAny(this, p_anyType)
    local l_anyType, l_i, jfirst_N71421, jfirst_N71272
     l_anyType := p_anyType
         if (l_anyType = 0) then {
@@ -402,7 +402,7 @@ procedure BasicArrayList__m_indexOf_1__pO(this, p_anyType)
     return 0
    return 0
 end
-procedure BasicArrayList__m_lastIndexOf_1__pO(this, p_anyType)
+procedure BasicArrayList__m_lastIndexOf_1__pO__xAny(this, p_anyType)
    local l_anyType, l_i, jfirst_N71814, jfirst_N71656
     l_anyType := p_anyType
         if (l_anyType = 0) then {
@@ -481,7 +481,7 @@ procedure BasicArrayList__m_get_1__pI(this, p_index)
     return 0
    return 0
 end
-procedure BasicArrayList__m_set_2__pIO(this, p_index, p_element)
+procedure BasicArrayList__m_set_2__pIO__xint_Any(this, p_index, p_element)
    local l_index, l_element, l_stringBuffer, l_oldValue
     l_index := p_index
     l_element := p_element
@@ -558,10 +558,10 @@ procedure BasicArrayList__m_isEmpty_0(this)
     return 0
    return 0
 end
-procedure BasicArrayList__m_contains_1__pO(this, p_anyType)
+procedure BasicArrayList__m_contains_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
-        return (if (jm_indexOf_1__hO(this, l_anyType) >= 0) then 1 else 0)
+        return (if (jm_indexOf_1__hO__xAny(this, l_anyType) >= 0) then 1 else 0)
     return 0
    return 0
 end
@@ -570,7 +570,7 @@ procedure BasicArrayList__m_toArray_0(this)
     return 0
    return 0
 end
-procedure BasicArrayList__m_toArrayType_1__pA(this, p_objectArray)
+procedure BasicArrayList__m_toArrayType_1__pA__xAnyA(this, p_objectArray)
    local l_objectArray
     l_objectArray := p_objectArray
         if (jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)) then {
@@ -616,7 +616,7 @@ procedure BasicArrayList__m_clone_0(this)
             if (jexc ~= 0) then {
                 break
             }
-            jm_add_1__hO(l_list, l_anyType)
+            jm_add_1__hO__xAny(l_list, l_anyType)
             if (jexc ~= 0) then {
                 break
             }

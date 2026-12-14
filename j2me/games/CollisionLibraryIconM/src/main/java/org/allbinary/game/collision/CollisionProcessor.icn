@@ -34,7 +34,7 @@ procedure CollisionProcessor__new_0()
     return this
    return 0
 end
-procedure CollisionProcessor__m_isCollision_2__pOO(this, p_myLayer, p_myLayer2)
+procedure CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this, p_myLayer, p_myLayer2)
    local l_myLayer, l_myLayer2
     l_myLayer := p_myLayer
     l_myLayer2 := p_myLayer2

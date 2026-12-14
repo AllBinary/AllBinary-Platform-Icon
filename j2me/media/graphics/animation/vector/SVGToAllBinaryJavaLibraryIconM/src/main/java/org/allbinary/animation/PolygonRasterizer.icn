@@ -53,7 +53,7 @@ procedure PolygonRasterizer__s_getInstance_0()
     return 0
    return 0
 end
-procedure PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height)
+procedure PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int(this, p_svgPath, p_pathX, p_pathY, p_pixelBuffer, p_width, p_height)
    local l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height, l_pointCount, l_i, jfirst_N66157
     l_svgPath := p_svgPath
     l_pathX := p_pathX
@@ -61,7 +61,7 @@ procedure PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_path
     l_pixelBuffer := p_pixelBuffer
     l_width := p_width
     l_height := p_height
-        l_pointCount := PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
+        l_pointCount := PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
         if (jexc ~= 0) then {
             return 0
         }
@@ -84,7 +84,7 @@ procedure PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_path
         if (jexc ~= 0) then {
             return 0
         }
-        jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(4294902015))
+        jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(4294902015))
         if (jexc ~= 0) then {
             return 0
         }
@@ -92,7 +92,7 @@ procedure PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this, p_svgPath, p_path
     return 0
    return 0
 end
-procedure PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB)
+procedure PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int(this, p_polyX, p_polyY, p_numPoints, p_buffer, p_width, p_height, p_colorRGB)
    local l_polyX, l_polyY, l_numPoints, l_buffer, l_width, l_height, l_colorRGB, l_fixedPoint, l_x, l_y, l_minY, l_maxY, l_i, jfirst_N66767, l_scanlineX, l_scanY, jfirst_N67285, l_intersectCount, jfirst_N67320, l_next, l_x1, l_y1, l_x2, l_y2, l_interX, jfirst_N67922, l_j, jfirst_N67930, l_temp, jfirst_N68281, l_startX, l_endX, l_rowOffset, l_pixelX, jfirst_N68566
     l_polyX := p_polyX
     l_polyY := p_polyY
@@ -313,7 +313,7 @@ procedure PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this, p_polyX, p_polyY, p
     return 0
    return 0
 end
-procedure PolygonRasterizer__m_main_1__pA(this, p_args)
+procedure PolygonRasterizer__m_main_1__pA__xStringA(this, p_args)
    local l_args, l_width, l_height, l_pathX, l_pathY, l_pixelBuffer, l_svgPath
     l_args := p_args
         l_width := 100
@@ -331,7 +331,7 @@ procedure PolygonRasterizer__m_main_1__pA(this, p_args)
             return 0
         }
         l_svgPath := jr_str(jr_lit(jls_a672600a2b3c2d68))
-        jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
+        jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
         if (jexc ~= 0) then {
             return 0
         }

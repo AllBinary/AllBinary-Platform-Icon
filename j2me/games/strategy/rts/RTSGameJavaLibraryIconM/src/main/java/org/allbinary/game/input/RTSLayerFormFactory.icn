@@ -48,7 +48,7 @@ procedure RTSLayerFormFactory__new_0()
     return this
    return 0
 end
-procedure RTSLayerFormFactory__m_getInstance_1__pO(this, p_rtsLayer)
+procedure RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this, p_rtsLayer)
    local l_rtsLayer
     l_rtsLayer := p_rtsLayer
         jthrow(RuntimeException__new_0())

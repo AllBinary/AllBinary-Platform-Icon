@@ -61,7 +61,7 @@ procedure NullRecordFilter__new_0()
     return this
    return 0
 end
-procedure NullRecordFilter__m_matches_1__pA(this, p_candidate)
+procedure NullRecordFilter__m_matches_1__pA__xbyteA(this, p_candidate)
    local l_candidate
     l_candidate := p_candidate
         return 1

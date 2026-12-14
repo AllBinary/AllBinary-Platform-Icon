@@ -48,7 +48,7 @@ procedure LicenseCheckRunnableFactory__new_0()
     return this
    return 0
 end
-procedure LicenseCheckRunnableFactory__m_getInstance_1__pO(this, p_specialDemoGameMidlet)
+procedure LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this, p_specialDemoGameMidlet)
    local l_specialDemoGameMidlet
     l_specialDemoGameMidlet := p_specialDemoGameMidlet
         return NullABRunnable__s_getInstance_0()

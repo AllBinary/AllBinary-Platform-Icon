@@ -193,7 +193,7 @@ procedure ApplicationConfiguration__m_read_0(this)
    return 0
 end
 procedure ApplicationConfiguration__m_write_0(this)
-   local l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N73076
+   local l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N73196
         l_closeable := NullCloseable__sget_NULL_CLOSEABLE()
         repeat {
             jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_6bcb755cd2c2cbdb)), jm_toString_0(this)), this, jr_str(jr_lit(jls_80d0afcb851477df)))
@@ -260,14 +260,14 @@ procedure ApplicationConfiguration__m_write_0(this)
                 return 0
             }
         }
-        jsave_N73076 := jexc
+        jsave_N73196 := jexc
         jexc := 0
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+            jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc ~= 0) then {
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N73076
+            jexc := jsave_N73196
         }
         if (jexc ~= 0) then {
             return 0
@@ -275,7 +275,7 @@ procedure ApplicationConfiguration__m_write_0(this)
     return 0
    return 0
 end
-procedure ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
+procedure ApplicationConfiguration__m_update_1__pO__xFeature(this, p_gameFeature)
    local l_gameFeature, l_features
     l_gameFeature := p_gameFeature
         if (l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())) then {
@@ -283,7 +283,7 @@ procedure ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
             if (jexc ~= 0) then {
                 return 0
             }
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) ~= 0) then {
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) ~= 0) then {
                 if (jm_isFullscreen_0(this) = 0) then {
                     jm_setFullscreen_1__hZ(this, 1)
                     if (jexc ~= 0) then {

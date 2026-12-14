@@ -67,7 +67,7 @@ procedure ColorFillPaintableFactory__s_getInstance_0()
     return 0
    return 0
 end
-procedure ColorFillPaintableFactory__m_getInstance_2__pOZ(this, p_basicColor, p_forThreedCanvas)
+procedure ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this, p_basicColor, p_forThreedCanvas)
    local l_basicColor, l_forThreedCanvas, l_operatingSystem
     l_basicColor := p_basicColor
     l_forThreedCanvas := p_forThreedCanvas

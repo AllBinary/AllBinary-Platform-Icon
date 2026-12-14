@@ -66,7 +66,7 @@ procedure Sounds__new_1(p_soundsFactoryInterface)
    return 0
 end
 procedure Sounds__m_init_0(this)
-   local l_commonLabels, l_progressCanvas, l_soundInterfaceArray, l_smallIntegerSingletonFactory, l_indexInteger, l_indexString, l_stringBuffer, l_i, jfirst_N82500, l_soundInterface
+   local l_commonLabels, l_progressCanvas, l_soundInterfaceArray, l_smallIntegerSingletonFactory, l_indexInteger, l_indexString, l_stringBuffer, l_i, jfirst_N82586, l_soundInterface
         jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this)))
         if (jexc ~= 0) then {
             return 0
@@ -99,12 +99,12 @@ procedure Sounds__m_init_0(this)
         }
         
             l_i := 0
-            jfirst_N82500 := 1
+            jfirst_N82586 := 1
             repeat {
-                if (jfirst_N82500 = 0) then {
+                if (jfirst_N82586 = 0) then {
                     l_i := ji((l_i + 1))
                 }
-                jfirst_N82500 := 0
+                jfirst_N82586 := 0
                 if (not (l_i < jr_alen(l_soundInterfaceArray))) then {
                     break
                 }
@@ -170,7 +170,7 @@ procedure Sounds__m_init_0(this)
    return 0
 end
 procedure Sounds__m_stopAll_0(this)
-   local l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N83457
+   local l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N83543
         jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)))
         if (jexc ~= 0) then {
             return 0
@@ -186,12 +186,12 @@ procedure Sounds__m_stopAll_0(this)
         l_player := 0
         
             l_index := 0
-            jfirst_N83457 := 1
+            jfirst_N83543 := 1
             repeat {
-                if (jfirst_N83457 = 0) then {
+                if (jfirst_N83543 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N83457 := 0
+                jfirst_N83543 := 0
                 if (not (l_index < jr_alen(l_soundInterfaceArray))) then {
                     break
                 }
@@ -219,7 +219,7 @@ procedure Sounds__m_stopAll_0(this)
    return 0
 end
 procedure Sounds__m_closeAll_0(this)
-   local l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N83962
+   local l_soundInterfaceArray, l_progressCanvas, l_player, l_index, jfirst_N84048
         jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)))
         if (jexc ~= 0) then {
             return 0
@@ -235,12 +235,12 @@ procedure Sounds__m_closeAll_0(this)
         l_player := 0
         
             l_index := 0
-            jfirst_N83962 := 1
+            jfirst_N84048 := 1
             repeat {
-                if (jfirst_N83962 = 0) then {
+                if (jfirst_N84048 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N83962 := 0
+                jfirst_N84048 := 0
                 if (not (l_index < jr_alen(l_soundInterfaceArray))) then {
                     break
                 }

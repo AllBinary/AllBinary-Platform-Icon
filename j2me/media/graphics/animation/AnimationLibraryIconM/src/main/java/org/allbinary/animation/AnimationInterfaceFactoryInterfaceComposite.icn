@@ -65,7 +65,7 @@ procedure AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFa
     return 0
    return 0
 end
-procedure AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this, p_scaleProperties)
+procedure AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
    local l_scaleProperties
     l_scaleProperties := p_scaleProperties
     return 0

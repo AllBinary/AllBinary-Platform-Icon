@@ -48,19 +48,19 @@ procedure LayerManagerEventListener__new_0()
     return this
    return 0
 end
-procedure LayerManagerEventListener__m_onEvent_1__pO(this, p_eventObject)
+procedure LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
    local l_eventObject
     l_eventObject := p_eventObject
     return 0
    return 0
 end
-procedure LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this, p_layerManagerEvent)
+procedure LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent)
    local l_layerManagerEvent
     l_layerManagerEvent := p_layerManagerEvent
     return 0
    return 0
 end
-procedure LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this, p_layerManagerEvent)
+procedure LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent)
    local l_layerManagerEvent
     l_layerManagerEvent := p_layerManagerEvent
     return 0

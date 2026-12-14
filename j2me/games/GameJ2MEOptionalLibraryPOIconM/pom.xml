@@ -63,7 +63,7 @@
         <module>../../../../workicon/j2me/media/graphics/FormJSEJavaLibraryIconM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryIconM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryIconM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryIconM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryIconM</module>-->
 

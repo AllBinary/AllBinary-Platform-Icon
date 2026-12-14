@@ -43,7 +43,7 @@ procedure PreciseConstantVelocityMovement__new_2(p_basicDecimal, p_velocityPrope
     return this
    return 0
 end
-procedure PreciseConstantVelocityMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle)
+procedure PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle)
    local l_speedBasicDecimal, l_angle, l_otherAngle
     l_speedBasicDecimal := p_speedBasicDecimal
     l_angle := p_angle
@@ -51,7 +51,7 @@ procedure PreciseConstantVelocityMovement__m_init_3__pOII(this, p_speedBasicDeci
     return 0
    return 0
 end
-procedure PreciseConstantVelocityMovement__m_process_1__pO(this, p_layer)
+procedure PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
    local l_layer, l_mathUtil, l_velocityProperties
     l_layer := p_layer
         l_mathUtil := MathUtil__s_getInstance_0()

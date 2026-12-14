@@ -72,7 +72,7 @@ procedure PlatformRecordIdUtil__s_getInstance_0()
     return 0
    return 0
 end
-procedure PlatformRecordIdUtil__m_getRecordId_2__pOS(this, p_abeClientInformation, p_baseRecordId)
+procedure PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(this, p_abeClientInformation, p_baseRecordId)
    local l_abeClientInformation, l_baseRecordId
     l_abeClientInformation := p_abeClientInformation
     l_baseRecordId := p_baseRecordId

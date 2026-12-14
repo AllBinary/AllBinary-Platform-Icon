@@ -48,7 +48,7 @@ procedure RaceTracksPathPrinter__new_0()
     return this
    return 0
 end
-procedure RaceTracksPathPrinter__m_printPath_1__pO(this, p_list)
+procedure RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_size, l_index, jfirst_N67053, l_anyType
     l_list := p_list
         l_size := jm_size_0(l_list)
@@ -81,7 +81,7 @@ procedure RaceTracksPathPrinter__m_printPath_1__pO(this, p_list)
     return 0
    return 0
 end
-procedure RaceTracksPathPrinter__m_printPaths_1__pO(this, p_list)
+procedure RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(this, p_list)
    local l_list, l_size, l_index, jfirst_N67383
     l_list := p_list
         l_size := jm_size_0(l_list)
@@ -103,7 +103,7 @@ procedure RaceTracksPathPrinter__m_printPaths_1__pO(this, p_list)
             if (jexc ~= 0) then {
                 break
             }
-            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index))
+            jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index))
             if (jexc ~= 0) then {
                 break
             }

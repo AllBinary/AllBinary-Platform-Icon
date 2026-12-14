@@ -48,7 +48,7 @@ procedure TileMapPlacementVisitor__new_0()
     return this
    return 0
 end
-procedure TileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData)
+procedure TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this, p_lastMap, p_mapData)
    local l_lastMap, l_mapData
     l_lastMap := p_lastMap
     l_mapData := p_mapData

@@ -74,7 +74,7 @@ procedure UnitItemArrayFactory__new_1(p_resources)
     return this
    return 0
 end
-procedure UnitItemArrayFactory__m_createFlagItem_2__pOO(this, p_flagResources, p_layerInterfaceFactoryInterface)
+procedure UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(this, p_flagResources, p_layerInterfaceFactoryInterface)
    local l_flagResources, l_layerInterfaceFactoryInterface, l_name, l_index
     l_flagResources := p_flagResources
     l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface
@@ -89,11 +89,11 @@ procedure UnitItemArrayFactory__m_createFlagItem_2__pOO(this, p_flagResources, p
                 return 0
             }
         }
-        return jm_createNamedFlagItem_3__hOSO(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+        return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
     return 0
    return 0
 end
-procedure UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this, p_flagResources, p_name, p_layerInterfaceFactoryInterface)
+procedure UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, p_flagResources, p_name, p_layerInterfaceFactoryInterface)
    local l_flagResources, l_name, l_layerInterfaceFactoryInterface, l_IMAGE_CACHE, l_image, l_item
     l_flagResources := p_flagResources
     l_name := p_name
@@ -124,17 +124,17 @@ procedure UnitItemArrayFactory__m_getResources_0(this)
     return 0
    return 0
 end
-procedure UnitItemArrayFactory__m_indexOf_1__pO(this, p_basicGameResources)
-   local l_basicGameResources, l_index, jfirst_N78789
+procedure UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(this, p_basicGameResources)
+   local l_basicGameResources, l_index, jfirst_N79033
     l_basicGameResources := p_basicGameResources
         
             l_index := ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1))
-            jfirst_N78789 := 1
+            jfirst_N79033 := 1
             repeat {
-                if (jfirst_N78789 = 0) then {
+                if (jfirst_N79033 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N78789 := 0
+                jfirst_N79033 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

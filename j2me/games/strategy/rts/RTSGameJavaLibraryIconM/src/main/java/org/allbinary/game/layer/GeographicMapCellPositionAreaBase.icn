@@ -85,7 +85,7 @@ procedure GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPo
     return 0
    return 0
 end
-procedure GeographicMapCellPositionAreaBase__m_update_1__pO(this, p_geographicMapInterface)
+procedure GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
    local l_geographicMapInterface
     l_geographicMapInterface := p_geographicMapInterface
         jthrow(RuntimeException__new_0())

@@ -47,7 +47,7 @@ procedure NullCommandListener__new_0()
     return this
    return 0
 end
-procedure NullCommandListener__m_commandAction_2__pOO(this, p_c, p_d)
+procedure NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(this, p_c, p_d)
    local l_c, l_d
     l_c := p_c
     l_d := p_d

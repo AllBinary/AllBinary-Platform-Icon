@@ -91,7 +91,7 @@ procedure LicenseInitInfoUtil__new_0()
     return this
    return 0
 end
-procedure LicenseInitInfoUtil__m_write_1__pO(this, p_initData)
+procedure LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this, p_initData)
    local l_initData
     l_initData := p_initData
     return 0

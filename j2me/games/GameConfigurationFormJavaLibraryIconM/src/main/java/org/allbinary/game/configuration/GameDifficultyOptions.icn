@@ -55,7 +55,7 @@ procedure GameDifficultyOptions__init_5(this, p_commandListener, p_title, p_list
         if (jexc ~= 0) then {
             return 0
         }
-        jm_initCommands_1__hO(this, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -114,7 +114,7 @@ procedure GameDifficultyOptions__m_save_0(this)
     return 0
    return 0
 end
-procedure GameDifficultyOptions__m_initCommands_1__pO(this, p_cmdListener)
+procedure GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
    local l_cmdListener, l_gameCommandsFactory
     l_cmdListener := p_cmdListener
         l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0()
@@ -129,7 +129,7 @@ procedure GameDifficultyOptions__m_initCommands_1__pO(this, p_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_setCommandListener_1__hO(this, l_cmdListener)
+        jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener)
         if (jexc ~= 0) then {
             return 0
         }
@@ -152,12 +152,12 @@ procedure GameDifficultyOptions__m_update_0(this)
     return 0
    return 0
 end
-procedure GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option)
+procedure GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
    local l_list, l_name, l_option, l_choiceGroup
     l_list := p_list
     l_name := p_name
     l_option := p_option
-        l_choiceGroup := jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
+        l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option)
         if (jexc ~= 0) then {
             return 0
         }
@@ -174,8 +174,8 @@ procedure GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option)
     return 0
    return 0
 end
-procedure GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
-   local l_list, l_name, l_option, l_METHOD_NAME, l_NAME, l_choiceGroup, l_size, l_anyType, l_index, jfirst_N80069
+procedure GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
+   local l_list, l_name, l_option, l_METHOD_NAME, l_NAME, l_choiceGroup, l_size, l_anyType, l_index, jfirst_N80178
     l_list := p_list
     l_name := p_name
     l_option := p_option
@@ -192,12 +192,12 @@ procedure GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, 
         l_anyType := 0
         
             l_index := 0
-            jfirst_N80069 := 1
+            jfirst_N80178 := 1
             repeat {
-                if (jfirst_N80069 = 0) then {
+                if (jfirst_N80178 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N80069 := 0
+                jfirst_N80178 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

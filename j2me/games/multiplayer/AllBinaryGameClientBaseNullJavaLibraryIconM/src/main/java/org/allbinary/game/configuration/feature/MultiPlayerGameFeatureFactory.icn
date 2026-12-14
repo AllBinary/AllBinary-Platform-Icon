@@ -54,7 +54,7 @@ procedure MultiPlayerGameFeatureFactory__new_0()
     return this
    return 0
 end
-procedure MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this, p_anyType)
+procedure MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this, p_anyType)
    local l_anyType, l_gameCommandsFactory, l_canvas
     l_anyType := p_anyType
         l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0()

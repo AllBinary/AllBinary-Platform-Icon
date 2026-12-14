@@ -69,7 +69,7 @@ procedure CompositeGroup__m_clear_0(this)
     return 0
    return 0
 end
-procedure CompositeGroup__m_add_1__pO(this, p_groupInterface)
+procedure CompositeGroup__m_add_1__pO__xGroup(this, p_groupInterface)
    local l_groupInterface, l_commonStrings, l_groupCommonFactory, l_stringBuffer
     l_groupInterface := p_groupInterface
         l_commonStrings := CommonStrings__s_getInstance_0()
@@ -104,17 +104,17 @@ procedure CompositeGroup__m_add_1__pO(this, p_groupInterface)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface)
+        jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)
         if (jexc ~= 0) then {
             return 0
         }
     return 0
    return 0
 end
-procedure CompositeGroup__m_isInGroup_1__pO(this, p_groupInterface)
+procedure CompositeGroup__m_isInGroup_1__pO__xGroup(this, p_groupInterface)
    local l_groupInterface
     l_groupInterface := p_groupInterface
-        if (jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface) ~= 0) then {
+        if (jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface) ~= 0) then {
             return 1
         } else {
             return 0

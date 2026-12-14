@@ -110,7 +110,7 @@ procedure GroupFactory__m_getNextGroupByName_1__pS(this, p_name)
     return 0
    return 0
 end
-procedure GroupFactory__m_init_2__pIA(this, p_groups, p_nameArray)
+procedure GroupFactory__m_init_2__pIA__xshort_StringA(this, p_groups, p_nameArray)
    local l_groups, l_nameArray, l_stringMaker, l_stringUtil, l_TEAM, l_size, l_name
     l_groups := p_groups
     l_nameArray := p_nameArray
@@ -150,7 +150,7 @@ procedure GroupFactory__m_init_2__pIA(this, p_groups, p_nameArray)
                     break
                 }
             }
-            jm_add_1__hO(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
+            jm_add_1__hO__xGroup(GroupFactory__uget_list(this), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
             if (jexc ~= 0) then {
                 break
             }
