@@ -157,7 +157,7 @@ procedure Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this, 
    return 0
 end
 procedure Tokenizer__m_getTokens_1__pO__xBasicArrayList(this, p_stringVector)
-   local l_stringVector, l_tokenHashtable, l_string, l_end, l_size, l_index, jfirst_N70873
+   local l_stringVector, l_tokenHashtable, l_string, l_end, l_size, l_index, jfirst_N68080
     l_stringVector := p_stringVector
         l_tokenHashtable := jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (jexc ~= 0) then {
@@ -174,12 +174,12 @@ procedure Tokenizer__m_getTokens_1__pO__xBasicArrayList(this, p_stringVector)
         }
         
             l_index := 0
-            jfirst_N70873 := 1
+            jfirst_N68080 := 1
             repeat {
-                if (jfirst_N70873 = 0) then {
+                if (jfirst_N68080 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70873 := 0
+                jfirst_N68080 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

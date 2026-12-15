@@ -97,16 +97,16 @@ procedure ResourceLoadingLevelFactory__s_getInstance_0()
    return 0
 end
 procedure ResourceLoadingLevelFactory__m_getLevelString_1__pI(this, p_level)
-   local l_level, l_index, jfirst_N66737
+   local l_level, l_index, jfirst_N66345
     l_level := p_level
         
             l_index := 0
-            jfirst_N66737 := 1
+            jfirst_N66345 := 1
             repeat {
-                if (jfirst_N66737 = 0) then {
+                if (jfirst_N66345 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66737 := 0
+                jfirst_N66345 := 0
                 if (not (l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) then {
                     break
                 }

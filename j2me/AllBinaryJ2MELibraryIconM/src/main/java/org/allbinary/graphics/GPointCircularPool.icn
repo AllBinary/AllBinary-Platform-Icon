@@ -30,7 +30,7 @@ procedure GPointCircularPool__initFields(this)
    return 0
 end
 procedure GPointCircularPool__init_1(this, p_size)
-   local l_size, l_index, jfirst_N66444
+   local l_size, l_index, jfirst_N66086
     l_size := p_size
     BaseCircularPool__init_0(this)
     if (jexc ~= 0) then {
@@ -47,12 +47,12 @@ procedure GPointCircularPool__init_1(this, p_size)
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N66444 := 1
+            jfirst_N66086 := 1
             repeat {
-                if (jfirst_N66444 = 0) then {
+                if (jfirst_N66086 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N66444 := 0
+                jfirst_N66086 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

@@ -220,7 +220,7 @@ procedure BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(this
    return 0
 end
 procedure BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(this, p_list, p_inputToGameKeyMapping)
-   local l_list, l_inputToGameKeyMapping, l_touchButtonInput, l_index, jfirst_N71622
+   local l_list, l_inputToGameKeyMapping, l_touchButtonInput, l_index, jfirst_N70232
     l_list := p_list
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
         jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str(jr_lit(jls_98f37eb3e7d8f3f1)))
@@ -230,12 +230,12 @@ procedure BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_In
         l_touchButtonInput := 0
         
             l_index := ji((jm_size_0(l_list) - 1))
-            jfirst_N71622 := 1
+            jfirst_N70232 := 1
             repeat {
-                if (jfirst_N71622 = 0) then {
+                if (jfirst_N70232 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N71622 := 0
+                jfirst_N70232 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

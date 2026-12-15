@@ -82,7 +82,7 @@ procedure GroupLayerManagerListener__new_0()
    return 0
 end
 procedure GroupLayerManagerListener__m_clear_0(this)
-   local l_groupList, l_size, l_index, jfirst_N72567
+   local l_groupList, l_size, l_index, jfirst_N81793
         l_groupList := 0
         l_size := jm_size_0(GroupLayerManagerListener__uget_list(this))
         if (jexc ~= 0) then {
@@ -90,12 +90,12 @@ procedure GroupLayerManagerListener__m_clear_0(this)
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N72567 := 1
+            jfirst_N81793 := 1
             repeat {
-                if (jfirst_N72567 = 0) then {
+                if (jfirst_N81793 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N72567 := 0
+                jfirst_N81793 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -174,7 +174,7 @@ procedure GroupLayerManagerListener__m_getGroupSizeById_1__pI(this, p_groupId)
    return 0
 end
 procedure GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this, p_groupInterface)
-   local l_groupInterface, l_id, l_size, l_index, jfirst_N73600, l_groupSize
+   local l_groupInterface, l_id, l_size, l_index, jfirst_N82826, l_groupSize
     l_groupInterface := p_groupInterface
         l_id := jm_getGroupId_0(l_groupInterface)
         if (jexc ~= 0) then {
@@ -186,12 +186,12 @@ procedure GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N73600 := 1
+            jfirst_N82826 := 1
             repeat {
-                if (jfirst_N73600 = 0) then {
+                if (jfirst_N82826 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N73600 := 0
+                jfirst_N82826 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -217,7 +217,7 @@ procedure GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this
    return 0
 end
 procedure GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this, p_id, p_excludeGroupList)
-   local l_id, l_excludeGroupList, l_size, l_groupInterfaceArray, l_groupInterface, l_groupId, l_index, jfirst_N74072, l_size2, l_index2, jfirst_N74188
+   local l_id, l_excludeGroupList, l_size, l_groupInterfaceArray, l_groupInterface, l_groupId, l_index, jfirst_N83298, l_size2, l_index2, jfirst_N83414
     l_id := p_id
     l_excludeGroupList := p_excludeGroupList
         l_size := jm_size_0(l_excludeGroupList)
@@ -229,12 +229,12 @@ procedure GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(th
         l_groupId := 0
         
             l_index := ji((l_size - 1))
-            jfirst_N74072 := 1
+            jfirst_N83298 := 1
             repeat {
-                if (jfirst_N74072 = 0) then {
+                if (jfirst_N83298 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N74072 := 0
+                jfirst_N83298 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -245,12 +245,12 @@ procedure GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(th
             l_size2 := jr_alen(l_groupInterfaceArray)
             
                 l_index2 := 0
-                jfirst_N74188 := 1
+                jfirst_N83414 := 1
                 repeat {
-                    if (jfirst_N74188 = 0) then {
+                    if (jfirst_N83414 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N74188 := 0
+                    jfirst_N83414 := 0
                     if (not (l_index2 < l_size2)) then {
                         break
                     }
@@ -278,7 +278,7 @@ procedure GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(th
    return 0
 end
 procedure GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int(this, p_excludeGroupList, p_maxSize)
-   local l_excludeGroupList, l_maxSize, l_size, l_index, jfirst_N74589, l_groupSize
+   local l_excludeGroupList, l_maxSize, l_size, l_index, jfirst_N83815, l_groupSize
     l_excludeGroupList := p_excludeGroupList
     l_maxSize := p_maxSize
         l_size := jm_size_0(GroupLayerManagerListener__uget_list(this))
@@ -287,12 +287,12 @@ procedure GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicA
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N74589 := 1
+            jfirst_N83815 := 1
             repeat {
-                if (jfirst_N74589 = 0) then {
+                if (jfirst_N83815 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N74589 := 0
+                jfirst_N83815 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -339,7 +339,7 @@ procedure GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject(this
    return 0
 end
 procedure GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent)
-   local l_layerManagerEvent, l_layerInterface, l_groupInterfaceArray, l_size, l_id, l_groupList, l_index, jfirst_N75341
+   local l_layerManagerEvent, l_layerInterface, l_groupInterfaceArray, l_size, l_id, l_groupList, l_index, jfirst_N84567
     l_layerManagerEvent := p_layerManagerEvent
         l_layerInterface := jm_getLayerInterface_0(l_layerManagerEvent)
         if (jexc ~= 0) then {
@@ -354,12 +354,12 @@ procedure GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerMa
         l_groupList := 0
         
             l_index := 0
-            jfirst_N75341 := 1
+            jfirst_N84567 := 1
             repeat {
-                if (jfirst_N75341 = 0) then {
+                if (jfirst_N84567 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75341 := 0
+                jfirst_N84567 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -392,7 +392,7 @@ procedure GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerMa
    return 0
 end
 procedure GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent)
-   local l_layerManagerEvent, l_layerInterface, l_groupInterfaceArray, l_size, l_id, l_groupList, l_index, jfirst_N76006
+   local l_layerManagerEvent, l_layerInterface, l_groupInterfaceArray, l_size, l_id, l_groupList, l_index, jfirst_N85232
     l_layerManagerEvent := p_layerManagerEvent
         l_layerInterface := jm_getLayerInterface_0(l_layerManagerEvent)
         if (jexc ~= 0) then {
@@ -407,12 +407,12 @@ procedure GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerMa
         l_groupList := 0
         
             l_index := 0
-            jfirst_N76006 := 1
+            jfirst_N85232 := 1
             repeat {
-                if (jfirst_N76006 = 0) then {
+                if (jfirst_N85232 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N76006 := 0
+                jfirst_N85232 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -436,7 +436,7 @@ procedure GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerMa
    return 0
 end
 procedure GroupLayerManagerListener__m_log_0(this)
-   local l_stringBuffer, l_GROUP, l_SPACE, l_TOTAL_LABEL, l_size, l_index, jfirst_N76544, l_groupList
+   local l_stringBuffer, l_GROUP, l_SPACE, l_TOTAL_LABEL, l_size, l_index, jfirst_N85770, l_groupList
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
@@ -456,12 +456,12 @@ procedure GroupLayerManagerListener__m_log_0(this)
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N76544 := 1
+            jfirst_N85770 := 1
             repeat {
-                if (jfirst_N76544 = 0) then {
+                if (jfirst_N85770 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N76544 := 0
+                jfirst_N85770 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

@@ -122,7 +122,7 @@ procedure TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestI
    return 0
 end
 procedure TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this, p_allbinaryLayerManager, p_list)
-   local l_allbinaryLayerManager, l_list, l_key, l_gameKeyEvent, l_size, l_index, jfirst_N79235
+   local l_allbinaryLayerManager, l_list, l_key, l_gameKeyEvent, l_size, l_index, jfirst_N84374
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_list := p_list
         l_key := 0
@@ -133,12 +133,12 @@ procedure TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManag
         }
         
             l_index := 0
-            jfirst_N79235 := 1
+            jfirst_N84374 := 1
             repeat {
-                if (jfirst_N79235 = 0) then {
+                if (jfirst_N84374 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N79235 := 0
+                jfirst_N84374 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

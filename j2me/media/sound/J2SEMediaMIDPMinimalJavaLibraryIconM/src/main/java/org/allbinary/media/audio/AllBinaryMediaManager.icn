@@ -141,7 +141,7 @@ procedure AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface)
    return 0
 end
 procedure AllBinaryMediaManager__s_createPlayer_1__pS(p_resource)
-   local l_resource, l_inputStream, l_bufferedInputStream, l_e, l_logUtil, l_commonString
+   local l_resource, l_inputStream, l_bufferedInputStream, jreturn_N75066, l_e, l_logUtil, l_commonString
     AllBinaryMediaManager__clinit()
     l_resource := p_resource
         if (((l_resource ~= 0) & (Manager__sget_TONE_DEVICE_LOCATOR() ~= 0)) & (jm_startsWith_1__hS(l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) ~= 0)) then {
@@ -156,7 +156,11 @@ procedure AllBinaryMediaManager__s_createPlayer_1__pS(p_resource)
                 if (jexc ~= 0) then {
                     break
                 }
-                return PCClipWavPlayer__new_1(l_bufferedInputStream)
+                jreturn_N75066 := PCClipWavPlayer__new_1(l_bufferedInputStream)
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N75066
                 break
             }
             if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

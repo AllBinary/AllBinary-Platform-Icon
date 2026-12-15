@@ -155,7 +155,7 @@ procedure CommandFormInputProcessor__m_processCommand_0(this)
    return 0
 end
 procedure CommandFormInputProcessor__m_processInputList_0(this)
-   local l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N83635, l_e
+   local l_motionInputsIndex, l_list, l_size, l_key, l_gameKeyEvent, l_index, jfirst_N89174, jreturn_N89512, jreturn_N89492, l_e
         repeat {
             l_motionInputsIndex := jm_processMotionInputs_0(this)
             if (jexc ~= 0) then {
@@ -173,12 +173,12 @@ procedure CommandFormInputProcessor__m_processInputList_0(this)
             l_gameKeyEvent := 0
             
                 l_index := 0
-                jfirst_N83635 := 1
+                jfirst_N89174 := 1
                 repeat {
-                    if (jfirst_N83635 = 0) then {
+                    if (jfirst_N89174 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N83635 := 0
+                    jfirst_N89174 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -204,9 +204,17 @@ procedure CommandFormInputProcessor__m_processInputList_0(this)
                 break
             }
             if (if (l_size > 0) then &null else (l_motionInputsIndex >= 0)) then {
-                return 1
+                jreturn_N89512 := 1
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N89512
             } else {
-                return (-1)
+                jreturn_N89492 := (-1)
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N89492
             }
             break
         }

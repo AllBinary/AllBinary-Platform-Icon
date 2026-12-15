@@ -60,7 +60,7 @@ procedure CancelTouchButtonInputFactory__s_getInstance_0()
    return 0
 end
 procedure CancelTouchButtonInputFactory__init_0(this)
-   local l_basicTouchInputFactory, l_index, jfirst_N67580
+   local l_basicTouchInputFactory, l_index, jfirst_N67159
     Object__init_0(this)
     if (jexc ~= 0) then {
         return 0
@@ -72,12 +72,12 @@ procedure CancelTouchButtonInputFactory__init_0(this)
         }
         
             l_index := ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1))
-            jfirst_N67580 := 1
+            jfirst_N67159 := 1
             repeat {
-                if (jfirst_N67580 = 0) then {
+                if (jfirst_N67159 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67580 := 0
+                jfirst_N67159 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

@@ -86,7 +86,7 @@ procedure OperatingSystemFactory__new_0()
    return 0
 end
 procedure OperatingSystemFactory__m_getOperatingSystemInstance_0(this)
-   local l_operatingSystems, l_systemProperties, l_osName, l_osArch, l_osVersion, l_log, l_e
+   local l_operatingSystems, l_systemProperties, l_osName, l_osArch, l_osVersion, l_log, jreturn_N69158, l_e
         repeat {
             l_operatingSystems := OperatingSystems__s_getInstance_0()
             if (jexc ~= 0) then {
@@ -166,7 +166,11 @@ procedure OperatingSystemFactory__m_getOperatingSystemInstance_0(this)
                     break
                 }
             }
-            return OperatingSystemFactory__uget_genericOperatingSystem(this)
+            jreturn_N69158 := OperatingSystemFactory__uget_genericOperatingSystem(this)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N69158
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

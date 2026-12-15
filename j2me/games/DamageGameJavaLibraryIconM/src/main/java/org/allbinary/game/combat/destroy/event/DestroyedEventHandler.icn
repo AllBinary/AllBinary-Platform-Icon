@@ -112,13 +112,13 @@ procedure DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface
    return 0
 end
 procedure DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
-   local l_eventObject, l_index, jfirst_N74345, l_collidableDestroyableDamageableLayer, l_e
+   local l_eventObject, l_index, jfirst_N75975, l_collidableDestroyableDamageableLayer, l_e
     l_eventObject := p_eventObject
         
             l_index := jm_size_0(DestroyedEventHandler__uget_list(this))
-            jfirst_N74345 := 1
+            jfirst_N75975 := 1
             repeat {
-                jfirst_N74345 := 0
+                jfirst_N75975 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

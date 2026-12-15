@@ -70,16 +70,16 @@ procedure SpriteIndexedAnimation__m_getAnimationSize_0(this)
    return 0
 end
 procedure SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
-   local l_basicColor, l_index, jfirst_N73789
+   local l_basicColor, l_index, jfirst_N71474
     l_basicColor := p_basicColor
         
             l_index := 0
-            jfirst_N73789 := 1
+            jfirst_N71474 := 1
             repeat {
-                if (jfirst_N73789 = 0) then {
+                if (jfirst_N71474 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73789 := 0
+                jfirst_N71474 := 0
                 if (not (l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) then {
                     break
                 }

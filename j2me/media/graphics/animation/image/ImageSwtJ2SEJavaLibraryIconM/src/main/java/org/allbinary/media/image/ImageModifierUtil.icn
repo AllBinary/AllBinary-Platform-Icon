@@ -87,7 +87,7 @@ procedure ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this, p_basicCo
    return 0
 end
 procedure ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
-   local l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_newBufferedImage, l_swtImage, l_r, l_g, l_b, l_width, l_height, l_imageData, l_rx, l_gx, l_bx, l_index3, l_index, jfirst_N75051, l_index2, jfirst_N75059
+   local l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_newBufferedImage, l_swtImage, l_r, l_g, l_b, l_width, l_height, l_imageData, l_rx, l_gx, l_bx, l_index3, l_index, jfirst_N72318, l_index2, jfirst_N72326
     l_unusedOriginalImage := p_unusedOriginalImage
     l_image := p_image
     l_imageIndex := p_imageIndex
@@ -128,23 +128,23 @@ procedure ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(th
             l_index3 := 0
             
                 l_index := 0
-                jfirst_N75051 := 1
+                jfirst_N72318 := 1
                 repeat {
-                    if (jfirst_N75051 = 0) then {
+                    if (jfirst_N72318 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N75051 := 0
+                    jfirst_N72318 := 0
                     if (not (l_index < l_width)) then {
                         break
                     }
                 
                     l_index2 := 0
-                    jfirst_N75059 := 1
+                    jfirst_N72326 := 1
                     repeat {
-                        if (jfirst_N75059 = 0) then {
+                        if (jfirst_N72326 = 0) then {
                             l_index2 := ji((l_index2 + 1))
                         }
-                        jfirst_N75059 := 0
+                        jfirst_N72326 := 0
                         if (not (l_index2 < l_height)) then {
                             break
                         }
@@ -188,7 +188,7 @@ procedure ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(th
    return 0
 end
 procedure ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
-   local l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_openGLESImage, l_newBufferedImage, l_swtImage, l_MAX, l_r, l_g, l_b, l_rx, l_gx, l_bx, l_imageData, l_size, l_index, jfirst_N77046
+   local l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor, l_openGLESImage, l_newBufferedImage, l_swtImage, l_MAX, l_r, l_g, l_b, l_rx, l_gx, l_bx, l_imageData, l_size, l_index, jfirst_N74313
     l_unusedOriginalImage := p_unusedOriginalImage
     l_image := p_image
     l_imageIndex := p_imageIndex
@@ -247,12 +247,12 @@ procedure ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor
             l_size := jr_alen(jgetf_data(l_imageData))
             
                 l_index := 0
-                jfirst_N77046 := 1
+                jfirst_N74313 := 1
                 repeat {
-                    if (jfirst_N77046 = 0) then {
+                    if (jfirst_N74313 = 0) then {
                         l_index := ji((l_index + 4))
                     }
-                    jfirst_N77046 := 0
+                    jfirst_N74313 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -345,7 +345,7 @@ procedure ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int(this, p_image, p_a
    return 0
 end
 procedure ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray)
-   local l_originalImageArray, l_newImageArray, l_size, l_originalImage, l_index, jfirst_N78809, l_image, l_e, l_commonStrings
+   local l_originalImageArray, l_newImageArray, l_size, l_originalImage, l_index, jfirst_N76076, l_image, jreturn_N76292, l_e, l_commonStrings
     l_originalImageArray := p_originalImageArray
         repeat {
             l_newImageArray := jr_newArray(jr_alen(l_originalImageArray))
@@ -356,12 +356,12 @@ procedure ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImag
             l_originalImage := 0
             
                 l_index := 0
-                jfirst_N78809 := 1
+                jfirst_N76076 := 1
                 repeat {
-                    if (jfirst_N78809 = 0) then {
+                    if (jfirst_N76076 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N78809 := 0
+                    jfirst_N76076 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -381,7 +381,11 @@ procedure ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImag
             if (jexc ~= 0) then {
                 break
             }
-            return l_newImageArray
+            jreturn_N76292 := l_newImageArray
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N76292
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

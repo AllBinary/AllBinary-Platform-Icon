@@ -124,7 +124,7 @@ procedure MyRandomFactory__m_shuffle_1__pA__xintA(this, p_intArray)
    return 0
 end
 procedure MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this, p_intArray, p_shuffleTotal)
-   local l_intArray, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_index, jfirst_N68038
+   local l_intArray, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_index, jfirst_N67186
     l_intArray := p_intArray
     l_shuffleTotal := p_shuffleTotal
         l_size := jr_alen(l_intArray)
@@ -133,12 +133,12 @@ procedure MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this, p_intArray, p_
         l_value := 0
         
             l_index := 0
-            jfirst_N68038 := 1
+            jfirst_N67186 := 1
             repeat {
-                if (jfirst_N68038 = 0) then {
+                if (jfirst_N67186 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68038 := 0
+                jfirst_N67186 := 0
                 if (not (l_index < l_shuffleTotal)) then {
                     break
                 }
@@ -181,7 +181,7 @@ procedure MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this, p_intArray, p_int
    return 0
 end
 procedure MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this, p_intArray, p_intArray2, p_shuffleTotal)
-   local l_intArray, l_intArray2, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_value2, l_index, jfirst_N68683
+   local l_intArray, l_intArray2, l_shuffleTotal, l_size, l_randomIndex, l_randomIndex2, l_value, l_value2, l_index, jfirst_N67831
     l_intArray := p_intArray
     l_intArray2 := p_intArray2
     l_shuffleTotal := p_shuffleTotal
@@ -192,12 +192,12 @@ procedure MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this, p_intAr
         l_value2 := 0
         
             l_index := 0
-            jfirst_N68683 := 1
+            jfirst_N67831 := 1
             repeat {
-                if (jfirst_N68683 = 0) then {
+                if (jfirst_N67831 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68683 := 0
+                jfirst_N67831 := 0
                 if (not (l_index < l_shuffleTotal)) then {
                     break
                 }
@@ -241,7 +241,7 @@ procedure MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this, p_intAr
    return 0
 end
 procedure MyRandomFactory__s_main_1__pA(p_args)
-   local l_args, l_randomFactory, l_stringBuilder, l_commonSeps, l_size2, l_index, jfirst_N69370, l_intArray, l_intArray2, l_size, jfirst_N69761, jfirst_N69948, jfirst_N70182, l_found, jfirst_N70400, l_index2, jfirst_N70429
+   local l_args, l_randomFactory, l_stringBuilder, l_commonSeps, l_size2, l_index, jfirst_N68518, l_intArray, l_intArray2, l_size, jfirst_N68909, jfirst_N69096, jfirst_N69330, l_found, jfirst_N69548, l_index2, jfirst_N69577
     MyRandomFactory__clinit()
     l_args := p_args
         l_randomFactory := MyRandomFactory__s_getInstance_0()
@@ -259,12 +259,12 @@ procedure MyRandomFactory__s_main_1__pA(p_args)
         l_size2 := 100
         
             l_index := 0
-            jfirst_N69370 := 1
+            jfirst_N68518 := 1
             repeat {
-                if (jfirst_N69370 = 0) then {
+                if (jfirst_N68518 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69370 := 0
+                jfirst_N68518 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }
@@ -295,12 +295,12 @@ procedure MyRandomFactory__s_main_1__pA(p_args)
         l_size := jr_alen(l_intArray)
         
             l_index := 0
-            jfirst_N69761 := 1
+            jfirst_N68909 := 1
             repeat {
-                if (jfirst_N69761 = 0) then {
+                if (jfirst_N68909 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69761 := 0
+                jfirst_N68909 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -322,12 +322,12 @@ procedure MyRandomFactory__s_main_1__pA(p_args)
         }
         
             l_index := 0
-            jfirst_N69948 := 1
+            jfirst_N69096 := 1
             repeat {
-                if (jfirst_N69948 = 0) then {
+                if (jfirst_N69096 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69948 := 0
+                jfirst_N69096 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -349,12 +349,12 @@ procedure MyRandomFactory__s_main_1__pA(p_args)
         }
         
             l_index := 0
-            jfirst_N70182 := 1
+            jfirst_N69330 := 1
             repeat {
-                if (jfirst_N70182 = 0) then {
+                if (jfirst_N69330 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70182 := 0
+                jfirst_N69330 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -373,24 +373,24 @@ procedure MyRandomFactory__s_main_1__pA(p_args)
         l_found := 0
         
             l_index := 0
-            jfirst_N70400 := 1
+            jfirst_N69548 := 1
             repeat {
-                if (jfirst_N70400 = 0) then {
+                if (jfirst_N69548 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70400 := 0
+                jfirst_N69548 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
             l_found := 0
             
                 l_index2 := 0
-                jfirst_N70429 := 1
+                jfirst_N69577 := 1
                 repeat {
-                    if (jfirst_N70429 = 0) then {
+                    if (jfirst_N69577 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N70429 := 0
+                    jfirst_N69577 := 0
                     if (not (l_index2 < l_size)) then {
                         break
                     }

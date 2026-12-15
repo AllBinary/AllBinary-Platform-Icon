@@ -100,15 +100,15 @@ procedure InputToGameKeyMapping__new_0()
    return 0
 end
 procedure InputToGameKeyMapping__m_clear_0(this)
-   local l_index, jfirst_N75587
+   local l_index, jfirst_N81598
         
             l_index := ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1))
-            jfirst_N75587 := 1
+            jfirst_N81598 := 1
             repeat {
-                if (jfirst_N75587 = 0) then {
+                if (jfirst_N81598 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N75587 := 0
+                jfirst_N81598 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -136,16 +136,16 @@ procedure InputToGameKeyMapping__m_removeAll_0(this)
    return 0
 end
 procedure InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
-   local l_inputToGameKeyMapping, l_index, jfirst_N75823, l_input
+   local l_inputToGameKeyMapping, l_index, jfirst_N81834, l_input
     l_inputToGameKeyMapping := p_inputToGameKeyMapping
         
             l_index := ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1))
-            jfirst_N75823 := 1
+            jfirst_N81834 := 1
             repeat {
-                if (jfirst_N75823 = 0) then {
+                if (jfirst_N81834 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N75823 := 0
+                jfirst_N81834 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -167,17 +167,17 @@ procedure InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this
    return 0
 end
 procedure InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(this, p_input, p_list)
-   local l_input, l_list, l_index, jfirst_N76142, l_mappedToInput
+   local l_input, l_list, l_index, jfirst_N82153, l_mappedToInput
     l_input := p_input
     l_list := p_list
         
             l_index := ji((jm_size_0(l_list) - 1))
-            jfirst_N76142 := 1
+            jfirst_N82153 := 1
             repeat {
-                if (jfirst_N76142 = 0) then {
+                if (jfirst_N82153 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N76142 := 0
+                jfirst_N82153 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -253,7 +253,7 @@ procedure InputToGameKeyMapping__m_getMaxMappable_0(this)
    return 0
 end
 procedure InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id)
-   local l_id, l_list, l_inputFactory, l_index, jfirst_N77256, l_input
+   local l_id, l_list, l_inputFactory, l_index, jfirst_N83267, l_input
     l_id := p_id
         l_list := BasicArrayListD__new_0()
         if (jexc ~= 0) then {
@@ -265,12 +265,12 @@ procedure InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id)
         }
         
             l_index := 0
-            jfirst_N77256 := 1
+            jfirst_N83267 := 1
             repeat {
-                if (jfirst_N77256 = 0) then {
+                if (jfirst_N83267 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N77256 := 0
+                jfirst_N83267 := 0
                 if (not (l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))) then {
                     break
                 }
@@ -324,15 +324,15 @@ procedure InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey(this, p_c
    return 0
 end
 procedure InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(this, p_canvas)
-   local l_canvas, l_nextKey, l_smallestKey, l_index, jfirst_N78165
+   local l_canvas, l_nextKey, l_smallestKey, l_index, jfirst_N84176
     l_canvas := p_canvas
         l_nextKey := 0
         l_smallestKey := 0
         
             l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-            jfirst_N78165 := 1
+            jfirst_N84176 := 1
             repeat {
-                jfirst_N78165 := 0
+                jfirst_N84176 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -352,7 +352,7 @@ procedure InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(t
    return 0
 end
 procedure InputToGameKeyMapping__m_init_1__pO__xCanvas(this, p_canvas)
-   local l_canvas, l_negativePlatformToGameKeyMapping, l_smallestKey, l_index, jfirst_N78690, jfirst_N78840, l_t
+   local l_canvas, l_negativePlatformToGameKeyMapping, l_smallestKey, l_index, jfirst_N84701, jfirst_N84851, l_t
     l_canvas := p_canvas
         repeat {
             l_negativePlatformToGameKeyMapping := jr_newArray(0)
@@ -374,9 +374,9 @@ procedure InputToGameKeyMapping__m_init_1__pO__xCanvas(this, p_canvas)
                 }
                 
                     l_index := jr_alen(l_negativePlatformToGameKeyMapping)
-                    jfirst_N78690 := 1
+                    jfirst_N84701 := 1
                     repeat {
-                        jfirst_N78690 := 0
+                        jfirst_N84701 := 0
                         if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                             break
                         }
@@ -392,9 +392,9 @@ procedure InputToGameKeyMapping__m_init_1__pO__xCanvas(this, p_canvas)
             }
             
                 l_index := jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-                jfirst_N78840 := 1
+                jfirst_N84851 := 1
                 repeat {
-                    jfirst_N78840 := 0
+                    jfirst_N84851 := 0
                     if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                         break
                     }

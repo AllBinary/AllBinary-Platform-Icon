@@ -421,7 +421,7 @@ procedure DemoCanvas__m_getCustomCommands_0(this)
    return 0
 end
 procedure DemoCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
-   local l_cmdListener, l_commandArray, l_size, l_index, jfirst_N106765
+   local l_cmdListener, l_commandArray, l_size, l_index, jfirst_N106842
     l_cmdListener := p_cmdListener
         jm_removeAllCommands_0(this)
         if (jexc ~= 0) then {
@@ -434,12 +434,12 @@ procedure DemoCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener
         l_size := jr_alen(l_commandArray)
         
             l_index := 0
-            jfirst_N106765 := 1
+            jfirst_N106842 := 1
             repeat {
-                if (jfirst_N106765 = 0) then {
+                if (jfirst_N106842 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N106765 := 0
+                jfirst_N106842 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

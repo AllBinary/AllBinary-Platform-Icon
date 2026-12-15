@@ -146,7 +146,7 @@ end
 procedure TsUtil__m_getClassClassLoader_1__pO__xAny(this, p_anyType)
    local l_anyType
     l_anyType := p_anyType
-        return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        return jm_getClassLoader_0(jr_classOfObject(l_anyType))
     return 0
    return 0
 end

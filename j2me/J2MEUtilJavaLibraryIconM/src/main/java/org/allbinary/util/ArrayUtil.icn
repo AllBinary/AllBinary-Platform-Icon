@@ -62,7 +62,7 @@ procedure ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this, p_original, p_newLength)
    local l_original, l_newLength
     l_original := p_original
     l_newLength := p_newLength
-        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original))
+        return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classOfObject(l_original))
     return 0
    return 0
 end
@@ -212,19 +212,19 @@ procedure ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this, p_original, p_n
    return 0
 end
 procedure ArrayUtil__m_reverse_1__pA__xintA(this, p_intArray)
-   local l_intArray, l_length, l_temp, l_size, l_index, jfirst_N70021
+   local l_intArray, l_length, l_temp, l_size, l_index, jfirst_N69027
     l_intArray := p_intArray
         l_length := ji((jr_alen(l_intArray) - 1))
         l_temp := 0
         l_size := jidiv(l_length, 2)
         
             l_index := 0
-            jfirst_N70021 := 1
+            jfirst_N69027 := 1
             repeat {
-                if (jfirst_N70021 = 0) then {
+                if (jfirst_N69027 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70021 := 0
+                jfirst_N69027 := 0
                 if (not (l_index <= l_size)) then {
                     break
                 }
@@ -248,7 +248,7 @@ procedure ArrayUtil__m_reverse_1__pA__xintA(this, p_intArray)
    return 0
 end
 procedure ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_height)
-   local l_intArray, l_width, l_height, l_length, l_temp, l_index, l_rowIndex, l_y, jfirst_N70424, l_x, jfirst_N70432
+   local l_intArray, l_width, l_height, l_length, l_temp, l_index, l_rowIndex, l_y, jfirst_N69430, l_x, jfirst_N69438
     l_intArray := p_intArray
     l_width := p_width
     l_height := p_height
@@ -258,23 +258,23 @@ procedure ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_
         l_rowIndex := 0
         
             l_y := 0
-            jfirst_N70424 := 1
+            jfirst_N69430 := 1
             repeat {
-                if (jfirst_N70424 = 0) then {
+                if (jfirst_N69430 = 0) then {
                     l_y := ji((l_y + 1))
                 }
-                jfirst_N70424 := 0
+                jfirst_N69430 := 0
                 if (not (l_y <= jidiv(l_length, 2))) then {
                     break
                 }
             
                 l_x := 0
-                jfirst_N70432 := 1
+                jfirst_N69438 := 1
                 repeat {
-                    if (jfirst_N70432 = 0) then {
+                    if (jfirst_N69438 = 0) then {
                         l_x := ji((l_x + 1))
                     }
-                    jfirst_N70432 := 0
+                    jfirst_N69438 := 0
                     if (not (l_x < l_width)) then {
                         break
                     }
@@ -304,7 +304,7 @@ procedure ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_
    return 0
 end
 procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoDimensionalIntArray)
-   local l_twoDimensionalIntArray, l_stringBuffer, l_commonSeps, l_endIndex, l_endIndex2, l_index, jfirst_N71144, l_index2, jfirst_N71191
+   local l_twoDimensionalIntArray, l_stringBuffer, l_commonSeps, l_endIndex, l_endIndex2, l_index, jfirst_N70150, l_index2, jfirst_N70197
     l_twoDimensionalIntArray := p_twoDimensionalIntArray
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -321,12 +321,12 @@ procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoD
         }
         
             l_index := 0
-            jfirst_N71144 := 1
+            jfirst_N70150 := 1
             repeat {
-                if (jfirst_N71144 = 0) then {
+                if (jfirst_N70150 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71144 := 0
+                jfirst_N70150 := 0
                 if (not (l_index < l_endIndex)) then {
                     break
                 }
@@ -336,12 +336,12 @@ procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoD
             }
             
                 l_index2 := 0
-                jfirst_N71191 := 1
+                jfirst_N70197 := 1
                 repeat {
-                    if (jfirst_N71191 = 0) then {
+                    if (jfirst_N70197 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N71191 := 0
+                    jfirst_N70197 := 0
                     if (not (l_index2 < l_endIndex2)) then {
                         break
                     }
@@ -374,7 +374,7 @@ procedure ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoD
    return 0
 end
 procedure ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray)
-   local l_objectArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N71693
+   local l_objectArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N70699
     l_objectArray := p_objectArray
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -386,12 +386,12 @@ procedure ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray)
         }
         
             l_index := 0
-            jfirst_N71693 := 1
+            jfirst_N70699 := 1
             repeat {
-                if (jfirst_N71693 = 0) then {
+                if (jfirst_N70699 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71693 := 0
+                jfirst_N70699 := 0
                 if (not (l_index < jr_alen(l_objectArray))) then {
                     break
                 }
@@ -412,7 +412,7 @@ procedure ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray)
    return 0
 end
 procedure ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this, p_byteArray)
-   local l_byteArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N72073
+   local l_byteArray, l_stringBuffer, l_commonSeps, l_index, jfirst_N71079
     l_byteArray := p_byteArray
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -424,12 +424,12 @@ procedure ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this, p_byteArray)
         }
         
             l_index := 0
-            jfirst_N72073 := 1
+            jfirst_N71079 := 1
             repeat {
-                if (jfirst_N72073 = 0) then {
+                if (jfirst_N71079 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N72073 := 0
+                jfirst_N71079 := 0
                 if (not (l_index < jr_alen(l_byteArray))) then {
                     break
                 }

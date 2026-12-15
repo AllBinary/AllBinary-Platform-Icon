@@ -123,7 +123,7 @@ procedure BooleanUtil__m_isStringBoolean_1__pS(this, p_booleanString)
    return 0
 end
 procedure BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this, p_booleanArray)
-   local l_booleanArray, l_stringMaker, l_size, l_index, jfirst_N67537
+   local l_booleanArray, l_stringMaker, l_size, l_index, jfirst_N67151
     l_booleanArray := p_booleanArray
         l_stringMaker := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -132,12 +132,12 @@ procedure BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this, p_boole
         l_size := jr_alen(l_booleanArray)
         
             l_index := 0
-            jfirst_N67537 := 1
+            jfirst_N67151 := 1
             repeat {
-                if (jfirst_N67537 = 0) then {
+                if (jfirst_N67151 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67537 := 0
+                jfirst_N67151 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

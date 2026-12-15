@@ -78,7 +78,7 @@ procedure DestroyedLayerProcessor__s_getInstance_0()
    return 0
 end
 procedure DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
-   local l_allBinaryLayerManager, l_list, l_size, l_destroyedEventHandler, l_destroyEventCircularStaticPool, l_destroyedEvent, l_layerInterface, l_index, jfirst_N74061, l_layerInterfaceCanBeNull, l_commonStrings
+   local l_allBinaryLayerManager, l_list, l_size, l_destroyedEventHandler, l_destroyEventCircularStaticPool, l_destroyedEvent, l_layerInterface, l_index, jfirst_N75432, l_layerInterfaceCanBeNull, l_commonStrings
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_list := jm_getList_0(this)
         if (jexc ~= 0) then {
@@ -100,12 +100,12 @@ procedure DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this,
         l_layerInterface := 0
         
             l_index := 0
-            jfirst_N74061 := 1
+            jfirst_N75432 := 1
             repeat {
-                if (jfirst_N74061 = 0) then {
+                if (jfirst_N75432 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N74061 := 0
+                jfirst_N75432 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

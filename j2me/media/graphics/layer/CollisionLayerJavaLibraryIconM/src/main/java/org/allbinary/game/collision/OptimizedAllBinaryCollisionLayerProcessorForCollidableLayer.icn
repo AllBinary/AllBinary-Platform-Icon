@@ -50,7 +50,7 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0()
    return 0
 end
 procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex)
-   local l_allBinaryLayerManager, l_layerInterface, l_startIndex, l_collidableInterfaceCompositeInterface, l_collidableBase, l_layerManager, l_size, l_collidableInterfaceCompositeInterface2, l_collidableBase2, l_index, jfirst_N70584
+   local l_allBinaryLayerManager, l_layerInterface, l_startIndex, l_collidableInterfaceCompositeInterface, l_collidableBase, l_layerManager, l_size, l_collidableInterfaceCompositeInterface2, l_collidableBase2, l_index, jfirst_N72467
     l_allBinaryLayerManager := p_allBinaryLayerManager
     l_layerInterface := p_layerInterface
     l_startIndex := p_startIndex
@@ -72,12 +72,12 @@ procedure OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_process
             l_collidableBase2 := 0
             
                 l_index := ji((l_startIndex + 1))
-                jfirst_N70584 := 1
+                jfirst_N72467 := 1
                 repeat {
-                    if (jfirst_N70584 = 0) then {
+                    if (jfirst_N72467 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N70584 := 0
+                    jfirst_N72467 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

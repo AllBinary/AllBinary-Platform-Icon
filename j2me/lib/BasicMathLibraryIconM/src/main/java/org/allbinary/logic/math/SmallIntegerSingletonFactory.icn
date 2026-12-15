@@ -141,17 +141,17 @@ procedure SmallIntegerSingletonFactory__m_getMinAllowed_0(this)
    return 0
 end
 procedure SmallIntegerSingletonFactory__m_initWithRange_2__pII(this, p_value, p_negativeValue)
-   local l_value, l_negativeValue, l_index, jfirst_N68466, jfirst_N68627
+   local l_value, l_negativeValue, l_index, jfirst_N67319, jfirst_N67480
     l_value := p_value
     l_negativeValue := p_negativeValue
         
             l_index := ji((l_value - 1))
-            jfirst_N68466 := 1
+            jfirst_N67319 := 1
             repeat {
-                if (jfirst_N68466 = 0) then {
+                if (jfirst_N67319 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N68466 := 0
+                jfirst_N67319 := 0
                 if (not (l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) then {
                     break
                 }
@@ -165,12 +165,12 @@ procedure SmallIntegerSingletonFactory__m_initWithRange_2__pII(this, p_value, p_
         }
         
             l_index := ji((l_negativeValue - 1))
-            jfirst_N68627 := 1
+            jfirst_N67480 := 1
             repeat {
-                if (jfirst_N68627 = 0) then {
+                if (jfirst_N67480 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N68627 := 0
+                jfirst_N67480 := 0
                 if (not (l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) then {
                     break
                 }
@@ -193,16 +193,16 @@ procedure SmallIntegerSingletonFactory__m_initWithRange_2__pII(this, p_value, p_
    return 0
 end
 procedure SmallIntegerSingletonFactory__m_init_0(this)
-   local l_index, jfirst_N69052, jfirst_N69216
+   local l_index, jfirst_N67905, jfirst_N68069
         if (if (SmallIntegerSingletonFactory__uget_lastMin(this) < SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this)) then &null else (SmallIntegerSingletonFactory__uget_lastNegativeMin(this) < SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this))) then {
             
                 l_index := ji((SmallIntegerSingletonFactory__uget_POSITIVE_MAX(this) - 1))
-                jfirst_N69052 := 1
+                jfirst_N67905 := 1
                 repeat {
-                    if (jfirst_N69052 = 0) then {
+                    if (jfirst_N67905 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N69052 := 0
+                    jfirst_N67905 := 0
                     if (not (l_index >= SmallIntegerSingletonFactory__uget_lastMin(this))) then {
                         break
                     }
@@ -216,12 +216,12 @@ procedure SmallIntegerSingletonFactory__m_init_0(this)
             }
             
                 l_index := ji((SmallIntegerSingletonFactory__uget_NEGATIVE_MAX(this) - 1))
-                jfirst_N69216 := 1
+                jfirst_N68069 := 1
                 repeat {
-                    if (jfirst_N69216 = 0) then {
+                    if (jfirst_N68069 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N69216 := 0
+                    jfirst_N68069 := 0
                     if (not (l_index >= SmallIntegerSingletonFactory__uget_lastNegativeMin(this))) then {
                         break
                     }

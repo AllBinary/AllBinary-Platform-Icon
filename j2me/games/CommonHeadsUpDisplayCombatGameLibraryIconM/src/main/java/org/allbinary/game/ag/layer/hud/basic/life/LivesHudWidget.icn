@@ -71,7 +71,7 @@ procedure LivesHudWidget__new_4(p_animationInterface, p_lifeInterface, p_locatio
    return 0
 end
 procedure LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_maxLives, l_index, jfirst_N69809
+   local l_graphics, l_maxLives, l_index, jfirst_N69194
     l_graphics := p_graphics
         BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if (jexc ~= 0) then {
@@ -83,12 +83,12 @@ procedure LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
         }
         
             l_index := 0
-            jfirst_N69809 := 1
+            jfirst_N69194 := 1
             repeat {
-                if (jfirst_N69809 = 0) then {
+                if (jfirst_N69194 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69809 := 0
+                jfirst_N69194 := 0
                 if (not (l_index < l_maxLives)) then {
                     break
                 }
@@ -126,7 +126,7 @@ procedure LivesHudWidget__m_setX_1__pI(this, p_x)
    return 0
 end
 procedure LivesHudWidget__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_index, jfirst_N70275
+   local l_graphics, l_index, jfirst_N69660
     l_graphics := p_graphics
         jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
@@ -134,9 +134,9 @@ procedure LivesHudWidget__m_paint_1__pO__xGraphics(this, p_graphics)
         }
         
             l_index := jm_get_0(jm_getLifeInterface_0(this))
-            jfirst_N70275 := 1
+            jfirst_N69660 := 1
             repeat {
-                jfirst_N70275 := 0
+                jfirst_N69660 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

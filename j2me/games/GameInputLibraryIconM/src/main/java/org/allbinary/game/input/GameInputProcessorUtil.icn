@@ -49,7 +49,7 @@ procedure GameInputProcessorUtil__new_0()
    return 0
 end
 procedure GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray)
-   local l_inputProcessorArray, l_noInputProcessor, l_total, l_index, jfirst_N66597, l_inputProcessorCanBeNull
+   local l_inputProcessorArray, l_noInputProcessor, l_total, l_index, jfirst_N66252, l_inputProcessorCanBeNull
     GameInputProcessorUtil__clinit()
     l_inputProcessorArray := p_inputProcessorArray
         l_noInputProcessor := GameInputProcessor__s_getInstance_0()
@@ -62,12 +62,12 @@ procedure GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray)
         }
         
             l_index := 0
-            jfirst_N66597 := 1
+            jfirst_N66252 := 1
             repeat {
-                if (jfirst_N66597 = 0) then {
+                if (jfirst_N66252 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66597 := 0
+                jfirst_N66252 := 0
                 if (not (l_index < l_total)) then {
                     break
                 }

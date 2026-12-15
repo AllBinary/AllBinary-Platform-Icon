@@ -110,7 +110,7 @@ procedure DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_in
    return 0
 end
 procedure DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y)
-   local l_graphics, l_stringArray, l_maxWidth, l_charHeight, l_x, l_y, l_extraLines, l_index, jfirst_N69122, l_string, l_width, l_minTotalLines, l_linePortion, l_offset, l_currentLength, l_size
+   local l_graphics, l_stringArray, l_maxWidth, l_charHeight, l_x, l_y, l_extraLines, l_index, jfirst_N68218, l_string, l_width, l_minTotalLines, l_linePortion, l_offset, l_currentLength, l_size
     l_graphics := p_graphics
     l_stringArray := p_stringArray
     l_maxWidth := p_maxWidth
@@ -120,12 +120,12 @@ procedure DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_
         l_extraLines := 0
         
             l_index := 0
-            jfirst_N69122 := 1
+            jfirst_N68218 := 1
             repeat {
-                if (jfirst_N69122 = 0) then {
+                if (jfirst_N68218 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69122 := 0
+                jfirst_N68218 := 0
                 if (not (l_index < jr_alen(l_stringArray))) then {
                     break
                 }

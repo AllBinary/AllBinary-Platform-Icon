@@ -60,7 +60,7 @@ procedure AllBinaryEventCircularPool__new_1(p_max)
    return 0
 end
 procedure AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(this, p_allBinaryEventObjectFactoryInterface)
-   local l_allBinaryEventObjectFactoryInterface, l_size, l_index, jfirst_N66453
+   local l_allBinaryEventObjectFactoryInterface, l_size, l_index, jfirst_N66095
     l_allBinaryEventObjectFactoryInterface := p_allBinaryEventObjectFactoryInterface
         jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)
         if (jexc ~= 0) then {
@@ -72,12 +72,12 @@ procedure AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xA
         }
         
             l_index := 0
-            jfirst_N66453 := 1
+            jfirst_N66095 := 1
             repeat {
-                if (jfirst_N66453 = 0) then {
+                if (jfirst_N66095 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66453 := 0
+                jfirst_N66095 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

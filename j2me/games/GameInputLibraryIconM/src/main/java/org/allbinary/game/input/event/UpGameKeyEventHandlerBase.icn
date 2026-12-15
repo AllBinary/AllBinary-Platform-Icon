@@ -133,13 +133,13 @@ procedure UpGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInter
    return 0
 end
 procedure UpGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
-   local l_eventObject, l_index, jfirst_N68264, l_playerGameInput, l_e
+   local l_eventObject, l_index, jfirst_N67844, l_playerGameInput, l_e
     l_eventObject := p_eventObject
         
             l_index := jm_size_0(UpGameKeyEventHandlerBase__uget_list(this))
-            jfirst_N68264 := 1
+            jfirst_N67844 := 1
             repeat {
-                jfirst_N68264 := 0
+                jfirst_N67844 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -189,7 +189,7 @@ procedure UpGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_Eve
    return 0
 end
 procedure UpGameKeyEventHandlerBase__m_toString_0(this)
-   local l_stringBuffer, l_size, l_index, jfirst_N69155, l_eventListenerInterface, l_e
+   local l_stringBuffer, l_size, l_index, jfirst_N68735, l_eventListenerInterface, l_e
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
@@ -212,12 +212,12 @@ procedure UpGameKeyEventHandlerBase__m_toString_0(this)
         }
         
             l_index := 0
-            jfirst_N69155 := 1
+            jfirst_N68735 := 1
             repeat {
-                if (jfirst_N69155 = 0) then {
+                if (jfirst_N68735 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69155 := 0
+                jfirst_N68735 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

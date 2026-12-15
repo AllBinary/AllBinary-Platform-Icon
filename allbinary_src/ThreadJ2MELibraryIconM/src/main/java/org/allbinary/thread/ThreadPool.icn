@@ -112,7 +112,7 @@ procedure ThreadPool__new_3(p_poolName, p_numThreads, p_priority)
    return 0
 end
 procedure ThreadPool__m_init_0(this)
-   local l_pooledThread, l_i, jfirst_N70721
+   local l_pooledThread, l_i, jfirst_N68003
         if (ThreadPool__uget_isAlive(this) = 0) then {
             ThreadPool__uset_isAlive(this, 1)
             ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0())
@@ -122,12 +122,12 @@ procedure ThreadPool__m_init_0(this)
             l_pooledThread := 0
             
                 l_i := 0
-                jfirst_N70721 := 1
+                jfirst_N68003 := 1
                 repeat {
-                    if (jfirst_N70721 = 0) then {
+                    if (jfirst_N68003 = 0) then {
                         l_i := ji((l_i + 1))
                     }
-                    jfirst_N70721 := 0
+                    jfirst_N68003 := 0
                     if (not (l_i < ThreadPool__uget_numThreads(this))) then {
                         break
                     }
@@ -160,7 +160,7 @@ procedure ThreadPool__m_runAPriorityTask_0(this)
    return 0
 end
 procedure ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_task)
-   local l_task, l_size, l_runnable, l_lowerPriorityRunnable, l_index, jfirst_N71167
+   local l_task, l_size, l_runnable, l_lowerPriorityRunnable, l_index, jfirst_N68449
     l_task := p_task
         
             if (ThreadPool__uget_isAlive(this) = 0) then {
@@ -178,12 +178,12 @@ procedure ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_tas
                 l_lowerPriorityRunnable := jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
                 
                     l_index := 0
-                    jfirst_N71167 := 1
+                    jfirst_N68449 := 1
                     repeat {
-                        if (jfirst_N71167 = 0) then {
+                        if (jfirst_N68449 = 0) then {
                             l_index := ji((l_index + 1))
                         }
-                        jfirst_N71167 := 0
+                        jfirst_N68449 := 0
                         if (not (l_index < l_size)) then {
                             break
                         }

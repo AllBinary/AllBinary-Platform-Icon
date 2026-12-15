@@ -75,7 +75,7 @@ procedure CheatGameInputProcessor__new_1(p_gameCanvas)
    return 0
 end
 procedure CheatGameInputProcessor__m_update_0(this)
-   local l_gameLayerManager, l_list, l_size, l_index, jfirst_N83214, l_anyType, l_key, l_e
+   local l_gameLayerManager, l_list, l_size, l_index, jfirst_N89080, l_anyType, l_key, l_e
         repeat {
             l_gameLayerManager := jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this))
             if (jexc ~= 0) then {
@@ -91,12 +91,12 @@ procedure CheatGameInputProcessor__m_update_0(this)
             }
             
                 l_index := 0
-                jfirst_N83214 := 1
+                jfirst_N89080 := 1
                 repeat {
-                    if (jfirst_N83214 = 0) then {
+                    if (jfirst_N89080 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N83214 := 0
+                    jfirst_N89080 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

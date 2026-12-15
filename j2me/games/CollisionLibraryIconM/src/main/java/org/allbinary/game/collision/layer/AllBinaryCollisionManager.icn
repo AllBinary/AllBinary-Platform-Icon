@@ -69,7 +69,7 @@ procedure AllBinaryCollisionManager__s_getInstance_0()
    return 0
 end
 procedure AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex)
-   local l_layerManager, l_collidableInterfaceCompositeInterface, l_startIndex, l_size, l_index, jfirst_N69978, l_collidableInterfaceCompositeInterface2
+   local l_layerManager, l_collidableInterfaceCompositeInterface, l_startIndex, l_size, l_index, jfirst_N71866, l_collidableInterfaceCompositeInterface2
     l_layerManager := p_layerManager
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface
     l_startIndex := p_startIndex
@@ -79,12 +79,12 @@ procedure AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_Collidable
         }
         
             l_index := ji((l_startIndex + 1))
-            jfirst_N69978 := 1
+            jfirst_N71866 := 1
             repeat {
-                if (jfirst_N69978 = 0) then {
+                if (jfirst_N71866 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69978 := 0
+                jfirst_N71866 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

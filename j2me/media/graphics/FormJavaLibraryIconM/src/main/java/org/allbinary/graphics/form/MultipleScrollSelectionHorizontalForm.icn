@@ -205,7 +205,7 @@ procedure MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this)
    return 0
 end
 procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_start, l_size, l_dx, l_dy, l_item, l_index, jfirst_N77557, l_e
+   local l_graphics, l_start, l_size, l_dx, l_dy, l_item, l_index, jfirst_N79549, l_e
     l_graphics := p_graphics
         repeat {
             jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
@@ -233,12 +233,12 @@ procedure MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this, 
             l_item := 0
             
                 l_index := l_start
-                jfirst_N77557 := 1
+                jfirst_N79549 := 1
                 repeat {
-                    if (jfirst_N77557 = 0) then {
+                    if (jfirst_N79549 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N77557 := 0
+                    jfirst_N79549 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

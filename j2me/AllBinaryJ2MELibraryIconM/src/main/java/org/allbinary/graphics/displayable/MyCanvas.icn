@@ -173,19 +173,19 @@ procedure MyCanvas__m_removeCommand_1__pO__xCommand(this, p_command)
    return 0
 end
 procedure MyCanvas__m_removeAllCommands_0(this)
-   local l_size, l_index, jfirst_N80708
+   local l_size, l_index, jfirst_N84213
         l_size := jm_size_0(MyCanvas__uget_commandStack(this))
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := 0
-            jfirst_N80708 := 1
+            jfirst_N84213 := 1
             repeat {
-                if (jfirst_N80708 = 0) then {
+                if (jfirst_N84213 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N80708 := 0
+                jfirst_N84213 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

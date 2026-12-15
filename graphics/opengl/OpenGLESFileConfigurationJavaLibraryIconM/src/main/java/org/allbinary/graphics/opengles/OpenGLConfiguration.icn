@@ -273,7 +273,7 @@ procedure OpenGLConfiguration__m_read_0(this)
    return 0
 end
 procedure OpenGLConfiguration__m_write_0(this)
-   local l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N75197
+   local l_closeable, l_fileInputStreamFactory, l_fileOutputStream, l_dataOutputStream, l_e, jsave_N72125
         l_closeable := NullCloseable__sget_NULL_CLOSEABLE()
         repeat {
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_6bcb755cd2c2cbdb)), jm_toString_0(this)), this, jr_str(jr_lit(jls_80d0afcb851477df)))
@@ -334,14 +334,14 @@ procedure OpenGLConfiguration__m_write_0(this)
                 return 0
             }
         }
-        jsave_N75197 := jexc
+        jsave_N72125 := jexc
         jexc := 0
             jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc ~= 0) then {
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N75197
+            jexc := jsave_N72125
         }
         if (jexc ~= 0) then {
             return 0

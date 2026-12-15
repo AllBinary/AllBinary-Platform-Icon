@@ -266,13 +266,13 @@ procedure CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotati
    return 0
 end
 procedure CompoundRotationAnimation__m_set_1__pO__xGL(this, p_gl)
-   local l_gl, l_index, jfirst_N71590
+   local l_gl, l_index, jfirst_N70983
     l_gl := p_gl
         
             l_index := jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N71590 := 1
+            jfirst_N70983 := 1
             repeat {
-                jfirst_N71590 := 0
+                jfirst_N70983 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

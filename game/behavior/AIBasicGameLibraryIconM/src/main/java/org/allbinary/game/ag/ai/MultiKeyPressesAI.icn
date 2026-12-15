@@ -73,7 +73,7 @@ procedure MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_a
    return 0
 end
 procedure MultiKeyPressesAI__m_update_0(this)
-   local l_gameInput, l_keys, l_size, l_index, jfirst_N71843, l_key, jfirst_N71622
+   local l_gameInput, l_keys, l_size, l_index, jfirst_N72978, l_key, jfirst_N72757
         l_gameInput := jm_getGameInput_0(this)
         if (jexc ~= 0) then {
             return 0
@@ -83,12 +83,12 @@ procedure MultiKeyPressesAI__m_update_0(this)
         if (jm_isOn_0(this) ~= 0) then {
             
                 l_index := 0
-                jfirst_N71843 := 1
+                jfirst_N72978 := 1
                 repeat {
-                    if (jfirst_N71843 = 0) then {
+                    if (jfirst_N72978 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N71843 := 0
+                    jfirst_N72978 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -109,12 +109,12 @@ procedure MultiKeyPressesAI__m_update_0(this)
         } else {
             
                 l_index := 0
-                jfirst_N71622 := 1
+                jfirst_N72757 := 1
                 repeat {
-                    if (jfirst_N71622 = 0) then {
+                    if (jfirst_N72757 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N71622 := 0
+                    jfirst_N72757 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

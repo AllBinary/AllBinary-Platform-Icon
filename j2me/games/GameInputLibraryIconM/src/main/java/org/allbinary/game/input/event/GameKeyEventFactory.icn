@@ -96,7 +96,7 @@ procedure GameKeyEventFactory__new_0()
    return 0
 end
 procedure GameKeyEventFactory__m_init_0(this)
-   local l_nullUtil, l_size, l_index, jfirst_N68434, l_index2, jfirst_N68442
+   local l_nullUtil, l_size, l_index, jfirst_N67244, l_index2, jfirst_N67252
         l_nullUtil := NullUtil__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -107,17 +107,17 @@ procedure GameKeyEventFactory__m_init_0(this)
         }
         
             l_index := GameKeyEventFactory__uget_MAX_SOURCES(this)
-            jfirst_N68434 := 1
+            jfirst_N67244 := 1
             repeat {
-                jfirst_N68434 := 0
+                jfirst_N67244 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
             
                 l_index2 := l_size
-                jfirst_N68442 := 1
+                jfirst_N67252 := 1
                 repeat {
-                    jfirst_N68442 := 0
+                    jfirst_N67252 := 0
                     if (not ((l_index2 := ji(l_index2 - 1)) >= 0)) then {
                         break
                     }

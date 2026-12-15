@@ -105,7 +105,7 @@ procedure HighScoreNamePersistanceSingleton__m_clear_0(this)
    return 0
 end
 procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(this, p_abeClientInformation, p_gameInfo)
-   local l_abeClientInformation, l_gameInfo, l_size, l_index, jfirst_N72793, l_integer
+   local l_abeClientInformation, l_gameInfo, l_size, l_index, jfirst_N69098, l_integer
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
         l_size := jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this))
@@ -114,12 +114,12 @@ procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInfor
         }
         
             l_index := 0
-            jfirst_N72793 := 1
+            jfirst_N69098 := 1
             repeat {
-                if (jfirst_N72793 = 0) then {
+                if (jfirst_N69098 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N72793 := 0
+                jfirst_N69098 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -127,7 +127,7 @@ procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInfor
             if (jexc ~= 0) then {
                 break
             }
-            jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
+            jm_delete_3__hOOU(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
             if (jexc ~= 0) then {
                 break
             }
@@ -150,7 +150,7 @@ procedure HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInfo
    return 0
 end
 procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(this, p_abeClientInformation, p_gameInfo, p_deleteId)
-   local l_abeClientInformation, l_gameInfo, l_deleteId, l_recordStore, l_e, jsave_N73241
+   local l_abeClientInformation, l_gameInfo, l_deleteId, l_recordStore, l_e, jsave_N69546
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
     l_deleteId := p_deleteId
@@ -178,7 +178,7 @@ procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInforma
                 return 0
             }
         }
-        jsave_N73241 := jexc
+        jsave_N69546 := jexc
         jexc := 0
             if (l_recordStore ~= 0) then {
                 PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
@@ -191,7 +191,7 @@ procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInforma
                 }
             }
         if (jexc = 0) then {
-            jexc := jsave_N73241
+            jexc := jsave_N69546
         }
         if (jexc ~= 0) then {
             return 0
@@ -205,7 +205,7 @@ procedure HighScoreNamePersistanceSingleton__m_getIds_0(this)
    return 0
 end
 procedure HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(this, p_abeClientInformation, p_gameInfo)
-   local l_abeClientInformation, l_gameInfo, l_recordStore, l_LOADING_ID, l_recordEnum, l_smallIntegerSingletonFactory, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_e, jsave_N73788
+   local l_abeClientInformation, l_gameInfo, l_recordStore, l_LOADING_ID, l_recordEnum, l_smallIntegerSingletonFactory, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_e, jsave_N70093
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
@@ -280,7 +280,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformatio
                 return 0
             }
         }
-        jsave_N73788 := jexc
+        jsave_N70093 := jexc
         jexc := 0
             repeat {
                 if (l_recordStore ~= 0) then {
@@ -307,7 +307,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformatio
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N73788
+            jexc := jsave_N70093
         }
         if (jexc ~= 0) then {
             return 0
@@ -317,7 +317,7 @@ procedure HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformatio
    return 0
 end
 procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(this, p_abeClientInformation, p_gameInfo, p_name)
-   local l_abeClientInformation, l_gameInfo, l_name, l_recordStore, l_byteArrayOutputStream, l_outputStream, l_savedGameBytes, l_e, jsave_N75197
+   local l_abeClientInformation, l_gameInfo, l_name, l_recordStore, l_byteArrayOutputStream, l_outputStream, l_savedGameBytes, l_e, jsave_N71502
     l_abeClientInformation := p_abeClientInformation
     l_gameInfo := p_gameInfo
     l_name := p_name
@@ -362,7 +362,7 @@ procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformati
                 return 0
             }
         }
-        jsave_N75197 := jexc
+        jsave_N71502 := jexc
         jexc := 0
             repeat {
                 if (l_recordStore ~= 0) then {
@@ -389,7 +389,7 @@ procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformati
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N75197
+            jexc := jsave_N71502
         }
         if (jexc ~= 0) then {
             return 0

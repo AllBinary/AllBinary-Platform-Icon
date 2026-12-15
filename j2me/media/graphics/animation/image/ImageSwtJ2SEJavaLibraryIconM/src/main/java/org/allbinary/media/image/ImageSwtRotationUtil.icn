@@ -146,7 +146,7 @@ procedure ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage
    return 0
 end
 procedure ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(this, p_bufferedImage, p_numberOfFrames, p_totalAngle)
-   local l_bufferedImage, l_numberOfFrames, l_totalAngle, l_bufferedImageArray, l_angle, l_size, l_index, jfirst_N76648
+   local l_bufferedImage, l_numberOfFrames, l_totalAngle, l_bufferedImageArray, l_angle, l_size, l_index, jfirst_N78339
     l_bufferedImage := p_bufferedImage
     l_numberOfFrames := p_numberOfFrames
     l_totalAngle := p_totalAngle
@@ -158,12 +158,12 @@ procedure ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_in
         l_size := jr_alen(l_bufferedImageArray)
         
             l_index := 0
-            jfirst_N76648 := 1
+            jfirst_N78339 := 1
             repeat {
-                if (jfirst_N76648 = 0) then {
+                if (jfirst_N78339 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N76648 := 0
+                jfirst_N78339 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -181,7 +181,7 @@ procedure ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_in
    return 0
 end
 procedure ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this, p_bufferedImageArray)
-   local l_bufferedImageArray, l_columns, l_rows, l_size, l_firstBufferedImage, l_imageData, l_bufferedImage, l_gc, l_columnIndex, l_rowIndex, l_nextBufferedImage, l_index, jfirst_N77638
+   local l_bufferedImageArray, l_columns, l_rows, l_size, l_firstBufferedImage, l_imageData, l_bufferedImage, l_gc, l_columnIndex, l_rowIndex, l_nextBufferedImage, l_index, jfirst_N79329
     l_bufferedImageArray := p_bufferedImageArray
         l_columns := 9
         l_rows := 0
@@ -222,12 +222,12 @@ procedure ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(th
         l_nextBufferedImage := 0
         
             l_index := 0
-            jfirst_N77638 := 1
+            jfirst_N79329 := 1
             repeat {
-                if (jfirst_N77638 = 0) then {
+                if (jfirst_N79329 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N77638 := 0
+                jfirst_N79329 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

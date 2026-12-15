@@ -237,6 +237,14 @@
         <!-- C3: (added to NoSystemJavaLibraryIcon) of LogJ2MEJavaLibraryIcon is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
+            <!-- Icon integration s1 (from the BBC BASIC integration pom): LogJ2SE is BasePreloaderFile's own optional provider: its AbPathData has
+                 getExtension/getExtensionIndex/getNameFromPath that AbFilePath/PathUtil call (strict Icon program) -->
+            <artifactId>LogJ2SEJavaLibraryIcon</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.allbinary</groupId>
             <artifactId>LogJ2MEJavaLibraryIcon</artifactId>
             <!-- AllBinary Platform Version Start -->
             <version>1.0.0-SNAPSHOT</version>

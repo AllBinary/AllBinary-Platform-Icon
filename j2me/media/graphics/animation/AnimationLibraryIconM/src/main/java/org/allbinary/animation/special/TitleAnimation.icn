@@ -158,16 +158,16 @@ procedure TitleAnimation__m_getFrame_0(this)
    return 0
 end
 procedure TitleAnimation__m_setFrame_1__pI(this, p_frame)
-   local l_frame, l_index, jfirst_N71363
+   local l_frame, l_index, jfirst_N70842
     l_frame := p_frame
         
             l_index := 0
-            jfirst_N71363 := 1
+            jfirst_N70842 := 1
             repeat {
-                if (jfirst_N71363 = 0) then {
+                if (jfirst_N70842 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71363 := 0
+                jfirst_N70842 := 0
                 if (not (l_index < TitleAnimation__uget_sizeP(this))) then {
                     break
                 }
@@ -208,15 +208,15 @@ procedure TitleAnimation__m_reset_0(this)
    return 0
 end
 procedure TitleAnimation__m_previousFrame_0(this)
-   local l_index, jfirst_N71755
+   local l_index, jfirst_N71234
         
             l_index := 0
-            jfirst_N71755 := 1
+            jfirst_N71234 := 1
             repeat {
-                if (jfirst_N71755 = 0) then {
+                if (jfirst_N71234 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71755 := 0
+                jfirst_N71234 := 0
                 if (not (l_index < TitleAnimation__uget_sizeP(this))) then {
                     break
                 }
@@ -249,7 +249,7 @@ procedure TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this, p
    return 0
 end
 procedure TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_ax, p_ay)
-   local l_graphics, l_ax, l_ay, l_x, l_deltaX, l_deltaY, l_index, jfirst_N72338
+   local l_graphics, l_ax, l_ay, l_x, l_deltaX, l_deltaY, l_index, jfirst_N71817
     l_graphics := p_graphics
     l_ax := p_ax
     l_ay := p_ay
@@ -264,12 +264,12 @@ procedure TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics,
         l_deltaY := 0
         
             l_index := 0
-            jfirst_N72338 := 1
+            jfirst_N71817 := 1
             repeat {
-                if (jfirst_N72338 = 0) then {
+                if (jfirst_N71817 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N72338 := 0
+                jfirst_N71817 := 0
                 if (not (l_index < TitleAnimation__uget_sizeP(this))) then {
                     break
                 }

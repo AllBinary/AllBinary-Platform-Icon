@@ -88,7 +88,7 @@ procedure BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInter
    return 0
 end
 procedure BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
-   local l_abeClientInformation, l_size, l_index, jfirst_N69509, l_integer
+   local l_abeClientInformation, l_size, l_index, jfirst_N68060, l_integer
     l_abeClientInformation := p_abeClientInformation
         l_size := jm_size_0(BasicPersitance__uget_idList(this))
         if (jexc ~= 0) then {
@@ -96,12 +96,12 @@ procedure BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(thi
         }
         
             l_index := 0
-            jfirst_N69509 := 1
+            jfirst_N68060 := 1
             repeat {
-                if (jfirst_N69509 = 0) then {
+                if (jfirst_N68060 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69509 := 0
+                jfirst_N68060 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -109,7 +109,7 @@ procedure BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(thi
             if (jexc ~= 0) then {
                 break
             }
-            jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOU(this, l_abeClientInformation, jm_intValue_0(l_integer))
             if (jexc ~= 0) then {
                 break
             }
@@ -125,7 +125,7 @@ procedure BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(thi
    return 0
 end
 procedure BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this, p_abeClientInformation, p_deleteId)
-   local l_abeClientInformation, l_deleteId, l_recordStore, l_e, jsave_N69820
+   local l_abeClientInformation, l_deleteId, l_recordStore, l_e, jsave_N68371
     l_abeClientInformation := p_abeClientInformation
     l_deleteId := p_deleteId
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
@@ -152,7 +152,7 @@ procedure BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(t
                 return 0
             }
         }
-        jsave_N69820 := jexc
+        jsave_N68371 := jexc
         jexc := 0
             if (l_recordStore ~= 0) then {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)))
@@ -165,7 +165,7 @@ procedure BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(t
                 }
             }
         if (jexc = 0) then {
-            jexc := jsave_N69820
+            jexc := jsave_N68371
         }
         if (jexc ~= 0) then {
             return 0

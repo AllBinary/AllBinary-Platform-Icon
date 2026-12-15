@@ -84,10 +84,14 @@ procedure BasicCrypt__new_1(p_keyAsString)
    return 0
 end
 procedure BasicCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
-   local l_array, l_e
+   local l_array, jreturn_N66872, l_e
     l_array := p_array
         repeat {
-            return jm_mutilate_1__hA__xbyteA(this, l_array)
+            jreturn_N66872 := jm_mutilate_1__hA__xbyteA(this, l_array)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N66872
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -106,10 +110,14 @@ procedure BasicCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
    return 0
 end
 procedure BasicCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
-   local l_array, l_e
+   local l_array, jreturn_N67088, l_e
     l_array := p_array
         repeat {
-            return jm_mutilate_1__hA__xbyteA(this, l_array)
+            jreturn_N67088 := jm_mutilate_1__hA__xbyteA(this, l_array)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67088
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -128,17 +136,17 @@ procedure BasicCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
    return 0
 end
 procedure BasicCrypt__m_mutilate_1__pA__xbyteA(this, p_array)
-   local l_array, l_value, l_index, jfirst_N67760
+   local l_array, l_value, l_index, jfirst_N67319
     l_array := p_array
         l_value := 0
         
             l_index := 0
-            jfirst_N67760 := 1
+            jfirst_N67319 := 1
             repeat {
-                if (jfirst_N67760 = 0) then {
+                if (jfirst_N67319 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67760 := 0
+                jfirst_N67319 := 0
                 if (not (l_index < jr_alen(BasicCrypt__uget_key(this)))) then {
                     break
                 }

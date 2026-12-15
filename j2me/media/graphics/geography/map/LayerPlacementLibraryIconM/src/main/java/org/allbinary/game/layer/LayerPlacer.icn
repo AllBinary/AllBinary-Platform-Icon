@@ -60,7 +60,7 @@ procedure LayerPlacer__new_2(p_layerInterfaceVisitor, p_dimension)
    return 0
 end
 procedure LayerPlacer__m_processList_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_size, l_layerPlacementInterface, l_index, jfirst_N70066
+   local l_list, l_size, l_layerPlacementInterface, l_index, jfirst_N71334
     l_list := p_list
         l_size := jm_size_0(l_list)
         if (jexc ~= 0) then {
@@ -69,12 +69,12 @@ procedure LayerPlacer__m_processList_1__pO__xBasicArrayList(this, p_list)
         l_layerPlacementInterface := 0
         
             l_index := 0
-            jfirst_N70066 := 1
+            jfirst_N71334 := 1
             repeat {
-                if (jfirst_N70066 = 0) then {
+                if (jfirst_N71334 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70066 := 0
+                jfirst_N71334 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

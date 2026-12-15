@@ -165,7 +165,7 @@ procedure AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(this, p_game
    return 0
 end
 procedure AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_layerProcessorInterfaceArray, l_size, l_index, jfirst_N71323
+   local l_list, l_layerProcessorInterfaceArray, l_size, l_index, jfirst_N70221
     l_list := p_list
         l_layerProcessorInterfaceArray := jr_newArray(jm_size_0(l_list))
         if (jexc ~= 0) then {
@@ -174,12 +174,12 @@ procedure AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayL
         l_size := jr_alen(l_layerProcessorInterfaceArray)
         
             l_index := 0
-            jfirst_N71323 := 1
+            jfirst_N70221 := 1
             repeat {
-                if (jfirst_N71323 = 0) then {
+                if (jfirst_N70221 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71323 := 0
+                jfirst_N70221 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

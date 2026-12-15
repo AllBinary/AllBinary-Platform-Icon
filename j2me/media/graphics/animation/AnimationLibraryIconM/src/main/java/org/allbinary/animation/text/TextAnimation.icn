@@ -137,7 +137,7 @@ procedure TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, 
    return 0
 end
 procedure TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
-   local l_graphics, l_x, l_y, l_size, l_index, jfirst_N77363
+   local l_graphics, l_x, l_y, l_size, l_index, jfirst_N69981
     l_graphics := p_graphics
     l_x := p_x
     l_y := p_y
@@ -148,12 +148,12 @@ procedure TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_gr
         l_size := jr_alen(TextAnimation__uget_textArrayP(this))
         
             l_index := 0
-            jfirst_N77363 := 1
+            jfirst_N69981 := 1
             repeat {
-                if (jfirst_N77363 = 0) then {
+                if (jfirst_N69981 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N77363 := 0
+                jfirst_N69981 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -181,7 +181,7 @@ procedure TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListen
    return 0
 end
 procedure TextAnimation__m_setText_1__pS(this, p_text)
-   local l_text, l_list, l_index, l_startIndex, l_endIndex, l_textArray, l_size, jfirst_N78436
+   local l_text, l_list, l_index, l_startIndex, l_endIndex, l_textArray, l_size, jfirst_N71054
     l_text := p_text
         l_list := BasicArrayListD__new_0()
         if (jexc ~= 0) then {
@@ -228,12 +228,12 @@ procedure TextAnimation__m_setText_1__pS(this, p_text)
             }
             
                 l_index := 0
-                jfirst_N78436 := 1
+                jfirst_N71054 := 1
                 repeat {
-                    if (jfirst_N78436 = 0) then {
+                    if (jfirst_N71054 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N78436 := 0
+                    jfirst_N71054 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

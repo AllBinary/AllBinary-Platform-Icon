@@ -49,7 +49,7 @@ procedure IndexedAnimationToImageArrayUtil__new_0()
    return 0
 end
 procedure IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p_sequentialAnimationInterface)
-   local l_width, l_height, l_sequentialAnimationInterface, l_size, l_imageArray, l_index, jfirst_N71261
+   local l_width, l_height, l_sequentialAnimationInterface, l_size, l_imageArray, l_index, jfirst_N69435
     IndexedAnimationToImageArrayUtil__clinit()
     l_width := p_width
     l_height := p_height
@@ -64,12 +64,12 @@ procedure IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_hei
         }
         
             l_index := 0
-            jfirst_N71261 := 1
+            jfirst_N69435 := 1
             repeat {
-                if (jfirst_N71261 = 0) then {
+                if (jfirst_N69435 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71261 := 0
+                jfirst_N69435 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

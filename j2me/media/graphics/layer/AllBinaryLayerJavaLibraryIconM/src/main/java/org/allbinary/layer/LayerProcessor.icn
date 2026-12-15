@@ -85,7 +85,7 @@ procedure LayerProcessor__m_getLayerManager_0(this)
    return 0
 end
 procedure LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
-   local l_allBinaryLayerManager, l_layerManager, l_size, l_index, jfirst_N69940
+   local l_allBinaryLayerManager, l_layerManager, l_size, l_index, jfirst_N71867
     l_allBinaryLayerManager := p_allBinaryLayerManager
         l_layerManager := jm_getLayerManager_0(this)
         if (jexc ~= 0) then {
@@ -97,12 +97,12 @@ procedure LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBin
         }
         
             l_index := 0
-            jfirst_N69940 := 1
+            jfirst_N71867 := 1
             repeat {
-                if (jfirst_N69940 = 0) then {
+                if (jfirst_N71867 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69940 := 0
+                jfirst_N71867 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

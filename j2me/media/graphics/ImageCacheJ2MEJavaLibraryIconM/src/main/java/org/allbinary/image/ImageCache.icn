@@ -78,7 +78,7 @@ procedure ImageCache__m_addListener_1__pO__xAny(this, p_renderer)
    return 0
 end
 procedure ImageCache__m_getIndex_1__pO__xAny(this, p_key)
-   local l_key, l_gdResources, l_resourceStringArray, l_size, l_index, jfirst_N75556
+   local l_key, l_gdResources, l_resourceStringArray, l_size, l_index, jfirst_N71432
     l_key := p_key
         l_gdResources := GDResources__s_getInstance_0()
         if (jexc ~= 0) then {
@@ -88,12 +88,12 @@ procedure ImageCache__m_getIndex_1__pO__xAny(this, p_key)
         l_size := jr_alen(l_resourceStringArray)
         
             l_index := 0
-            jfirst_N75556 := 1
+            jfirst_N71432 := 1
             repeat {
-                if (jfirst_N75556 = 0) then {
+                if (jfirst_N71432 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75556 := 0
+                jfirst_N71432 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

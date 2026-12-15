@@ -55,13 +55,13 @@ procedure SimultaneousCompoundRotationAnimation__new_2(p_animationInterfaceArray
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_setFrame_1__pI(this, p_frameIndex)
-   local l_frameIndex, l_index, jfirst_N69077
+   local l_frameIndex, l_index, jfirst_N68470
     l_frameIndex := p_frameIndex
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N69077 := 1
+            jfirst_N68470 := 1
             repeat {
-                jfirst_N69077 := 0
+                jfirst_N68470 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -92,12 +92,12 @@ procedure SimultaneousCompoundRotationAnimation__m_getSize_0(this)
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_previousFrame_0(this)
-   local l_index, jfirst_N69471
+   local l_index, jfirst_N68864
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N69471 := 1
+            jfirst_N68864 := 1
             repeat {
-                jfirst_N69471 := 0
+                jfirst_N68864 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -113,12 +113,12 @@ procedure SimultaneousCompoundRotationAnimation__m_previousFrame_0(this)
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_nextFrame_0(this)
-   local l_index, jfirst_N69616
+   local l_index, jfirst_N69009
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N69616 := 1
+            jfirst_N69009 := 1
             repeat {
-                jfirst_N69616 := 0
+                jfirst_N69009 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -134,12 +134,12 @@ procedure SimultaneousCompoundRotationAnimation__m_nextFrame_0(this)
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_previousRotation_0(this)
-   local l_index, jfirst_N69772
+   local l_index, jfirst_N69165
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N69772 := 1
+            jfirst_N69165 := 1
             repeat {
-                jfirst_N69772 := 0
+                jfirst_N69165 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -155,12 +155,12 @@ procedure SimultaneousCompoundRotationAnimation__m_previousRotation_0(this)
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_nextRotation_0(this)
-   local l_index, jfirst_N69917
+   local l_index, jfirst_N69310
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N69917 := 1
+            jfirst_N69310 := 1
             repeat {
-                jfirst_N69917 := 0
+                jfirst_N69310 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -187,15 +187,15 @@ procedure SimultaneousCompoundRotationAnimation__m_getSequence_0(this)
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
-   local l_graphics, l_x, l_y, l_index, jfirst_N70184
+   local l_graphics, l_x, l_y, l_index, jfirst_N69577
     l_graphics := p_graphics
     l_x := p_x
     l_y := p_y
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N70184 := 1
+            jfirst_N69577 := 1
             repeat {
-                jfirst_N70184 := 0
+                jfirst_N69577 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -211,16 +211,16 @@ procedure SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_in
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z)
-   local l_graphics, l_x, l_y, l_z, l_index, jfirst_N70423
+   local l_graphics, l_x, l_y, l_z, l_index, jfirst_N69816
     l_graphics := p_graphics
     l_x := p_x
     l_y := p_y
     l_z := p_z
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N70423 := 1
+            jfirst_N69816 := 1
             repeat {
-                jfirst_N70423 := 0
+                jfirst_N69816 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -236,13 +236,13 @@ procedure SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGra
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this, p_direction)
-   local l_direction, l_index, jfirst_N70690
+   local l_direction, l_index, jfirst_N70083
     l_direction := p_direction
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N70690 := 1
+            jfirst_N70083 := 1
             repeat {
-                jfirst_N70690 := 0
+                jfirst_N70083 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -258,13 +258,13 @@ procedure SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xD
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this, p_angle)
-   local l_angle, l_index, jfirst_N70873
+   local l_angle, l_index, jfirst_N70266
     l_angle := p_angle
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N70873 := 1
+            jfirst_N70266 := 1
             repeat {
-                jfirst_N70873 := 0
+                jfirst_N70266 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -290,13 +290,13 @@ procedure SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAn
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_adjustFrame_1__pI(this, p_angle)
-   local l_angle, l_index, jfirst_N71153
+   local l_angle, l_index, jfirst_N70546
     l_angle := p_angle
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N71153 := 1
+            jfirst_N70546 := 1
             repeat {
-                jfirst_N71153 := 0
+                jfirst_N70546 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -329,13 +329,13 @@ procedure SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1_
    return 0
 end
 procedure SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL(this, p_gl)
-   local l_gl, l_index, jfirst_N71547
+   local l_gl, l_index, jfirst_N70940
     l_gl := p_gl
         
             l_index := jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this))
-            jfirst_N71547 := 1
+            jfirst_N70940 := 1
             repeat {
-                jfirst_N71547 := 0
+                jfirst_N70940 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

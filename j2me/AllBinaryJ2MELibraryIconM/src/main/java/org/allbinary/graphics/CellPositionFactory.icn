@@ -82,7 +82,7 @@ procedure CellPositionFactory__new_0()
    return 0
 end
 procedure CellPositionFactory__m_init_2__pII(this, p_columns, p_rows)
-   local l_columns, l_rows, l_commonStrings, l_stringBuffer, l_column, jfirst_N68153, l_row, jfirst_N68161
+   local l_columns, l_rows, l_commonStrings, l_stringBuffer, l_column, jfirst_N67145, l_row, jfirst_N67153
     l_columns := p_columns
     l_rows := p_rows
         l_commonStrings := CommonStrings__s_getInstance_0()
@@ -121,23 +121,23 @@ procedure CellPositionFactory__m_init_2__pII(this, p_columns, p_rows)
         CellPositionFactory__uset_rows(this, l_rows)
         
             l_column := 0
-            jfirst_N68153 := 1
+            jfirst_N67145 := 1
             repeat {
-                if (jfirst_N68153 = 0) then {
+                if (jfirst_N67145 = 0) then {
                     l_column := ji((l_column + 1))
                 }
-                jfirst_N68153 := 0
+                jfirst_N67145 := 0
                 if (not (l_column < l_columns)) then {
                     break
                 }
             
                 l_row := 0
-                jfirst_N68161 := 1
+                jfirst_N67153 := 1
                 repeat {
-                    if (jfirst_N68161 = 0) then {
+                    if (jfirst_N67153 = 0) then {
                         l_row := ji((l_row + 1))
                     }
-                    jfirst_N68161 := 0
+                    jfirst_N67153 := 0
                     if (not (l_row < l_rows)) then {
                         break
                     }
@@ -157,11 +157,15 @@ procedure CellPositionFactory__m_init_2__pII(this, p_columns, p_rows)
    return 0
 end
 procedure CellPositionFactory__m_getInstanceColRow_2__pII(this, p_i_column, p_i_row)
-   local l_i_column, l_i_row, l_e, l_commonStrings
+   local l_i_column, l_i_row, jreturn_N67397, l_e, l_commonStrings
     l_i_column := p_i_column
     l_i_row := p_i_row
         repeat {
-            return jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row)
+            jreturn_N67397 := jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67397
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

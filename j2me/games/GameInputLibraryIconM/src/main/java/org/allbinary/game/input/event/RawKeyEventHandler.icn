@@ -112,7 +112,7 @@ procedure RawKeyEventHandler__m_removeAllListeners_0(this)
    return 0
 end
 procedure RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this, p_vector)
-   local l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N68223
+   local l_vector, l_eventListenerInterface, l_size, l_index, jfirst_N67191
     l_vector := p_vector
         l_eventListenerInterface := 0
         l_size := jm_size_0(l_vector)
@@ -121,12 +121,12 @@ procedure RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this, p_vect
         }
         
             l_index := 0
-            jfirst_N68223 := 1
+            jfirst_N67191 := 1
             repeat {
-                if (jfirst_N68223 = 0) then {
+                if (jfirst_N67191 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68223 := 0
+                jfirst_N67191 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

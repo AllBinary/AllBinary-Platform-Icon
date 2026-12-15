@@ -99,7 +99,7 @@ procedure FeaturedResourceFactory__new_0()
    return 0
 end
 procedure FeaturedResourceFactory__m_init_1__pI(this, p_level)
-   local l_level, l_size, l_index, jfirst_N68986, l_featureInterface, l_isLoadingLevel, l_isFeature, l_features, l_graphicsFeatureFactory, l_stringBuffer
+   local l_level, l_size, l_index, jfirst_N68103, l_featureInterface, l_isLoadingLevel, l_isFeature, l_features, l_graphicsFeatureFactory, l_stringBuffer
     l_level := p_level
         l_size := jm_size_0(FeaturedResourceFactory__uget_list(this))
         if (jexc ~= 0) then {
@@ -107,12 +107,12 @@ procedure FeaturedResourceFactory__m_init_1__pI(this, p_level)
         }
         
             l_index := 0
-            jfirst_N68986 := 1
+            jfirst_N68103 := 1
             repeat {
-                if (jfirst_N68986 = 0) then {
+                if (jfirst_N68103 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68986 := 0
+                jfirst_N68103 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

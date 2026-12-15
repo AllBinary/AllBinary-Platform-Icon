@@ -89,17 +89,17 @@ procedure PrimitiveLongSingleton__s_getInstance_0()
    return 0
 end
 procedure PrimitiveLongSingleton__m_getNumberFromChar_1__pC(this, p_numberAsChar)
-   local l_numberAsChar, l_size, l_index, jfirst_N66717
+   local l_numberAsChar, l_size, l_index, jfirst_N66384
     l_numberAsChar := p_numberAsChar
         l_size := jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this))
         
             l_index := 0
-            jfirst_N66717 := 1
+            jfirst_N66384 := 1
             repeat {
-                if (jfirst_N66717 = 0) then {
+                if (jfirst_N66384 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66717 := 0
+                jfirst_N66384 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

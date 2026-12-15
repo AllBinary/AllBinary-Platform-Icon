@@ -88,16 +88,16 @@ procedure CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this
    return 0
 end
 procedure CommandCurrentSelectionForm__m_initAnimations_0(this)
-   local l_nullAnimation, l_index, jfirst_N75437, jfirst_N75551
+   local l_nullAnimation, l_index, jfirst_N78154, jfirst_N78268
         l_nullAnimation := jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-            jfirst_N75437 := 1
+            jfirst_N78154 := 1
             repeat {
-                jfirst_N75437 := 0
+                jfirst_N78154 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -111,9 +111,9 @@ procedure CommandCurrentSelectionForm__m_initAnimations_0(this)
         }
         
             l_index := jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-            jfirst_N75551 := 1
+            jfirst_N78268 := 1
             repeat {
-                jfirst_N75551 := 0
+                jfirst_N78268 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -129,13 +129,13 @@ procedure CommandCurrentSelectionForm__m_initAnimations_0(this)
    return 0
 end
 procedure CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this, p_items)
-   local l_items, l_index, jfirst_N75690
+   local l_items, l_index, jfirst_N78407
     l_items := p_items
         
             l_index := jr_alen(l_items)
-            jfirst_N75690 := 1
+            jfirst_N78407 := 1
             repeat {
-                jfirst_N75690 := 0
+                jfirst_N78407 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -199,14 +199,14 @@ procedure CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this, p
    return 0
 end
 procedure CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this, p_graphics, p_items)
-   local l_graphics, l_items, l_index, jfirst_N76875
+   local l_graphics, l_items, l_index, jfirst_N79592
     l_graphics := p_graphics
     l_items := p_items
         
             l_index := jr_alen(l_items)
-            jfirst_N76875 := 1
+            jfirst_N79592 := 1
             repeat {
-                jfirst_N76875 := 0
+                jfirst_N79592 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

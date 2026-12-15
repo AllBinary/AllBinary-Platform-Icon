@@ -130,7 +130,7 @@ end
 procedure FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this, p_fullScreenInterface)
    local l_fullScreenInterface
     l_fullScreenInterface := p_fullScreenInterface
-        return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface))
+        return jm_isScreenChange_1__hU(this, jm_isFullScreenMode_0(l_fullScreenInterface))
     return 0
    return 0
 end

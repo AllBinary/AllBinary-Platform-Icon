@@ -105,19 +105,19 @@ procedure DownGameKeyEventHandler__new_0()
    return 0
 end
 procedure DownGameKeyEventHandler__m_removeAllListeners_0(this)
-   local l_index, jfirst_N67439
+   local l_index, jfirst_N67113
         DownGameKeyEventHandlerBase__m_removeAllListeners_0(this)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1))
-            jfirst_N67439 := 1
+            jfirst_N67113 := 1
             repeat {
-                if (jfirst_N67439 = 0) then {
+                if (jfirst_N67113 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67439 := 0
+                jfirst_N67113 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -133,7 +133,7 @@ procedure DownGameKeyEventHandler__m_removeAllListeners_0(this)
    return 0
 end
 procedure DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
-   local l_eventListenerInterface, l_index, jfirst_N67640
+   local l_eventListenerInterface, l_index, jfirst_N67314
     l_eventListenerInterface := p_eventListenerInterface
         DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc ~= 0) then {
@@ -141,12 +141,12 @@ procedure DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventL
         }
         
             l_index := ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1))
-            jfirst_N67640 := 1
+            jfirst_N67314 := 1
             repeat {
-                if (jfirst_N67640 = 0) then {
+                if (jfirst_N67314 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67640 := 0
+                jfirst_N67314 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -162,7 +162,7 @@ procedure DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventL
    return 0
 end
 procedure DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
-   local l_eventListenerInterface, l_index, jfirst_N67872
+   local l_eventListenerInterface, l_index, jfirst_N67546
     l_eventListenerInterface := p_eventListenerInterface
         DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc ~= 0) then {
@@ -170,12 +170,12 @@ procedure DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterfa
         }
         
             l_index := ji((jr_alen(DownGameKeyEventHandler__sget_instanceArray()) - 1))
-            jfirst_N67872 := 1
+            jfirst_N67546 := 1
             repeat {
-                if (jfirst_N67872 = 0) then {
+                if (jfirst_N67546 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67872 := 0
+                jfirst_N67546 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

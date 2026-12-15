@@ -78,7 +78,7 @@ procedure AngleFactory__s_getInstance_0()
    return 0
 end
 procedure AngleFactory__init_0(this)
-   local l_commonPhoneStrings, l_total, l_index, jfirst_N68529, jfirst_N68764, jfirst_N68999, jfirst_N69234
+   local l_commonPhoneStrings, l_total, l_index, jfirst_N67656, jfirst_N67891, jfirst_N68126, jfirst_N68361
     Object__init_0(this)
     if (jexc ~= 0) then {
         return 0
@@ -99,12 +99,12 @@ procedure AngleFactory__init_0(this)
         }
         
             l_index := 1
-            jfirst_N68529 := 1
+            jfirst_N67656 := 1
             repeat {
-                if (jfirst_N68529 = 0) then {
+                if (jfirst_N67656 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68529 := 0
+                jfirst_N67656 := 0
                 if (not (l_index < 90)) then {
                     break
                 }
@@ -126,12 +126,12 @@ procedure AngleFactory__init_0(this)
         }
         
             l_index := 91
-            jfirst_N68764 := 1
+            jfirst_N67891 := 1
             repeat {
-                if (jfirst_N68764 = 0) then {
+                if (jfirst_N67891 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68764 := 0
+                jfirst_N67891 := 0
                 if (not (l_index < 180)) then {
                     break
                 }
@@ -153,12 +153,12 @@ procedure AngleFactory__init_0(this)
         }
         
             l_index := 181
-            jfirst_N68999 := 1
+            jfirst_N68126 := 1
             repeat {
-                if (jfirst_N68999 = 0) then {
+                if (jfirst_N68126 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68999 := 0
+                jfirst_N68126 := 0
                 if (not (l_index < 270)) then {
                     break
                 }
@@ -180,12 +180,12 @@ procedure AngleFactory__init_0(this)
         }
         
             l_index := 271
-            jfirst_N69234 := 1
+            jfirst_N68361 := 1
             repeat {
-                if (jfirst_N69234 = 0) then {
+                if (jfirst_N68361 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69234 := 0
+                jfirst_N68361 := 0
                 if (not (l_index < l_total)) then {
                     break
                 }
@@ -247,7 +247,7 @@ procedure AngleFactory__m_getGeneralDirection_0(this)
    return 0
 end
 procedure AngleFactory__s_main_1__pA(p_args)
-   local l_args, l_stringMaker, l_angleFactory, l_index, jfirst_N70150
+   local l_args, l_stringMaker, l_angleFactory, l_index, jfirst_N69277
     AngleFactory__clinit()
     l_args := p_args
         l_stringMaker := StringMaker__new_0()
@@ -260,12 +260,12 @@ procedure AngleFactory__s_main_1__pA(p_args)
         }
         
             l_index := 0
-            jfirst_N70150 := 1
+            jfirst_N69277 := 1
             repeat {
-                if (jfirst_N70150 = 0) then {
+                if (jfirst_N69277 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70150 := 0
+                jfirst_N69277 := 0
                 if (not (l_index < 360)) then {
                     break
                 }

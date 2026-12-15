@@ -56,7 +56,7 @@ procedure CompoundAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFact
    return 0
 end
 procedure CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanceId)
-   local l_instanceId, l_size, l_animationInterfaceArray, l_index, jfirst_N67160
+   local l_instanceId, l_size, l_animationInterfaceArray, l_index, jfirst_N66682
     l_instanceId := p_instanceId
         l_size := jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
         l_animationInterfaceArray := jm_createArray_1__hI(this, l_size)
@@ -65,12 +65,12 @@ procedure CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanc
         }
         
             l_index := 0
-            jfirst_N67160 := 1
+            jfirst_N66682 := 1
             repeat {
-                if (jfirst_N67160 = 0) then {
+                if (jfirst_N66682 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67160 := 0
+                jfirst_N66682 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -106,17 +106,17 @@ procedure CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactory
    return 0
 end
 procedure CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
-   local l_scaleProperties, l_size, l_index, jfirst_N67688
+   local l_scaleProperties, l_size, l_index, jfirst_N67210
     l_scaleProperties := p_scaleProperties
         l_size := jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
         
             l_index := 0
-            jfirst_N67688 := 1
+            jfirst_N67210 := 1
             repeat {
-                if (jfirst_N67688 = 0) then {
+                if (jfirst_N67210 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67688 := 0
+                jfirst_N67210 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

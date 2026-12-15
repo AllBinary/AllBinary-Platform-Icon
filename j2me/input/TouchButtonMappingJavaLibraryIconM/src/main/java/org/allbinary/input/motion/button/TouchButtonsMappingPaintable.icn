@@ -100,7 +100,7 @@ procedure TouchButtonsMappingPaintable__m_init_0(this)
    return 0
 end
 procedure TouchButtonsMappingPaintable__m_createPaintableTable_0(this)
-   local l_totalColumns, l_totalRows, l_paintableTable, l_cellPositionFactory, l_commonButtons, l_index, jfirst_N70404, l_rowIndex, jfirst_N70412
+   local l_totalColumns, l_totalRows, l_paintableTable, l_cellPositionFactory, l_commonButtons, l_index, jfirst_N69144, l_rowIndex, jfirst_N69152
         l_totalColumns := jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
         if (jexc ~= 0) then {
             return 0
@@ -123,23 +123,23 @@ procedure TouchButtonsMappingPaintable__m_createPaintableTable_0(this)
         }
         
             l_index := ji((l_totalColumns - 1))
-            jfirst_N70404 := 1
+            jfirst_N69144 := 1
             repeat {
-                if (jfirst_N70404 = 0) then {
+                if (jfirst_N69144 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N70404 := 0
+                jfirst_N69144 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
             
                 l_rowIndex := ji((l_totalRows - 1))
-                jfirst_N70412 := 1
+                jfirst_N69152 := 1
                 repeat {
-                    if (jfirst_N70412 = 0) then {
+                    if (jfirst_N69152 = 0) then {
                         l_rowIndex := ji((l_rowIndex - 1))
                     }
-                    jfirst_N70412 := 0
+                    jfirst_N69152 := 0
                     if (not (l_rowIndex >= 0)) then {
                         break
                     }
@@ -160,7 +160,7 @@ procedure TouchButtonsMappingPaintable__m_createPaintableTable_0(this)
    return 0
 end
 procedure TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_totalColumns, l_totalRows, l_index, jfirst_N70909, l_rowIndex, jfirst_N70917
+   local l_graphics, l_totalColumns, l_totalRows, l_index, jfirst_N69649, l_rowIndex, jfirst_N69657
     l_graphics := p_graphics
         l_totalColumns := jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
         if (jexc ~= 0) then {
@@ -172,23 +172,23 @@ procedure TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this, p_graphic
         }
         
             l_index := ji((l_totalColumns - 1))
-            jfirst_N70909 := 1
+            jfirst_N69649 := 1
             repeat {
-                if (jfirst_N70909 = 0) then {
+                if (jfirst_N69649 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N70909 := 0
+                jfirst_N69649 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
             
                 l_rowIndex := ji((l_totalRows - 1))
-                jfirst_N70917 := 1
+                jfirst_N69657 := 1
                 repeat {
-                    if (jfirst_N70917 = 0) then {
+                    if (jfirst_N69657 = 0) then {
                         l_rowIndex := ji((l_rowIndex - 1))
                     }
-                    jfirst_N70917 := 0
+                    jfirst_N69657 := 0
                     if (not (l_rowIndex >= 0)) then {
                         break
                     }

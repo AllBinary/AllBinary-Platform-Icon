@@ -65,7 +65,7 @@ procedure ArcedMultiBeamWeaponPart__new_7(p_animationInterface, p_sourceLayerInt
    return 0
 end
 procedure ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
-   local l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N73862
+   local l_allbinaryLayerManager, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface, l_increment, l_minAngle, l_next, l_weaponLayer, l_index, jfirst_N75261
     l_allbinaryLayerManager := p_allbinaryLayerManager
     l_angle := p_angle
     l_otherAngle := p_otherAngle
@@ -77,12 +77,12 @@ procedure ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMan
         l_weaponLayer := 0
         
             l_index := 0
-            jfirst_N73862 := 1
+            jfirst_N75261 := 1
             repeat {
-                if (jfirst_N73862 = 0) then {
+                if (jfirst_N75261 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73862 := 0
+                jfirst_N75261 := 0
                 if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then {
                     break
                 }
@@ -90,7 +90,7 @@ procedure ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMan
             if (jexc ~= 0) then {
                 break
             }
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc ~= 0) then {
                 break
             }

@@ -67,7 +67,7 @@ procedure KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(t
    return 0
 end
 procedure KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(this, p_abeClientInformation, p_size)
-   local l_abeClientInformation, l_size, l_recordStore, l_recordEnum, l_hashtable, l_name, l_value, l_smallIntegerSingletonFactory, l_stringBuffer, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_index, jfirst_N72872, l_e, jsave_N71900
+   local l_abeClientInformation, l_size, l_recordStore, l_recordEnum, l_hashtable, l_name, l_value, l_smallIntegerSingletonFactory, l_stringBuffer, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_index, jfirst_N69264, l_e, jsave_N68292
     l_abeClientInformation := p_abeClientInformation
     l_size := p_size
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
@@ -126,12 +126,12 @@ procedure KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterf
                     }
                     
                         l_index := 0
-                        jfirst_N72872 := 1
+                        jfirst_N69264 := 1
                         repeat {
-                            if (jfirst_N72872 = 0) then {
+                            if (jfirst_N69264 = 0) then {
                                 l_index := ji((l_index + 1))
                             }
-                            jfirst_N72872 := 0
+                            jfirst_N69264 := 0
                             if (not (l_index < l_size)) then {
                                 break
                             }
@@ -178,7 +178,7 @@ procedure KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterf
                 return 0
             }
         }
-        jsave_N71900 := jexc
+        jsave_N68292 := jexc
         jexc := 0
             if (l_recordStore ~= 0) then {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
@@ -191,7 +191,7 @@ procedure KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterf
                 }
             }
         if (jexc = 0) then {
-            jexc := jsave_N71900
+            jexc := jsave_N68292
         }
         if (jexc ~= 0) then {
             return 0
@@ -200,7 +200,7 @@ procedure KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterf
    return 0
 end
 procedure KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this, p_abeClientInformation, p_hashtable)
-   local l_abeClientInformation, l_hashtable, l_recordStore, l_byteArrayOutputStream, l_outputStream, l_value, l_commonSeps, l_objectArray, l_anyType, l_size, l_index, jfirst_N74004, l_tsUtil, l_savedGameBytes, l_e, jsave_N73345
+   local l_abeClientInformation, l_hashtable, l_recordStore, l_byteArrayOutputStream, l_outputStream, l_value, l_commonSeps, l_objectArray, l_anyType, l_size, l_index, jfirst_N70396, l_tsUtil, l_savedGameBytes, l_e, jsave_N69737
     l_abeClientInformation := p_abeClientInformation
     l_hashtable := p_hashtable
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
@@ -234,12 +234,12 @@ procedure KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABH
             l_size := jr_alen(l_objectArray)
             
                 l_index := 0
-                jfirst_N74004 := 1
+                jfirst_N70396 := 1
                 repeat {
-                    if (jfirst_N74004 = 0) then {
+                    if (jfirst_N70396 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N74004 := 0
+                    jfirst_N70396 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -289,7 +289,7 @@ procedure KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABH
                 return 0
             }
         }
-        jsave_N73345 := jexc
+        jsave_N69737 := jexc
         jexc := 0
             if (l_recordStore ~= 0) then {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
@@ -302,7 +302,7 @@ procedure KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABH
                 }
             }
         if (jexc = 0) then {
-            jexc := jsave_N73345
+            jexc := jsave_N69737
         }
         if (jexc ~= 0) then {
             return 0

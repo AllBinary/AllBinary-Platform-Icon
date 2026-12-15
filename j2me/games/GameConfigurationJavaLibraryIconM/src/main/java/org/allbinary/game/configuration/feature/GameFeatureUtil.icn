@@ -89,7 +89,7 @@ procedure GameFeatureUtil__s_getInstance_0()
    return 0
 end
 procedure GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this, p_choiceGroup)
-   local l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N75258, l_isSelected, l_selectedChoiceLabel, l_gameFeature
+   local l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N78227, l_isSelected, l_selectedChoiceLabel, l_gameFeature
     l_choiceGroup := p_choiceGroup
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -124,12 +124,12 @@ procedure GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this, p_choiceGroup)
         }
         
             l_index := 0
-            jfirst_N75258 := 1
+            jfirst_N78227 := 1
             repeat {
-                if (jfirst_N75258 = 0) then {
+                if (jfirst_N78227 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75258 := 0
+                jfirst_N78227 := 0
                 if (not (l_index < jr_alen(l_selectedArray_return))) then {
                     break
                 }
@@ -196,7 +196,7 @@ procedure GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this, p_choiceGroup)
    return 0
 end
 procedure GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this, p_choiceGroup)
-   local l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N76360, l_isSelected, l_selectedChoiceLabel, l_gameFeature
+   local l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_features, l_index, jfirst_N79329, l_isSelected, l_selectedChoiceLabel, l_gameFeature
     l_choiceGroup := p_choiceGroup
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -231,12 +231,12 @@ procedure GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this, p_choiceGr
         }
         
             l_index := 0
-            jfirst_N76360 := 1
+            jfirst_N79329 := 1
             repeat {
-                if (jfirst_N76360 = 0) then {
+                if (jfirst_N79329 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N76360 := 0
+                jfirst_N79329 := 0
                 if (not (l_index < jr_alen(l_selectedArray_return))) then {
                     break
                 }
@@ -295,7 +295,7 @@ procedure GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this, p_choiceGr
    return 0
 end
 procedure GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this, p_choiceGroup)
-   local l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_index, jfirst_N77416, l_isSelected, l_selectedChoiceLabel
+   local l_choiceGroup, l_stringBuffer, l_METHOD_NAME, l_SELECTED_ARRAY_RETURN, l_SELECTED_SEP, l_selectedArray_return, l_total, l_index, jfirst_N80385, l_isSelected, l_selectedChoiceLabel
     l_choiceGroup := p_choiceGroup
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -326,12 +326,12 @@ procedure GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(t
         }
         
             l_index := 0
-            jfirst_N77416 := 1
+            jfirst_N80385 := 1
             repeat {
-                if (jfirst_N77416 = 0) then {
+                if (jfirst_N80385 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N77416 := 0
+                jfirst_N80385 := 0
                 if (not (l_index < jr_alen(l_selectedArray_return))) then {
                     break
                 }
@@ -405,7 +405,7 @@ procedure GameFeatureUtil__m_isExclusive_1__pS(this, p_itemLabel)
    return 0
 end
 procedure GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel)
-   local l_selectedChoiceLabel, l_gameFeature, l_hashtable, l_objectArray, l_basicArrayList, l_anyType, l_size, l_index, jfirst_N78641
+   local l_selectedChoiceLabel, l_gameFeature, l_hashtable, l_objectArray, l_basicArrayList, l_anyType, l_size, l_index, jfirst_N81610
     l_selectedChoiceLabel := p_selectedChoiceLabel
         jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jr_lit(jls_94b34c037bbcf145)))
         if (jexc ~= 0) then {
@@ -428,12 +428,12 @@ procedure GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel)
         l_size := jr_alen(l_objectArray)
         
             l_index := 0
-            jfirst_N78641 := 1
+            jfirst_N81610 := 1
             repeat {
-                if (jfirst_N78641 = 0) then {
+                if (jfirst_N81610 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N78641 := 0
+                jfirst_N81610 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -457,7 +457,7 @@ procedure GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel)
    return 0
 end
 procedure GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this, p_gameFeature, p_list)
-   local l_gameFeature, l_list, l_features, l_addIndex, l_size, l_index, jfirst_N79084
+   local l_gameFeature, l_list, l_features, l_addIndex, l_size, l_index, jfirst_N82053
     l_gameFeature := p_gameFeature
     l_list := p_list
         if (jm_contains_1__hO__xFeature(l_list, l_gameFeature) ~= 0) then {
@@ -475,12 +475,12 @@ procedure GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList
             }
             
                 l_index := 0
-                jfirst_N79084 := 1
+                jfirst_N82053 := 1
                 repeat {
-                    if (jfirst_N79084 = 0) then {
+                    if (jfirst_N82053 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N79084 := 0
+                    jfirst_N82053 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

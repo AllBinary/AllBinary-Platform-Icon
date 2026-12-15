@@ -101,17 +101,17 @@ procedure SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this, p_basicDef
    return 0
 end
 procedure SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this, p_colorAsInt)
-   local l_colorAsInt, l_basicColor, l_index, jfirst_N66862, l_ALPHA_MASK
+   local l_colorAsInt, l_basicColor, l_index, jfirst_N66581, l_ALPHA_MASK
     l_colorAsInt := p_colorAsInt
         l_basicColor := 0
         
             l_index := 0
-            jfirst_N66862 := 1
+            jfirst_N66581 := 1
             repeat {
-                if (jfirst_N66862 = 0) then {
+                if (jfirst_N66581 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66862 := 0
+                jfirst_N66581 := 0
                 if (not (l_index < SmallBasicColorCacheFactory__uget_SIZE(this))) then {
                     break
                 }

@@ -154,7 +154,7 @@ procedure LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, 
    return 0
 end
 procedure LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
-   local l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N81226, l_anyType
+   local l_list, l_name, l_option, l_METHOD_NAME, l_ADDING_CHOICE, l_choiceGroup, l_size, l_index, jfirst_N80810, l_anyType
     l_list := p_list
     l_name := p_name
     l_option := p_option
@@ -170,12 +170,12 @@ procedure LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(thi
         }
         
             l_index := 0
-            jfirst_N81226 := 1
+            jfirst_N80810 := 1
             repeat {
-                if (jfirst_N81226 = 0) then {
+                if (jfirst_N80810 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N81226 := 0
+                jfirst_N80810 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

@@ -101,7 +101,7 @@ procedure PlayerQueue__m_add_1__pO__xSound(this, p_sound)
    return 0
 end
 procedure PlayerQueue__m_process_0(this)
-   local l_sound, l_played, l_e, l_resource
+   local l_sound, l_played, jreturn_N67701, l_e, l_resource
         l_sound := NoSound__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -130,7 +130,11 @@ procedure PlayerQueue__m_process_0(this)
                 }
                 l_played := 1
             }
-            return l_played
+            jreturn_N67701 := l_played
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67701
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

@@ -87,7 +87,7 @@ procedure GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChan
    return 0
 end
 procedure GameLevelDisplayChangeEventListenersFactory__m_clear_0(this)
-   local l_displayChangeEventHandler, l_displayChangeEventListener, l_index, jfirst_N67390
+   local l_displayChangeEventHandler, l_displayChangeEventListener, l_index, jfirst_N67040
         l_displayChangeEventHandler := DisplayChangeEventHandler__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -95,9 +95,9 @@ procedure GameLevelDisplayChangeEventListenersFactory__m_clear_0(this)
         l_displayChangeEventListener := 0
         
             l_index := jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this))
-            jfirst_N67390 := 1
+            jfirst_N67040 := 1
             repeat {
-                jfirst_N67390 := 0
+                jfirst_N67040 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

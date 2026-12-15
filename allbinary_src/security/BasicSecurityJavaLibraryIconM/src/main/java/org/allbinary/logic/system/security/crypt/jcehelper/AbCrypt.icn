@@ -128,10 +128,14 @@ procedure AbCrypt__m_init_1__pS(this, p_keyAsString)
    return 0
 end
 procedure AbCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
-   local l_array, l_e
+   local l_array, jreturn_N67657, l_e
     l_array := p_array
         repeat {
-            return jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
+            jreturn_N67657 := jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67657
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -150,10 +154,14 @@ procedure AbCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
    return 0
 end
 procedure AbCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
-   local l_array, l_e
+   local l_array, jreturn_N67881, l_e
     l_array := p_array
         repeat {
-            return jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
+            jreturn_N67881 := jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this), l_array)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67881
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

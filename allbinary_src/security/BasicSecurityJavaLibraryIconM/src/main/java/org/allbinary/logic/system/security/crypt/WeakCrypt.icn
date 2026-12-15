@@ -109,14 +109,18 @@ procedure WeakCrypt__new_1(p_key)
    return 0
 end
 procedure WeakCrypt__m_encrypt_1__pS(this, p_value)
-   local l_value, l_crypted, l_e
+   local l_value, l_crypted, jreturn_N67172, l_e
     l_value := p_value
         repeat {
             l_crypted := jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
             if (jexc ~= 0) then {
                 break
             }
-            return DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
+            jreturn_N67172 := DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67172
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -135,14 +139,18 @@ procedure WeakCrypt__m_encrypt_1__pS(this, p_value)
    return 0
 end
 procedure WeakCrypt__m_decrypt_1__pS(this, p_value)
-   local l_value, l_decrypted, l_e
+   local l_value, l_decrypted, jreturn_N67465, l_e
     l_value := p_value
         repeat {
             l_decrypted := jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
             if (jexc ~= 0) then {
                 break
             }
-            return jr_newString1(l_decrypted)
+            jreturn_N67465 := jr_newString1(l_decrypted)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N67465
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

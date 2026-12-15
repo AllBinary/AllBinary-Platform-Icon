@@ -112,7 +112,7 @@ procedure ScrollSelectionForm__initFields(this)
    return 0
 end
 procedure ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title, p_items, p_formPaintableFactory, p_border, p_backgroundBasicColor, p_foregroundBasicColor)
-   local l_title, l_items, l_formPaintableFactory, l_border, l_backgroundBasicColor, l_foregroundBasicColor, l_commonStrings, l_logUtil, l_e
+   local l_title, l_items, l_formPaintableFactory, l_border, l_backgroundBasicColor, l_foregroundBasicColor, jreturn_N84621, l_commonStrings, l_logUtil, jreturn_N84590, l_e
     ScrollSelectionForm__clinit()
     l_title := p_title
     l_items := p_items
@@ -122,7 +122,11 @@ procedure ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title, p_items, p_formP
     l_foregroundBasicColor := p_foregroundBasicColor
         repeat {
             if (l_formPaintableFactory = ItemPaintableFactory__s_getInstance_0()) then {
-                return ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor)
+                jreturn_N84621 := ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor)
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N84621
             } else {
                 l_commonStrings := CommonStrings__s_getInstance_0()
                 if (jexc ~= 0) then {
@@ -136,7 +140,11 @@ procedure ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title, p_items, p_formP
                 if (jexc ~= 0) then {
                     break
                 }
-                return PaintableForm__s_getNullPaintableForm_0()
+                jreturn_N84590 := PaintableForm__s_getNullPaintableForm_0()
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N84590
             }
             break
         }
@@ -366,7 +374,7 @@ procedure ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(this, p_point)
    return 0
 end
 procedure ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this, p_item)
-   local l_item, l_nextItem, l_size, l_index, jfirst_N84507
+   local l_item, l_nextItem, l_size, l_index, jfirst_N88583
     l_item := p_item
         l_nextItem := 0
         l_size := jm_size_0(this)
@@ -375,12 +383,12 @@ procedure ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this, p_item)
         }
         
             l_index := 0
-            jfirst_N84507 := 1
+            jfirst_N88583 := 1
             repeat {
-                if (jfirst_N84507 = 0) then {
+                if (jfirst_N88583 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N84507 := 0
+                jfirst_N88583 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -405,7 +413,7 @@ procedure ScrollSelectionForm__m_getStartIndex_0(this)
    return 0
 end
 procedure ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this, p_point)
-   local l_point, l_start, l_size, l_dx, l_dy, l_formTypeFactory, l_commonLabels, l_stringBuffer, l_item, l_width, l_height, l_diffX, l_index, jfirst_N85469
+   local l_point, l_start, l_size, l_dx, l_dy, l_formTypeFactory, l_commonLabels, l_stringBuffer, l_item, l_width, l_height, l_diffX, l_index, jfirst_N89545
     l_point := p_point
         l_start := jm_getStartIndex_0(this)
         if (jexc ~= 0) then {
@@ -465,12 +473,12 @@ procedure ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this, p
         l_diffX := 0
         
             l_index := l_start
-            jfirst_N85469 := 1
+            jfirst_N89545 := 1
             repeat {
-                if (jfirst_N85469 = 0) then {
+                if (jfirst_N89545 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N85469 := 0
+                jfirst_N89545 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

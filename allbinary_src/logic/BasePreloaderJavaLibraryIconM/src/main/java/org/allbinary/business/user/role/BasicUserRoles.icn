@@ -73,7 +73,7 @@ procedure BasicUserRoles__s_getInstance_0()
    return 0
 end
 procedure BasicUserRoles__m_getRole_1__pS(this, p_role)
-   local l_role, l_roleVector, l_size, l_index, jfirst_N66691, l_userRole
+   local l_role, l_roleVector, l_size, l_index, jfirst_N66344, l_userRole
     l_role := p_role
         l_roleVector := jm_getAll_0(this)
         if (jexc ~= 0) then {
@@ -85,12 +85,12 @@ procedure BasicUserRoles__m_getRole_1__pS(this, p_role)
         }
         
             l_index := 0
-            jfirst_N66691 := 1
+            jfirst_N66344 := 1
             repeat {
-                if (jfirst_N66691 = 0) then {
+                if (jfirst_N66344 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66691 := 0
+                jfirst_N66344 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

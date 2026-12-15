@@ -61,7 +61,7 @@ procedure InputPersistance__new_1(p_name)
    return 0
 end
 procedure InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
-   local l_abeClientInformation, l_recordStore, l_recordEnum, l_gameActionInputId, l_inputId, l_gameActionInput, l_input, l_hashtable, l_gameKeyFactory, l_stringBuffer, l_inputFactory, l_smallIntegerSingletonFactory, l_stdUtil, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_value, l_gameActionInputIdAsString, l_e, jsave_N72892
+   local l_abeClientInformation, l_recordStore, l_recordEnum, l_gameActionInputId, l_inputId, l_gameActionInput, l_input, l_hashtable, l_gameKeyFactory, l_stringBuffer, l_inputFactory, l_smallIntegerSingletonFactory, l_stdUtil, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_value, l_gameActionInputIdAsString, l_e, jsave_N68808
     l_abeClientInformation := p_abeClientInformation
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
         repeat {
@@ -146,7 +146,7 @@ procedure InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this
                         if (jexc ~= 0) then {
                             break
                         }
-                        l_value := Integer__s_parseInt_1__hS(jm_readUTF_0(l_inputStream))
+                        l_value := Integer__s_parseInt_1__hU(jm_readUTF_0(l_inputStream))
                         if (jexc ~= 0) then {
                             break
                         }
@@ -246,7 +246,7 @@ procedure InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this
                 return 0
             }
         }
-        jsave_N72892 := jexc
+        jsave_N68808 := jexc
         jexc := 0
             if (l_recordStore ~= 0) then {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
@@ -259,7 +259,7 @@ procedure InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this
                 }
             }
         if (jexc = 0) then {
-            jexc := jsave_N72892
+            jexc := jsave_N68808
         }
         if (jexc ~= 0) then {
             return 0
@@ -268,7 +268,7 @@ procedure InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this
    return 0
 end
 procedure InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this, p_abeClientInformation, p_hashtable)
-   local l_abeClientInformation, l_hashtable, l_recordStore, l_stringBuffer, l_byteArrayOutputStream, l_outputStream, l_gameActionInput, l_list, l_input, l_savedGameBytes, l_commonSeps, l_smallIntegerSingletonFactory, l_inputObjectArray, l_size, l_index, jfirst_N76198, l_index2, jfirst_N76335, l_gameActionInputIdAsString, l_inputIdAsString, l_e, jsave_N75410
+   local l_abeClientInformation, l_hashtable, l_recordStore, l_stringBuffer, l_byteArrayOutputStream, l_outputStream, l_gameActionInput, l_list, l_input, l_savedGameBytes, l_commonSeps, l_smallIntegerSingletonFactory, l_inputObjectArray, l_size, l_index, jfirst_N72114, l_index2, jfirst_N72251, l_gameActionInputIdAsString, l_inputIdAsString, l_e, jsave_N71326
     l_abeClientInformation := p_abeClientInformation
     l_hashtable := p_hashtable
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
@@ -312,12 +312,12 @@ procedure InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHash
             l_size := jr_alen(l_inputObjectArray)
             
                 l_index := 0
-                jfirst_N76198 := 1
+                jfirst_N72114 := 1
                 repeat {
-                    if (jfirst_N76198 = 0) then {
+                    if (jfirst_N72114 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N76198 := 0
+                    jfirst_N72114 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -331,12 +331,12 @@ procedure InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHash
                 }
                 
                     l_index2 := 0
-                    jfirst_N76335 := 1
+                    jfirst_N72251 := 1
                     repeat {
-                        if (jfirst_N76335 = 0) then {
+                        if (jfirst_N72251 = 0) then {
                             l_index2 := ji((l_index2 + 1))
                         }
-                        jfirst_N76335 := 0
+                        jfirst_N72251 := 0
                         if (not (l_index2 < jm_size_0(l_list))) then {
                             break
                         }
@@ -390,7 +390,7 @@ procedure InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHash
                 return 0
             }
         }
-        jsave_N75410 := jexc
+        jsave_N71326 := jexc
         jexc := 0
             if (l_recordStore ~= 0) then {
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -403,7 +403,7 @@ procedure InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHash
                 }
             }
         if (jexc = 0) then {
-            jexc := jsave_N75410
+            jexc := jsave_N71326
         }
         if (jexc ~= 0) then {
             return 0

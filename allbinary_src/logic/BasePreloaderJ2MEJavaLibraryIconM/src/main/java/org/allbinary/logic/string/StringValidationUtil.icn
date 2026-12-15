@@ -88,17 +88,17 @@ procedure StringValidationUtil__m_containsSpaces_1__pS(this, p_value)
    return 0
 end
 procedure StringValidationUtil__m_isNumber_1__pS(this, p_value)
-   local l_value, l_numberOfDecimalPoints, l_index, jfirst_N66526, l_digit
+   local l_value, l_numberOfDecimalPoints, l_index, jfirst_N66237, l_digit
     l_value := p_value
         l_numberOfDecimalPoints := 0
         
             l_index := 0
-            jfirst_N66526 := 1
+            jfirst_N66237 := 1
             repeat {
-                if (jfirst_N66526 = 0) then {
+                if (jfirst_N66237 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66526 := 0
+                jfirst_N66237 := 0
                 if (not (l_index < jm_length_0(l_value))) then {
                     break
                 }

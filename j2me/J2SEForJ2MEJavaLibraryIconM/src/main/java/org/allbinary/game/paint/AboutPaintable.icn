@@ -93,7 +93,7 @@ procedure AboutPaintable__new_2(p_info, p_developers)
    return 0
 end
 procedure AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_font, l_infoSize, l_index, jfirst_N70383, l_size, jfirst_N70593
+   local l_graphics, l_font, l_infoSize, l_index, jfirst_N69576, l_size, jfirst_N69786
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
         if (jexc ~= 0) then {
@@ -110,12 +110,12 @@ procedure AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
         l_infoSize := jr_alen(AboutPaintable__uget_info(this))
         
             l_index := 0
-            jfirst_N70383 := 1
+            jfirst_N69576 := 1
             repeat {
-                if (jfirst_N70383 = 0) then {
+                if (jfirst_N69576 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70383 := 0
+                jfirst_N69576 := 0
                 if (not (l_index < l_infoSize)) then {
                     break
                 }
@@ -130,12 +130,12 @@ procedure AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
         l_size := jr_alen(AboutPaintable__uget_developers(this))
         
             l_index := 0
-            jfirst_N70593 := 1
+            jfirst_N69786 := 1
             repeat {
-                if (jfirst_N70593 = 0) then {
+                if (jfirst_N69786 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70593 := 0
+                jfirst_N69786 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -160,7 +160,7 @@ procedure AboutPaintable__m_getPaintableArrayInstance_0(this)
    return 0
 end
 procedure AboutPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_halfWidth, l_infoSize, l_index, jfirst_N71124, l_size, jfirst_N71377
+   local l_graphics, l_halfWidth, l_infoSize, l_index, jfirst_N70317, l_size, jfirst_N70570
     l_graphics := p_graphics
         jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
@@ -177,12 +177,12 @@ procedure AboutPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         l_infoSize := jr_alen(AboutPaintable__uget_info(this))
         
             l_index := 0
-            jfirst_N71124 := 1
+            jfirst_N70317 := 1
             repeat {
-                if (jfirst_N71124 = 0) then {
+                if (jfirst_N70317 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71124 := 0
+                jfirst_N70317 := 0
                 if (not (l_index < l_infoSize)) then {
                     break
                 }
@@ -197,12 +197,12 @@ procedure AboutPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         l_size := jr_alen(AboutPaintable__uget_developers(this))
         
             l_index := 0
-            jfirst_N71377 := 1
+            jfirst_N70570 := 1
             repeat {
-                if (jfirst_N71377 = 0) then {
+                if (jfirst_N70570 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71377 := 0
+                jfirst_N70570 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

@@ -79,7 +79,7 @@ procedure GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this, 
    return 0
 end
 procedure GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this, p_basicColor)
-   local l_basicColor, l_mainGameDemoStatePaintable, l_formPaintable, l_scrollSelectionForm, l_item, l_stringComponent, l_index, jfirst_N74595
+   local l_basicColor, l_mainGameDemoStatePaintable, l_formPaintable, l_scrollSelectionForm, l_item, l_stringComponent, l_index, jfirst_N77423
     l_basicColor := p_basicColor
         l_mainGameDemoStatePaintable := jm_getMainDemoStatePaintable_0(this)
         if (jexc ~= 0) then {
@@ -105,12 +105,12 @@ procedure GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this, p_basicCo
         l_stringComponent := 0
         
             l_index := ji((jm_size_0(l_scrollSelectionForm) - 1))
-            jfirst_N74595 := 1
+            jfirst_N77423 := 1
             repeat {
-                if (jfirst_N74595 = 0) then {
+                if (jfirst_N77423 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N74595 := 0
+                jfirst_N77423 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

@@ -105,19 +105,19 @@ procedure DownKeyEventHandler__new_0()
    return 0
 end
 procedure DownKeyEventHandler__m_removeAllListeners_0(this)
-   local l_index, jfirst_N67451
+   local l_index, jfirst_N67125
         DownKeyEventHandlerBase__m_removeAllListeners_0(this)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
-            jfirst_N67451 := 1
+            jfirst_N67125 := 1
             repeat {
-                if (jfirst_N67451 = 0) then {
+                if (jfirst_N67125 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67451 := 0
+                jfirst_N67125 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -133,7 +133,7 @@ procedure DownKeyEventHandler__m_removeAllListeners_0(this)
    return 0
 end
 procedure DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
-   local l_eventListenerInterface, l_index, jfirst_N67652
+   local l_eventListenerInterface, l_index, jfirst_N67326
     l_eventListenerInterface := p_eventListenerInterface
         DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc ~= 0) then {
@@ -141,12 +141,12 @@ procedure DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListe
         }
         
             l_index := ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
-            jfirst_N67652 := 1
+            jfirst_N67326 := 1
             repeat {
-                if (jfirst_N67652 = 0) then {
+                if (jfirst_N67326 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67652 := 0
+                jfirst_N67326 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -162,7 +162,7 @@ procedure DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListe
    return 0
 end
 procedure DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
-   local l_eventListenerInterface, l_index, jfirst_N67884
+   local l_eventListenerInterface, l_index, jfirst_N67558
     l_eventListenerInterface := p_eventListenerInterface
         DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc ~= 0) then {
@@ -170,12 +170,12 @@ procedure DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(t
         }
         
             l_index := ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
-            jfirst_N67884 := 1
+            jfirst_N67558 := 1
             repeat {
-                if (jfirst_N67884 = 0) then {
+                if (jfirst_N67558 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67884 := 0
+                jfirst_N67558 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

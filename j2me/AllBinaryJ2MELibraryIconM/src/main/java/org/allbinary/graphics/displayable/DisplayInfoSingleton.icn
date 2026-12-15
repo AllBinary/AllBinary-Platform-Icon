@@ -178,7 +178,7 @@ procedure DisplayInfoSingleton__s_getInstance_0()
    return 0
 end
 procedure DisplayInfoSingleton__init_0(this)
-   local l_size, l_index, jfirst_N78942
+   local l_size, l_index, jfirst_N73227
     Object__init_0(this)
     if (jexc ~= 0) then {
         return 0
@@ -187,12 +187,12 @@ procedure DisplayInfoSingleton__init_0(this)
         l_size := jr_alen(DisplayInfoSingleton__uget_last(this))
         
             l_index := 0
-            jfirst_N78942 := 1
+            jfirst_N73227 := 1
             repeat {
-                if (jfirst_N78942 = 0) then {
+                if (jfirst_N73227 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N78942 := 0
+                jfirst_N73227 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -801,7 +801,7 @@ procedure DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this, p_str
         if (jexc ~= 0) then {
             return 0
         }
-        jm_append_1(l_stringBuffer, jr_strOf((if (jm_isPortrait_0(this) ~= 0) then DisplayInfoSingleton__uget_PORTRAIT(this) else DisplayInfoSingleton__uget_LANDSCAPE(this))))
+        jm_append_1__hO(l_stringBuffer, (if (jm_isPortrait_0(this) ~= 0) then DisplayInfoSingleton__uget_PORTRAIT(this) else DisplayInfoSingleton__uget_LANDSCAPE(this)))
         if (jexc ~= 0) then {
             return 0
         }

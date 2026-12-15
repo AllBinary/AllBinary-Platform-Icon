@@ -142,7 +142,7 @@ procedure BasicAI__m_getGameInput_0(this)
    return 0
 end
 procedure BasicAI__m_getName_0(this)
-        return jr_classNameOf(this)
+        return jm_getName_0(jr_classOfObject(this))
     return 0
    return 0
 end

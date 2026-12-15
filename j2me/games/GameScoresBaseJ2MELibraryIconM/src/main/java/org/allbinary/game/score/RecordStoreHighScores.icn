@@ -137,7 +137,7 @@ procedure RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInter
    return 0
 end
 procedure RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(this, p_newHighScore)
-   local l_newHighScore, l_recordStore, l_highScoreBytes, l_recordId, l_e, jsave_N74249
+   local l_newHighScore, l_recordStore, l_highScoreBytes, l_recordId, l_e, jsave_N70367
     l_newHighScore := p_newHighScore
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
         repeat {
@@ -195,7 +195,7 @@ procedure RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(this, p_newHig
                 return 0
             }
         }
-        jsave_N74249 := jexc
+        jsave_N70367 := jexc
         jexc := 0
             repeat {
                 if (l_recordStore ~= 0) then {
@@ -222,7 +222,7 @@ procedure RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(this, p_newHig
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N74249
+            jexc := jsave_N70367
         }
         if (jexc ~= 0) then {
             return 0
@@ -231,7 +231,7 @@ procedure RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(this, p_newHig
    return 0
 end
 procedure RecordStoreHighScores__m_removeLowestHighScore_0(this)
-   local l_recordStore, l_recordEnum, l_scoreComparator, l_bestHighScore, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_name, l_nextScore, l_nextCurrentHighScore, l_e, jsave_N75331
+   local l_recordStore, l_recordEnum, l_scoreComparator, l_bestHighScore, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_name, l_nextScore, l_nextCurrentHighScore, l_e, jsave_N71449
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
         repeat {
             l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
@@ -315,7 +315,7 @@ procedure RecordStoreHighScores__m_removeLowestHighScore_0(this)
                 return 0
             }
         }
-        jsave_N75331 := jexc
+        jsave_N71449 := jexc
         jexc := 0
             repeat {
                 if (l_recordStore ~= 0) then {
@@ -342,7 +342,7 @@ procedure RecordStoreHighScores__m_removeLowestHighScore_0(this)
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N75331
+            jexc := jsave_N71449
         }
         if (jexc ~= 0) then {
             return 0
@@ -351,7 +351,7 @@ procedure RecordStoreHighScores__m_removeLowestHighScore_0(this)
    return 0
 end
 procedure RecordStoreHighScores__m_load_0(this)
-   local l_recordStore, l_recordEnum, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_name, l_score, l_newHighScore, l_list, l_size, l_lastIndex, l_index, jfirst_N77925, l_highScore, l_e, jsave_N76894
+   local l_recordStore, l_recordEnum, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_name, l_score, l_newHighScore, l_list, l_size, l_lastIndex, l_index, jfirst_N74043, l_highScore, l_e, jsave_N73012
         l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
         repeat {
             l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
@@ -411,12 +411,12 @@ procedure RecordStoreHighScores__m_load_0(this)
                         l_lastIndex := l_size
                         
                             l_index := 0
-                            jfirst_N77925 := 1
+                            jfirst_N74043 := 1
                             repeat {
-                                if (jfirst_N77925 = 0) then {
+                                if (jfirst_N74043 = 0) then {
                                     l_index := ji((l_index + 1))
                                 }
-                                jfirst_N77925 := 0
+                                jfirst_N74043 := 0
                                 if (not (l_index < l_size)) then {
                                     break
                                 }
@@ -489,7 +489,7 @@ procedure RecordStoreHighScores__m_load_0(this)
                 return 0
             }
         }
-        jsave_N76894 := jexc
+        jsave_N73012 := jexc
         jexc := 0
             repeat {
                 if (l_recordStore ~= 0) then {
@@ -516,7 +516,7 @@ procedure RecordStoreHighScores__m_load_0(this)
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N76894
+            jexc := jsave_N73012
         }
         if (jexc ~= 0) then {
             return 0
@@ -538,7 +538,7 @@ procedure RecordStoreHighScores__m_isTooManyHighScores_0(this)
    return 0
 end
 procedure RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHighScore)
-   local l_newHighScore, l_list, l_size, l_index, jfirst_N79148, l_highScore, l_e
+   local l_newHighScore, jreturn_N75593, l_list, l_size, l_index, jfirst_N75266, l_highScore, jreturn_N75472, jreturn_N75645, l_e
     l_newHighScore := p_newHighScore
         repeat {
             if (jm_isTooManyHighScores_0(this) = 0) then {
@@ -546,7 +546,11 @@ procedure RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHigh
                 if (jexc ~= 0) then {
                     break
                 }
-                return 1
+                jreturn_N75593 := 1
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N75593
             } else {
                 l_list := jm_getList_0(this)
                 if (jexc ~= 0) then {
@@ -558,12 +562,12 @@ procedure RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHigh
                 }
                 
                     l_index := 0
-                    jfirst_N79148 := 1
+                    jfirst_N75266 := 1
                     repeat {
-                        if (jfirst_N79148 = 0) then {
+                        if (jfirst_N75266 = 0) then {
                             l_index := ji((l_index + 1))
                         }
-                        jfirst_N79148 := 0
+                        jfirst_N75266 := 0
                         if (not (l_index < l_size)) then {
                             break
                         }
@@ -576,7 +580,11 @@ procedure RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHigh
                         if (jexc ~= 0) then {
                             break
                         }
-                        return 1
+                        jreturn_N75472 := 1
+                        if (jexc ~= 0) then {
+                            break
+                        }
+                        return jreturn_N75472
                     }
                     }
                 if (jexc ~= 0) then {
@@ -587,7 +595,11 @@ procedure RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHigh
             if (jexc ~= 0) then {
                 break
             }
-            return 0
+            jreturn_N75645 := 0
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N75645
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -609,7 +621,7 @@ procedure RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHigh
    return 0
 end
 procedure RecordStoreHighScores__m_toString_0(this)
-   local l_stringBuffer, l_list, l_size, l_index, jfirst_N79899, l_highScore
+   local l_stringBuffer, l_list, l_size, l_index, jfirst_N76017, l_highScore
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
@@ -628,12 +640,12 @@ procedure RecordStoreHighScores__m_toString_0(this)
         }
         
             l_index := 0
-            jfirst_N79899 := 1
+            jfirst_N76017 := 1
             repeat {
-                if (jfirst_N79899 = 0) then {
+                if (jfirst_N76017 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N79899 := 0
+                jfirst_N76017 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

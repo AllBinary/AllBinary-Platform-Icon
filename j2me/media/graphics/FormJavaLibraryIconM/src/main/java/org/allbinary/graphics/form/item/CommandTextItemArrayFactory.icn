@@ -58,7 +58,7 @@ procedure CommandTextItemArrayFactory__new_1(p_visitorInterface)
    return 0
 end
 procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor)
-   local l_vector, l_backgroundBasicColor, l_foregroundBasicColor, l_vectorUtil, l_size, l_textItem, l_priorityLimit, l_displayInfo, l_isLargeEnoughDisplayForBigMenu, l_command, l_index, jfirst_N73899, l_aBoolean, l_textItemArray, l_size2, jfirst_N74434
+   local l_vector, l_backgroundBasicColor, l_foregroundBasicColor, l_vectorUtil, l_size, l_textItem, l_priorityLimit, l_displayInfo, l_isLargeEnoughDisplayForBigMenu, l_command, l_index, jfirst_N75966, l_aBoolean, l_textItemArray, l_size2, jfirst_N76501
     l_vector := p_vector
     l_backgroundBasicColor := p_backgroundBasicColor
     l_foregroundBasicColor := p_foregroundBasicColor
@@ -90,12 +90,12 @@ procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_Ba
         l_command := 0
         
             l_index := 0
-            jfirst_N73899 := 1
+            jfirst_N75966 := 1
             repeat {
-                if (jfirst_N73899 = 0) then {
+                if (jfirst_N75966 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73899 := 0
+                jfirst_N75966 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -130,12 +130,12 @@ procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_Ba
         l_size2 := jr_alen(l_textItemArray)
         
             l_index := 0
-            jfirst_N74434 := 1
+            jfirst_N76501 := 1
             repeat {
-                if (jfirst_N74434 = 0) then {
+                if (jfirst_N76501 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N74434 := 0
+                jfirst_N76501 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }

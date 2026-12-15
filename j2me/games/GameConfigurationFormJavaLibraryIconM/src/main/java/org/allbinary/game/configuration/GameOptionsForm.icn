@@ -134,7 +134,7 @@ procedure GameOptionsForm__m_addTextFieldsIfSimulated_0(this)
    return 0
 end
 procedure GameOptionsForm__m_addTextFields_0(this)
-   local l_hashtable, l_size, l_objectArray, l_gameConfigurationTextInput, l_textField, l_index, jfirst_N83527
+   local l_hashtable, l_size, l_objectArray, l_gameConfigurationTextInput, l_textField, l_index, jfirst_N79774
         l_hashtable := GameConfigurationTextInput__s_getHashtable_0()
         if (jexc ~= 0) then {
             return 0
@@ -151,12 +151,12 @@ procedure GameOptionsForm__m_addTextFields_0(this)
         l_textField := 0
         
             l_index := 0
-            jfirst_N83527 := 1
+            jfirst_N79774 := 1
             repeat {
-                if (jfirst_N83527 = 0) then {
+                if (jfirst_N79774 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N83527 := 0
+                jfirst_N79774 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -180,7 +180,7 @@ procedure GameOptionsForm__m_addTextFields_0(this)
    return 0
 end
 procedure GameOptionsForm__m_addConfiguration_0(this)
-   local l_METHOD_NAME, l_NAME, l_list, l_GAUGE_CHANGE, l_stringMaker, l_size, l_gameConfiguration, l_gauge, l_index, jfirst_N84165
+   local l_METHOD_NAME, l_NAME, l_list, l_GAUGE_CHANGE, l_stringMaker, l_size, l_gameConfiguration, l_gauge, l_index, jfirst_N80412
         l_METHOD_NAME := jr_str(jr_lit(jls_8ee8583bf83f6331))
         l_NAME := jr_str(jr_lit(jls_5e76f9640107b2bb))
         l_list := jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0())
@@ -203,12 +203,12 @@ procedure GameOptionsForm__m_addConfiguration_0(this)
         l_gauge := 0
         
             l_index := 0
-            jfirst_N84165 := 1
+            jfirst_N80412 := 1
             repeat {
-                if (jfirst_N84165 = 0) then {
+                if (jfirst_N80412 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N84165 := 0
+                jfirst_N80412 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -274,7 +274,7 @@ procedure GameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdLis
    return 0
 end
 procedure GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
-   local l_abeClientInformation, l_size, l_item, l_index, jfirst_N84906, l_hashtable, l_SCALE, l_keyValuePersistance, l_list, l_size2, l_integer, jfirst_N85683
+   local l_abeClientInformation, l_size, l_item, l_index, jfirst_N81153, l_hashtable, l_SCALE, l_keyValuePersistance, l_list, l_size2, l_integer, jfirst_N81930
     l_abeClientInformation := p_abeClientInformation
         l_size := jm_size_0(this)
         if (jexc ~= 0) then {
@@ -283,12 +283,12 @@ procedure GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_
         l_item := 0
         
             l_index := 0
-            jfirst_N84906 := 1
+            jfirst_N81153 := 1
             repeat {
-                if (jfirst_N84906 = 0) then {
+                if (jfirst_N81153 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N84906 := 0
+                jfirst_N81153 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -354,12 +354,12 @@ procedure GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_
         l_integer := 0
         
             l_index := 0
-            jfirst_N85683 := 1
+            jfirst_N81930 := 1
             repeat {
-                if (jfirst_N85683 = 0) then {
+                if (jfirst_N81930 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N85683 := 0
+                jfirst_N81930 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }

@@ -78,17 +78,17 @@ procedure SmallLongFactory__s_getInstance_0()
    return 0
 end
 procedure SmallLongFactory__m_initWithRange_2__pII(this, p_value, p_negativeValue)
-   local l_value, l_negativeValue, l_index, jfirst_N66454, jfirst_N66615
+   local l_value, l_negativeValue, l_index, jfirst_N66110, jfirst_N66271
     l_value := p_value
     l_negativeValue := p_negativeValue
         
             l_index := ji((l_value - 1))
-            jfirst_N66454 := 1
+            jfirst_N66110 := 1
             repeat {
-                if (jfirst_N66454 = 0) then {
+                if (jfirst_N66110 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N66454 := 0
+                jfirst_N66110 := 0
                 if (not (l_index >= SmallLongFactory__uget_lastMin(this))) then {
                     break
                 }
@@ -102,12 +102,12 @@ procedure SmallLongFactory__m_initWithRange_2__pII(this, p_value, p_negativeValu
         }
         
             l_index := ji((l_negativeValue - 1))
-            jfirst_N66615 := 1
+            jfirst_N66271 := 1
             repeat {
-                if (jfirst_N66615 = 0) then {
+                if (jfirst_N66271 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N66615 := 0
+                jfirst_N66271 := 0
                 if (not (l_index >= SmallLongFactory__uget_lastNegativeMin(this))) then {
                     break
                 }
@@ -130,17 +130,17 @@ procedure SmallLongFactory__m_initWithRange_2__pII(this, p_value, p_negativeValu
    return 0
 end
 procedure SmallLongFactory__m_init_0(this)
-   local l_index, jfirst_N67075, jfirst_N67239
+   local l_index, jfirst_N66731, jfirst_N66895
         if (jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) = 0) then {
             if (if (SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)) then &null else (SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))) then {
                 
                     l_index := ji((SmallLongFactory__uget_POSITIVE_MAX(this) - 1))
-                    jfirst_N67075 := 1
+                    jfirst_N66731 := 1
                     repeat {
-                        if (jfirst_N67075 = 0) then {
+                        if (jfirst_N66731 = 0) then {
                             l_index := ji((l_index - 1))
                         }
-                        jfirst_N67075 := 0
+                        jfirst_N66731 := 0
                         if (not (l_index >= SmallLongFactory__uget_lastMin(this))) then {
                             break
                         }
@@ -154,12 +154,12 @@ procedure SmallLongFactory__m_init_0(this)
                 }
                 
                     l_index := ji((SmallLongFactory__uget_NEGATIVE_MAX(this) - 1))
-                    jfirst_N67239 := 1
+                    jfirst_N66895 := 1
                     repeat {
-                        if (jfirst_N67239 = 0) then {
+                        if (jfirst_N66895 = 0) then {
                             l_index := ji((l_index - 1))
                         }
-                        jfirst_N67239 := 0
+                        jfirst_N66895 := 0
                         if (not (l_index >= SmallLongFactory__uget_lastNegativeMin(this))) then {
                             break
                         }

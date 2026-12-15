@@ -49,7 +49,7 @@ procedure PrimitiveArrayToString__new_0()
    return 0
 end
 procedure PrimitiveArrayToString__s_toString_1__pA(p_floats)
-   local l_floats, l_stringBuffer, l_index, jfirst_N66068
+   local l_floats, l_stringBuffer, l_index, jfirst_N65787
     PrimitiveArrayToString__clinit()
     l_floats := p_floats
         l_stringBuffer := StringMaker__new_0()
@@ -58,12 +58,12 @@ procedure PrimitiveArrayToString__s_toString_1__pA(p_floats)
         }
         
             l_index := 0
-            jfirst_N66068 := 1
+            jfirst_N65787 := 1
             repeat {
-                if (jfirst_N66068 = 0) then {
+                if (jfirst_N65787 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66068 := 0
+                jfirst_N65787 := 0
                 if (not (l_index < jr_alen(l_floats))) then {
                     break
                 }

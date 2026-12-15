@@ -49,7 +49,7 @@ procedure FileWrapperUtil__new_0()
    return 0
 end
 procedure FileWrapperUtil__s_wrapFiles_1__pA(p_files)
-   local l_files, l_abFileArray, l_index, jfirst_N67319, l_e
+   local l_files, l_abFileArray, l_index, jfirst_N66317, jreturn_N66484, l_e
     FileWrapperUtil__clinit()
     l_files := p_files
         repeat {
@@ -59,12 +59,12 @@ procedure FileWrapperUtil__s_wrapFiles_1__pA(p_files)
             }
             
                 l_index := ji((jr_alen(l_files) - 1))
-                jfirst_N67319 := 1
+                jfirst_N66317 := 1
                 repeat {
-                    if (jfirst_N67319 = 0) then {
+                    if (jfirst_N66317 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N67319 := 0
+                    jfirst_N66317 := 0
                     if (not (l_index >= 0)) then {
                         break
                     }
@@ -76,7 +76,11 @@ procedure FileWrapperUtil__s_wrapFiles_1__pA(p_files)
             if (jexc ~= 0) then {
                 break
             }
-            return l_abFileArray
+            jreturn_N66484 := l_abFileArray
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N66484
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
@@ -95,11 +99,15 @@ procedure FileWrapperUtil__s_wrapFiles_1__pA(p_files)
    return 0
 end
 procedure FileWrapperUtil__s_wrapFile_1__pO(p_file)
-   local l_file, l_e
+   local l_file, jreturn_N66676, l_e
     FileWrapperUtil__clinit()
     l_file := p_file
         repeat {
-            return AbFile__new_1(l_file)
+            jreturn_N66676 := AbFile__new_1(l_file)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N66676
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

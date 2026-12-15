@@ -54,7 +54,7 @@ procedure NumberOnOwnGroupSequenceAIFactory__new_0()
    return 0
 end
 procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
-   local l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71278, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N72042
+   local l_hashtable, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput, l_integerArray, l_list, l_index, jfirst_N71963, l_integerCanBeNull, l_stringBuffer, l_commonStrings, l_numberOnSameTeam, jfirst_N72727
     l_hashtable := p_hashtable
     l_artificialIntelligenceInterface := p_artificialIntelligenceInterface
     l_ownerLayerInterface := p_ownerLayerInterface
@@ -69,12 +69,12 @@ procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtabl
         }
         
             l_index := 0
-            jfirst_N71278 := 1
+            jfirst_N71963 := 1
             repeat {
-                if (jfirst_N71278 = 0) then {
+                if (jfirst_N71963 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71278 := 0
+                jfirst_N71963 := 0
                 if (not (l_index < jr_alen(l_integerArray))) then {
                     break
                 }
@@ -143,12 +143,12 @@ procedure NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtabl
         }
         
             l_index := 0
-            jfirst_N72042 := 1
+            jfirst_N72727 := 1
             repeat {
-                if (jfirst_N72042 = 0) then {
+                if (jfirst_N72727 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N72042 := 0
+                jfirst_N72727 := 0
                 if (not (l_index < jr_alen(l_numberOnSameTeam))) then {
                     break
                 }

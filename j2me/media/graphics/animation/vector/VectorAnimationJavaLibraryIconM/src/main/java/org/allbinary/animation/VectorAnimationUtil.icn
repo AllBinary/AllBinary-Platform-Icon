@@ -69,7 +69,7 @@ procedure VectorAnimationUtil__new_0()
    return 0
 end
 procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this, p_vector, p_pointsPerFrame)
-   local l_vector, l_pointsPerFrame, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N66680, l_pointIndex, jfirst_N66784
+   local l_vector, l_pointsPerFrame, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N66393, l_pointIndex, jfirst_N66497
     l_vector := p_vector
     l_pointsPerFrame := p_pointsPerFrame
         l_size := jm_size_0(l_vector)
@@ -84,12 +84,12 @@ procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPe
         l_framePoints := 0
         
             l_index := 0
-            jfirst_N66680 := 1
+            jfirst_N66393 := 1
             repeat {
-                if (jfirst_N66680 = 0) then {
+                if (jfirst_N66393 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N66680 := 0
+                jfirst_N66393 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -103,12 +103,12 @@ procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPe
             }
             
                 l_pointIndex := 0
-                jfirst_N66784 := 1
+                jfirst_N66497 := 1
                 repeat {
-                    if (jfirst_N66784 = 0) then {
+                    if (jfirst_N66497 = 0) then {
                         l_pointIndex := ji((l_pointIndex + 1))
                     }
-                    jfirst_N66784 := 0
+                    jfirst_N66497 := 0
                     if (not (l_pointIndex < jr_alen(l_framePoints))) then {
                         break
                     }
@@ -133,7 +133,7 @@ procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPe
    return 0
 end
 procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this, p_vector)
-   local l_vector, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N67376, l_pointIndex, jfirst_N67548
+   local l_vector, l_size, l_points, l_nextBasicArrayList, l_framePoints, l_index, jfirst_N67089, l_pointIndex, jfirst_N67261
     l_vector := p_vector
         l_size := jm_size_0(l_vector)
         if (jexc ~= 0) then {
@@ -147,12 +147,12 @@ procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBas
         l_framePoints := 0
         
             l_index := 0
-            jfirst_N67376 := 1
+            jfirst_N67089 := 1
             repeat {
-                if (jfirst_N67376 = 0) then {
+                if (jfirst_N67089 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67376 := 0
+                jfirst_N67089 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -170,12 +170,12 @@ procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBas
             }
             
                 l_pointIndex := 0
-                jfirst_N67548 := 1
+                jfirst_N67261 := 1
                 repeat {
-                    if (jfirst_N67548 = 0) then {
+                    if (jfirst_N67261 = 0) then {
                         l_pointIndex := ji((l_pointIndex + 1))
                     }
-                    jfirst_N67548 := 0
+                    jfirst_N67261 := 0
                     if (not (l_pointIndex < jr_alen(l_framePoints))) then {
                         break
                     }
@@ -200,7 +200,7 @@ procedure VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBas
    return 0
 end
 procedure VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_points, l_size, l_index, jfirst_N68045, l_nextPoint
+   local l_list, l_points, l_size, l_index, jfirst_N67758, l_nextPoint
     l_list := p_list
         l_points := jr_newArray2(jm_size_0(l_list), 2)
         if (jexc ~= 0) then {
@@ -212,12 +212,12 @@ procedure VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBas
         }
         
             l_index := 0
-            jfirst_N68045 := 1
+            jfirst_N67758 := 1
             repeat {
-                if (jfirst_N68045 = 0) then {
+                if (jfirst_N67758 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68045 := 0
+                jfirst_N67758 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

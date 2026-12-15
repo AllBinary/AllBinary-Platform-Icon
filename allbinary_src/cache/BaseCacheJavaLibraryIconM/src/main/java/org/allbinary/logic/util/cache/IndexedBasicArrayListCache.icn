@@ -79,7 +79,7 @@ procedure IndexedBasicArrayListCache__new_0()
    return 0
 end
 procedure IndexedBasicArrayListCache__m_init_1__pI(this, p_size)
-   local l_size, l_index, jfirst_N67157
+   local l_size, l_index, jfirst_N66729
     l_size := p_size
         if (IndexedBasicArrayListCache__uget_size(this) < l_size) then {
             jm_ensureCapacity_1__hI(IndexedBasicArrayListCache__uget_list(this), l_size)
@@ -88,12 +88,12 @@ procedure IndexedBasicArrayListCache__m_init_1__pI(this, p_size)
             }
             
                 l_index := ji((l_size - 1))
-                jfirst_N67157 := 1
+                jfirst_N66729 := 1
                 repeat {
-                    if (jfirst_N67157 = 0) then {
+                    if (jfirst_N66729 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N67157 := 0
+                    jfirst_N66729 := 0
                     if (not (l_index >= IndexedBasicArrayListCache__uget_size(this))) then {
                         break
                     }

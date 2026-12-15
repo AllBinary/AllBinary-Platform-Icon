@@ -111,7 +111,7 @@ procedure CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, 
    return 0
 end
 procedure CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_lastWidth, l_widthEdge, l_size, l_count, l_y, l_countedLayerInterfaceFactory, l_pickedUpLayerInterfaceFactoryInterface, l_layerInterface, l_charArray, l_index, jfirst_N73085
+   local l_graphics, l_lastWidth, l_widthEdge, l_size, l_count, l_y, l_countedLayerInterfaceFactory, l_pickedUpLayerInterfaceFactoryInterface, l_layerInterface, l_charArray, l_index, jfirst_N74799
     l_graphics := p_graphics
         jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
@@ -131,12 +131,12 @@ procedure CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         l_charArray := 0
         
             l_index := CountedLayersHudPaintable__uget_startIndex(this)
-            jfirst_N73085 := 1
+            jfirst_N74799 := 1
             repeat {
-                if (jfirst_N73085 = 0) then {
+                if (jfirst_N74799 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73085 := 0
+                jfirst_N74799 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

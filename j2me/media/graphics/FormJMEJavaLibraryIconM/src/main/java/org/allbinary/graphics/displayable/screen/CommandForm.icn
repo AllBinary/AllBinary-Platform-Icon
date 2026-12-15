@@ -164,19 +164,19 @@ procedure CommandForm__m_addCommand_1__pO__xCommand(this, p_command)
    return 0
 end
 procedure CommandForm__m_removeAllCommands_0(this)
-   local l_size, l_index, jfirst_N78666
+   local l_size, l_index, jfirst_N73825
         l_size := jm_size_0(CommandForm__uget_commandStack(this))
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := 0
-            jfirst_N78666 := 1
+            jfirst_N73825 := 1
             repeat {
-                if (jfirst_N78666 = 0) then {
+                if (jfirst_N73825 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N78666 := 0
+                jfirst_N73825 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

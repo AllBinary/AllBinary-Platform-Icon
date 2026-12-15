@@ -150,7 +150,7 @@ procedure ScrollCurrentSelectionForm__m_processTempHorizontalForm_0(this)
    return 0
 end
 procedure ScrollCurrentSelectionForm__m_processHorizontalForm_0(this)
-   local l_size, l_totalWidth, l_item, l_index, jfirst_N75104, l_maxTitleHeight
+   local l_size, l_totalWidth, l_item, l_index, jfirst_N77907, l_maxTitleHeight
         l_size := jm_size_0(this)
         if (jexc ~= 0) then {
             return 0
@@ -159,12 +159,12 @@ procedure ScrollCurrentSelectionForm__m_processHorizontalForm_0(this)
         l_item := 0
         
             l_index := 0
-            jfirst_N75104 := 1
+            jfirst_N77907 := 1
             repeat {
-                if (jfirst_N75104 = 0) then {
+                if (jfirst_N77907 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75104 := 0
+                jfirst_N77907 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -198,7 +198,7 @@ procedure ScrollCurrentSelectionForm__m_processHorizontalForm_0(this)
    return 0
 end
 procedure ScrollCurrentSelectionForm__m_processVerticalForm_0(this)
-   local l_totalHeight, l_size, l_item2, l_index, jfirst_N75661, l_maxTitleHeight
+   local l_totalHeight, l_size, l_item2, l_index, jfirst_N78464, l_maxTitleHeight
         l_totalHeight := 0
         l_size := jm_size_0(this)
         if (jexc ~= 0) then {
@@ -207,12 +207,12 @@ procedure ScrollCurrentSelectionForm__m_processVerticalForm_0(this)
         l_item2 := 0
         
             l_index := 0
-            jfirst_N75661 := 1
+            jfirst_N78464 := 1
             repeat {
-                if (jfirst_N75661 = 0) then {
+                if (jfirst_N78464 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75661 := 0
+                jfirst_N78464 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -303,7 +303,7 @@ procedure ScrollCurrentSelectionForm__m_getDy_0(this)
    return 0
 end
 procedure ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_delta, l_deltaX, l_deltaY, l_size, l_formTypeFactory, l_item, l_index, jfirst_N77117, l_diffX, l_e
+   local l_graphics, l_delta, l_deltaX, l_deltaY, l_size, l_formTypeFactory, l_item, l_index, jfirst_N79920, l_diffX, l_e
     l_graphics := p_graphics
         repeat {
             jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -330,12 +330,12 @@ procedure ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics)
             l_item := 0
             
                 l_index := 0
-                jfirst_N77117 := 1
+                jfirst_N79920 := 1
                 repeat {
-                    if (jfirst_N77117 = 0) then {
+                    if (jfirst_N79920 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N77117 := 0
+                    jfirst_N79920 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

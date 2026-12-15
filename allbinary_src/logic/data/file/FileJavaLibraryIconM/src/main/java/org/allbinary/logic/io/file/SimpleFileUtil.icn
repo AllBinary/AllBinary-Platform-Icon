@@ -203,7 +203,7 @@ procedure SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_
    return 0
 end
 procedure SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this, p_stringArray)
-   local l_stringArray, l_stringMaker, l_size, l_index, jfirst_N73413
+   local l_stringArray, l_stringMaker, l_size, l_index, jfirst_N70357
     l_stringArray := p_stringArray
         l_stringMaker := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -212,12 +212,12 @@ procedure SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this,
         l_size := jr_alen(l_stringArray)
         
             l_index := 0
-            jfirst_N73413 := 1
+            jfirst_N70357 := 1
             repeat {
-                if (jfirst_N73413 = 0) then {
+                if (jfirst_N70357 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73413 := 0
+                jfirst_N70357 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

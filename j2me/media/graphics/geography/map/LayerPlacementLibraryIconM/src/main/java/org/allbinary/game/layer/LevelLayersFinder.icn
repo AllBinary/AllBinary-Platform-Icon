@@ -99,7 +99,7 @@ procedure LevelLayersFinder__m_get_1__pO__xABHashtable(this, p_hashtable)
             if (jexc ~= 0) then {
                 break
             }
-            l_cachedIntegerCanBeNull := jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull))
+            l_cachedIntegerCanBeNull := jm_getAt_1__hU(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull))
             if (jexc ~= 0) then {
                 break
             }

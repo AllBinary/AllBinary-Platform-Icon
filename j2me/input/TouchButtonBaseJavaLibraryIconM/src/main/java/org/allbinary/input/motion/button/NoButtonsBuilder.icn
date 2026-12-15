@@ -54,7 +54,7 @@ procedure NoButtonsBuilder__new_0()
    return 0
 end
 procedure NoButtonsBuilder__m_getList_0(this)
-   local l_list, l_e
+   local l_list, jreturn_N66845, l_e
         repeat {
             jm_putF_3__hSOS(NoButtonsBuilder__uget_logUtil(this), jgetf_START(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoButtonsBuilder__uget_commonStrings(this)))
             if (jexc ~= 0) then {
@@ -64,7 +64,11 @@ procedure NoButtonsBuilder__m_getList_0(this)
             if (jexc ~= 0) then {
                 break
             }
-            return l_list
+            jreturn_N66845 := l_list
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N66845
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

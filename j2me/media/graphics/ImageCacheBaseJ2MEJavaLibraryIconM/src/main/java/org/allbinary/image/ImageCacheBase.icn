@@ -71,7 +71,7 @@ procedure ImageCacheBase__initFields(this)
    return 0
 end
 procedure ImageCacheBase__init_0(this)
-   local l_index, jfirst_N74894, jfirst_N75036
+   local l_index, jfirst_N71434, jfirst_N71576
     Object__init_0(this)
     if (jexc ~= 0) then {
         return 0
@@ -79,12 +79,12 @@ procedure ImageCacheBase__init_0(this)
     ImageCacheBase__initFields(this)
         
             l_index := ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-            jfirst_N74894 := 1
+            jfirst_N71434 := 1
             repeat {
-                if (jfirst_N74894 = 0) then {
+                if (jfirst_N71434 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N74894 := 0
+                jfirst_N71434 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -98,12 +98,12 @@ procedure ImageCacheBase__init_0(this)
         }
         
             l_index := ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
-            jfirst_N75036 := 1
+            jfirst_N71576 := 1
             repeat {
-                if (jfirst_N75036 = 0) then {
+                if (jfirst_N71576 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N75036 := 0
+                jfirst_N71576 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -144,15 +144,15 @@ procedure ImageCacheBase__m_getImage_1__pO__xAny(this, p_resourceId)
    return 0
 end
 procedure ImageCacheBase__m_releaseAll_0(this)
-   local l_index, jfirst_N75392
+   local l_index, jfirst_N71932
         
             l_index := ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-            jfirst_N75392 := 1
+            jfirst_N71932 := 1
             repeat {
-                if (jfirst_N75392 = 0) then {
+                if (jfirst_N71932 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N75392 := 0
+                jfirst_N71932 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -176,19 +176,19 @@ procedure ImageCacheBase__m_releaseAll_0(this)
    return 0
 end
 procedure ImageCacheBase__m_getIndexWH_2__pII(this, p_width, p_height)
-   local l_width, l_height, l_foundIndex, l_size, l_index, jfirst_N75771
+   local l_width, l_height, l_foundIndex, l_size, l_index, jfirst_N72311
     l_width := p_width
     l_height := p_height
         l_foundIndex := (-1)
         l_size := jr_alen(ImageCacheBase__uget_widths(this))
         
             l_index := 0
-            jfirst_N75771 := 1
+            jfirst_N72311 := 1
             repeat {
-                if (jfirst_N75771 = 0) then {
+                if (jfirst_N72311 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75771 := 0
+                jfirst_N72311 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -262,19 +262,19 @@ procedure ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(
    return 0
 end
 procedure ImageCacheBase__m_toString_0(this)
-   local l_stringBuffer, l_index, jfirst_N76912, l_width, l_height, l_total, l_totalAvailable
+   local l_stringBuffer, l_index, jfirst_N73452, l_width, l_height, l_total, l_totalAvailable
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := ji((ImageCacheBase__uget_nextIndex(this) - 1))
-            jfirst_N76912 := 1
+            jfirst_N73452 := 1
             repeat {
-                if (jfirst_N76912 = 0) then {
+                if (jfirst_N73452 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N76912 := 0
+                jfirst_N73452 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

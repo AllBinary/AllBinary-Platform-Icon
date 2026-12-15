@@ -75,7 +75,7 @@ procedure LayerManager__m_contains_1__pO__xAllBinaryLayer(this, p_layerInterface
    return 0
 end
 procedure LayerManager__m_update_1__pO__xAllBinaryLayer(this, p_layerInterface)
-   local l_layerInterface, l_had, l_nextLayerInterface, l_size, l_index, jfirst_N71528
+   local l_layerInterface, l_had, l_nextLayerInterface, l_size, l_index, jfirst_N72700
     l_layerInterface := p_layerInterface
         l_had := jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if (jexc ~= 0) then {
@@ -89,12 +89,12 @@ procedure LayerManager__m_update_1__pO__xAllBinaryLayer(this, p_layerInterface)
             }
             
                 l_index := 0
-                jfirst_N71528 := 1
+                jfirst_N72700 := 1
                 repeat {
-                    if (jfirst_N71528 = 0) then {
+                    if (jfirst_N72700 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N71528 := 0
+                    jfirst_N72700 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }
@@ -122,7 +122,7 @@ procedure LayerManager__m_update_1__pO__xAllBinaryLayer(this, p_layerInterface)
    return 0
 end
 procedure LayerManager__m_insert_1__pO__xAllBinaryLayer(this, p_layerInterface)
-   local l_layerInterface, l_nextLayerInterface, l_size, l_index, jfirst_N71930
+   local l_layerInterface, l_nextLayerInterface, l_size, l_index, jfirst_N73102
     l_layerInterface := p_layerInterface
         l_nextLayerInterface := 0
         l_size := jm_size_0(LayerManager__uget_list(this))
@@ -131,12 +131,12 @@ procedure LayerManager__m_insert_1__pO__xAllBinaryLayer(this, p_layerInterface)
         }
         
             l_index := 0
-            jfirst_N71930 := 1
+            jfirst_N73102 := 1
             repeat {
-                if (jfirst_N71930 = 0) then {
+                if (jfirst_N73102 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N71930 := 0
+                jfirst_N73102 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -244,7 +244,7 @@ procedure LayerManager__m_cleanup_0(this)
    return 0
 end
 procedure LayerManager__m_paint_3__pOII__xGraphics_int_int(this, p_g, p_x, p_y)
-   local l_g, l_x, l_y, l_comp, l_index, jfirst_N73101
+   local l_g, l_x, l_y, l_comp, l_index, jfirst_N74273
     l_g := p_g
     l_x := p_x
     l_y := p_y
@@ -252,9 +252,9 @@ procedure LayerManager__m_paint_3__pOII__xGraphics_int_int(this, p_g, p_x, p_y)
             l_comp := 0
             
                 l_index := jm_size_0(LayerManager__uget_list(this))
-                jfirst_N73101 := 1
+                jfirst_N74273 := 1
                 repeat {
-                    jfirst_N73101 := 0
+                    jfirst_N74273 := 0
                     if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                         break
                     }

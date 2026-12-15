@@ -140,16 +140,16 @@ procedure CombatGameCanvas__m_initConfigurablePortion_1__pI(this, p_portion)
    return 0
 end
 procedure CombatGameCanvas__m_processPlayingGame_0(this)
-   local l_index, jfirst_N84503
+   local l_index, jfirst_N90463
         AllBinaryGameCanvas__m_processPlayingGame_0(this)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-            jfirst_N84503 := 1
+            jfirst_N90463 := 1
             repeat {
-                jfirst_N84503 := 0
+                jfirst_N90463 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -165,16 +165,16 @@ procedure CombatGameCanvas__m_processPlayingGame_0(this)
    return 0
 end
 procedure CombatGameCanvas__m_cleanupGame_0(this)
-   local l_index, jfirst_N84698
+   local l_index, jfirst_N90658
         AllBinaryGameCanvas__m_cleanupGame_0(this)
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-            jfirst_N84698 := 1
+            jfirst_N90658 := 1
             repeat {
-                jfirst_N84698 := 0
+                jfirst_N90658 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

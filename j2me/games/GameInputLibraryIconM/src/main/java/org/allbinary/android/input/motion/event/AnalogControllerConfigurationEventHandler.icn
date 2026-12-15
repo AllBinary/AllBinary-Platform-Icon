@@ -112,13 +112,13 @@ procedure AnalogControllerConfigurationEventHandler__m_removeListener_1__pO__xEv
    return 0
 end
 procedure AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
-   local l_eventObject, l_index, jfirst_N67668, l_playerGameInput, l_e
+   local l_eventObject, l_index, jfirst_N67266, l_playerGameInput, l_e
     l_eventObject := p_eventObject
         
             l_index := jm_size_0(AnalogControllerConfigurationEventHandler__uget_list(this))
-            jfirst_N67668 := 1
+            jfirst_N67266 := 1
             repeat {
-                jfirst_N67668 := 0
+                jfirst_N67266 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

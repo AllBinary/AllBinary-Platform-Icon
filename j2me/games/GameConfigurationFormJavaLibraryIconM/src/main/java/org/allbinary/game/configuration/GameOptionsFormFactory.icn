@@ -74,13 +74,17 @@ procedure GameOptionsFormFactory__s_getInstance_0()
    return 0
 end
 procedure GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
-   local l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_e, l_commonStrings
+   local l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor, jreturn_N71873, l_e, l_commonStrings
     l_commandListener := p_commandListener
     l_title := p_title
     l_backgrounBasicColor := p_backgrounBasicColor
     l_foregroundBasicColor := p_foregroundBasicColor
         repeat {
-            return GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+            jreturn_N71873 := GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N71873
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

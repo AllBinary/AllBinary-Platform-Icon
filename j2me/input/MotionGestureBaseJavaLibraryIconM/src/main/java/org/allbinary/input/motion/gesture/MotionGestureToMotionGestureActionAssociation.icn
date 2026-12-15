@@ -80,7 +80,7 @@ procedure MotionGestureToMotionGestureActionAssociation__m_setMotionGestureActio
    return 0
 end
 procedure MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this, p_aList)
-   local l_aList, l_size, l_i, jfirst_N67100
+   local l_aList, l_size, l_i, jfirst_N66750
     l_aList := p_aList
         l_size := jm_size_0(l_aList)
         if (jexc ~= 0) then {
@@ -91,12 +91,12 @@ procedure MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayE
         }
         
             l_i := ji((l_size - 1))
-            jfirst_N67100 := 1
+            jfirst_N66750 := 1
             repeat {
-                if (jfirst_N67100 = 0) then {
+                if (jfirst_N66750 = 0) then {
                     l_i := ji((l_i - 1))
                 }
-                jfirst_N67100 := 0
+                jfirst_N66750 := 0
                 if (not (l_i >= 0)) then {
                     break
                 }

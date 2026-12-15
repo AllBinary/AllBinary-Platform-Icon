@@ -99,7 +99,7 @@ procedure BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this, p_li
    return 0
 end
 procedure BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_lastMinusOneIndex, l_temp, l_size, l_secondSwapIndex, l_index, jfirst_N68114
+   local l_list, l_lastMinusOneIndex, l_temp, l_size, l_secondSwapIndex, l_index, jfirst_N67362
     l_list := p_list
         l_lastMinusOneIndex := ji((jm_size_0(l_list) - 2))
         if (jexc ~= 0) then {
@@ -110,12 +110,12 @@ procedure BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this, p_list)
         l_secondSwapIndex := 0
         
             l_index := 0
-            jfirst_N68114 := 1
+            jfirst_N67362 := 1
             repeat {
-                if (jfirst_N68114 = 0) then {
+                if (jfirst_N67362 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68114 := 0
+                jfirst_N67362 := 0
                 if (not (l_index <= l_size)) then {
                     break
                 }
@@ -140,7 +140,7 @@ procedure BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this, p_list)
    return 0
 end
 procedure BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_S_LABEL, l_size, l_stringBuffer, l_index, jfirst_N68640, l_usedList
+   local l_list, l_S_LABEL, l_size, l_stringBuffer, l_index, jfirst_N67888, l_usedList
     l_list := p_list
         l_S_LABEL := jr_str(jr_lit(jls_fff68f98414677f1))
         l_size := jm_size_0(l_list)
@@ -161,12 +161,12 @@ procedure BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this, p_list)
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N68640 := 1
+            jfirst_N67888 := 1
             repeat {
-                if (jfirst_N68640 = 0) then {
+                if (jfirst_N67888 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N68640 := 0
+                jfirst_N67888 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

@@ -426,7 +426,7 @@ procedure ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p
    return 0
 end
 procedure ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_originalImage, p_canvasScale, p_resize)
-   local l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_originalImageData, l_mutableImage2, l_halfWidthDelta, l_halfHeightDelta, l_originalPixelArray, l_newPixelArray, l_width, l_height, l_i, jfirst_N91888, l_index, jfirst_N92038, l_index2, jfirst_N92046, l_originalImmutableImage, jfirst_N90734, jfirst_N90884, jfirst_N90892
+   local l_originalImage, l_canvasScale, l_resize, l_newWidth, l_newHeight, l_image, l_originalImageData, l_mutableImage2, l_halfWidthDelta, l_halfHeightDelta, l_originalPixelArray, l_newPixelArray, l_width, l_height, l_i, jfirst_N93474, l_index, jfirst_N93624, l_index2, jfirst_N93632, l_originalImmutableImage, jfirst_N92320, jfirst_N92470, jfirst_N92478
     l_originalImage := p_originalImage
     l_canvasScale := p_canvasScale
     l_resize := p_resize
@@ -489,12 +489,12 @@ procedure ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, 
             }
             
                 l_i := 0
-                jfirst_N91888 := 1
+                jfirst_N93474 := 1
                 repeat {
-                    if (jfirst_N91888 = 0) then {
+                    if (jfirst_N93474 = 0) then {
                         l_i := ji((l_i + 1))
                     }
-                    jfirst_N91888 := 0
+                    jfirst_N93474 := 0
                     if (not (l_i < l_height)) then {
                         break
                     }
@@ -508,23 +508,23 @@ procedure ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, 
             }
             
                 l_index := l_halfWidthDelta
-                jfirst_N92038 := 1
+                jfirst_N93624 := 1
                 repeat {
-                    if (jfirst_N92038 = 0) then {
+                    if (jfirst_N93624 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N92038 := 0
+                    jfirst_N93624 := 0
                     if (not (l_index < l_width)) then {
                         break
                     }
                 
                     l_index2 := l_halfHeightDelta
-                    jfirst_N92046 := 1
+                    jfirst_N93632 := 1
                     repeat {
-                        if (jfirst_N92046 = 0) then {
+                        if (jfirst_N93632 = 0) then {
                             l_index2 := ji((l_index2 + 1))
                         }
-                        jfirst_N92046 := 0
+                        jfirst_N93632 := 0
                         if (not (l_index2 < l_height)) then {
                             break
                         }
@@ -577,12 +577,12 @@ procedure ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, 
             }
             
                 l_i := 0
-                jfirst_N90734 := 1
+                jfirst_N92320 := 1
                 repeat {
-                    if (jfirst_N90734 = 0) then {
+                    if (jfirst_N92320 = 0) then {
                         l_i := ji((l_i + 1))
                     }
-                    jfirst_N90734 := 0
+                    jfirst_N92320 := 0
                     if (not (l_i < l_height)) then {
                         break
                     }
@@ -596,23 +596,23 @@ procedure ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, 
             }
             
                 l_index := l_halfWidthDelta
-                jfirst_N90884 := 1
+                jfirst_N92470 := 1
                 repeat {
-                    if (jfirst_N90884 = 0) then {
+                    if (jfirst_N92470 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N90884 := 0
+                    jfirst_N92470 := 0
                     if (not (l_index < l_width)) then {
                         break
                     }
                 
                     l_index2 := l_halfHeightDelta
-                    jfirst_N90892 := 1
+                    jfirst_N92478 := 1
                     repeat {
-                        if (jfirst_N90892 = 0) then {
+                        if (jfirst_N92478 = 0) then {
                             l_index2 := ji((l_index2 + 1))
                         }
-                        jfirst_N90892 := 0
+                        jfirst_N92478 := 0
                         if (not (l_index2 < l_height)) then {
                             break
                         }

@@ -122,12 +122,12 @@ procedure Advertisements__m_processRandomPage_0(this)
    return 0
 end
 procedure Advertisements__m_stopAllPage_0(this)
-   local l_index, jfirst_N67521, l_advertisementProcessorInterface
+   local l_index, jfirst_N67133, l_advertisementProcessorInterface
         
             l_index := jm_size_0(Advertisements__uget_pageList(this))
-            jfirst_N67521 := 1
+            jfirst_N67133 := 1
             repeat {
-                jfirst_N67521 := 0
+                jfirst_N67133 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -159,12 +159,12 @@ procedure Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(th
    return 0
 end
 procedure Advertisements__m_startAll_0(this)
-   local l_index, jfirst_N67835, l_advertisementProcessorInterface
+   local l_index, jfirst_N67447, l_advertisementProcessorInterface
         
             l_index := jm_size_0(Advertisements__uget_bannerList(this))
-            jfirst_N67835 := 1
+            jfirst_N67447 := 1
             repeat {
-                jfirst_N67835 := 0
+                jfirst_N67447 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -184,12 +184,12 @@ procedure Advertisements__m_startAll_0(this)
    return 0
 end
 procedure Advertisements__m_stopAllBanner_0(this)
-   local l_index, jfirst_N68024, l_advertisementProcessorInterface
+   local l_index, jfirst_N67636, l_advertisementProcessorInterface
         
             l_index := jm_size_0(Advertisements__uget_bannerList(this))
-            jfirst_N68024 := 1
+            jfirst_N67636 := 1
             repeat {
-                jfirst_N68024 := 0
+                jfirst_N67636 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

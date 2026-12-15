@@ -77,7 +77,7 @@ procedure GameFeatureFormUtil__s_getInstance_0()
    return 0
 end
 procedure GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this, p_hashtable, p_name, p_option)
-   local l_hashtable, l_name, l_option, l_stringMaker, l_choiceGroup, l_list, l_features, l_ADD_CHOICE, l_GET_CHOICE_GROUP, l_size, l_index, jfirst_N81198, l_gameFeature
+   local l_hashtable, l_name, l_option, l_stringMaker, l_choiceGroup, l_list, l_features, l_ADD_CHOICE, l_GET_CHOICE_GROUP, l_size, l_index, jfirst_N80009, l_gameFeature
     l_hashtable := p_hashtable
     l_name := p_name
     l_option := p_option
@@ -105,12 +105,12 @@ procedure GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int
         }
         
             l_index := 0
-            jfirst_N81198 := 1
+            jfirst_N80009 := 1
             repeat {
-                if (jfirst_N81198 = 0) then {
+                if (jfirst_N80009 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N81198 := 0
+                jfirst_N80009 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -145,7 +145,7 @@ procedure GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int
    return 0
 end
 procedure GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(this, p_form, p_hashtable, p_option)
-   local l_form, l_hashtable, l_option, l_stringMaker, l_ADDING_CHOICE_GROUP, l_ADD_CHOICE_GROUP, l_size, l_objectArray, l_name, l_index, jfirst_N82015
+   local l_form, l_hashtable, l_option, l_stringMaker, l_ADDING_CHOICE_GROUP, l_ADD_CHOICE_GROUP, l_size, l_objectArray, l_name, l_index, jfirst_N80826
     l_form := p_form
     l_hashtable := p_hashtable
     l_option := p_option
@@ -166,12 +166,12 @@ procedure GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtabl
         l_name := 0
         
             l_index := 0
-            jfirst_N82015 := 1
+            jfirst_N80826 := 1
             repeat {
-                if (jfirst_N82015 = 0) then {
+                if (jfirst_N80826 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N82015 := 0
+                jfirst_N80826 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -199,7 +199,7 @@ procedure GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtabl
    return 0
 end
 procedure GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this, p_form)
-   local l_form, l_size, l_index, jfirst_N82505, l_item
+   local l_form, l_size, l_index, jfirst_N81316, l_item
     l_form := p_form
         l_size := jm_size_0(l_form)
         if (jexc ~= 0) then {
@@ -207,12 +207,12 @@ procedure GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this, p_form)
         }
         
             l_index := 0
-            jfirst_N82505 := 1
+            jfirst_N81316 := 1
             repeat {
-                if (jfirst_N82505 = 0) then {
+                if (jfirst_N81316 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N82505 := 0
+                jfirst_N81316 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

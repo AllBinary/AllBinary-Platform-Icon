@@ -72,7 +72,7 @@ procedure LocalPlayerInputIdFactory__initFields(this)
    return 0
 end
 procedure LocalPlayerInputIdFactory__init_0(this)
-   local l_index, jfirst_N67697
+   local l_index, jfirst_N66741
     Object__init_0(this)
     if (jexc ~= 0) then {
         return 0
@@ -80,12 +80,12 @@ procedure LocalPlayerInputIdFactory__init_0(this)
     LocalPlayerInputIdFactory__initFields(this)
         
             l_index := ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1))
-            jfirst_N67697 := 1
+            jfirst_N66741 := 1
             repeat {
-                if (jfirst_N67697 = 0) then {
+                if (jfirst_N66741 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67697 := 0
+                jfirst_N66741 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -125,7 +125,7 @@ procedure LocalPlayerInputIdFactory__m_getDeviceId_1__pI(this, p_playerInputId)
    return 0
 end
 procedure LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this, p_deviceId)
-   local l_deviceId, l_index, l_playerInputId, jfirst_N68032
+   local l_deviceId, l_index, l_playerInputId, jfirst_N67076
     l_deviceId := p_deviceId
         l_index := 0
         if (l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)) then {
@@ -139,12 +139,12 @@ procedure LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this, p_deviceId
         } else {
             
                 l_index := ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1))
-                jfirst_N68032 := 1
+                jfirst_N67076 := 1
                 repeat {
-                    if (jfirst_N68032 = 0) then {
+                    if (jfirst_N67076 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N68032 := 0
+                    jfirst_N67076 := 0
                     if (not (l_index >= 0)) then {
                         break
                     }
@@ -186,16 +186,16 @@ procedure LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this, p_deviceId
    return 0
 end
 procedure LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this)
-   local l_total, l_index, jfirst_N68841
+   local l_total, l_index, jfirst_N67885
         l_total := 0
         
             l_index := ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1))
-            jfirst_N68841 := 1
+            jfirst_N67885 := 1
             repeat {
-                if (jfirst_N68841 = 0) then {
+                if (jfirst_N67885 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N68841 := 0
+                jfirst_N67885 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

@@ -68,7 +68,7 @@ procedure ResolveCompleteMotionGestureListener__new_0()
    return 0
 end
 procedure ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_configuration, l_commandActionsList, l_size, l_index, jfirst_N69522, l_association, l_completeMotionGestureInputEvent
+   local l_list, l_configuration, l_commandActionsList, l_size, l_index, jfirst_N68375, l_association, l_completeMotionGestureInputEvent
     l_list := p_list
         l_configuration := MotionGestureConfigurationFactory__s_getInstance_0()
         if (jexc ~= 0) then {
@@ -84,12 +84,12 @@ procedure ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO
         }
         
             l_index := ji((l_size - 1))
-            jfirst_N69522 := 1
+            jfirst_N68375 := 1
             repeat {
-                if (jfirst_N69522 = 0) then {
+                if (jfirst_N68375 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N69522 := 0
+                jfirst_N68375 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

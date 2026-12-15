@@ -133,13 +133,13 @@ procedure DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterfa
    return 0
 end
 procedure DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(this, p_eventObject)
-   local l_eventObject, l_index, jfirst_N68394, l_playerGameInput, l_e, l_eventListenerInterface
+   local l_eventObject, l_index, jfirst_N67845, l_playerGameInput, l_e, l_eventListenerInterface
     l_eventObject := p_eventObject
         
             l_index := jm_size_0(DownKeyEventHandlerBase__uget_list(this))
-            jfirst_N68394 := 1
+            jfirst_N67845 := 1
             repeat {
-                jfirst_N68394 := 0
+                jfirst_N67845 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -203,7 +203,7 @@ procedure DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(this, p_eventObj
    return 0
 end
 procedure DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent(this, p_eventObject)
-   local l_eventObject, l_size, l_index, jfirst_N69144, l_playerGameInput, l_e, l_eventListenerInterface
+   local l_eventObject, l_size, l_index, jfirst_N68595, l_playerGameInput, l_e, l_eventListenerInterface
     l_eventObject := p_eventObject
         l_size := jm_size_0(DownKeyEventHandlerBase__uget_list(this))
         if (jexc ~= 0) then {
@@ -211,9 +211,9 @@ procedure DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEve
         }
         
             l_index := l_size
-            jfirst_N69144 := 1
+            jfirst_N68595 := 1
             repeat {
-                jfirst_N69144 := 0
+                jfirst_N68595 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -301,7 +301,7 @@ procedure DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventLis
    return 0
 end
 procedure DownKeyEventHandlerBase__m_toString_0(this)
-   local l_stringBuffer, l_eventListenerInterface, l_index, jfirst_N70442, l_e
+   local l_stringBuffer, l_eventListenerInterface, l_index, jfirst_N69893, l_e
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
             return 0
@@ -321,12 +321,12 @@ procedure DownKeyEventHandlerBase__m_toString_0(this)
         l_eventListenerInterface := 0
         
             l_index := 0
-            jfirst_N70442 := 1
+            jfirst_N69893 := 1
             repeat {
-                if (jfirst_N70442 = 0) then {
+                if (jfirst_N69893 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70442 := 0
+                jfirst_N69893 := 0
                 if (not (l_index < jm_size_0(DownKeyEventHandlerBase__uget_list(this)))) then {
                     break
                 }

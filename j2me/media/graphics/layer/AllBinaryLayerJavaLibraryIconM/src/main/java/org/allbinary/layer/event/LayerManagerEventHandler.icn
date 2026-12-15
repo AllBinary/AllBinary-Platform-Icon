@@ -120,13 +120,13 @@ procedure LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterf
    return 0
 end
 procedure LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
-   local l_eventObject, l_index, jfirst_N68378, l_layerManagerEventListener, l_e
+   local l_eventObject, l_index, jfirst_N67938, l_layerManagerEventListener, l_e
     l_eventObject := p_eventObject
         
             l_index := jm_size_0(LayerManagerEventHandler__uget_list(this))
-            jfirst_N68378 := 1
+            jfirst_N67938 := 1
             repeat {
-                jfirst_N68378 := 0
+                jfirst_N67938 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -164,13 +164,13 @@ procedure LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(thi
    return 0
 end
 procedure LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
-   local l_eventObject, l_index, jfirst_N68870, l_layerManagerEventListener, l_e, l_eventListenerInterfaceList, l_eventListenerInterface, l_layerManagerEventListenerInterface, l_listenerIndex
+   local l_eventObject, l_index, jfirst_N68430, l_layerManagerEventListener, l_e, l_eventListenerInterfaceList, l_eventListenerInterface, l_layerManagerEventListenerInterface, l_listenerIndex
     l_eventObject := p_eventObject
         
             l_index := jm_size_0(LayerManagerEventHandler__uget_list(this))
-            jfirst_N68870 := 1
+            jfirst_N68430 := 1
             repeat {
-                jfirst_N68870 := 0
+                jfirst_N68430 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }

@@ -205,7 +205,7 @@ procedure PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryI
    return 0
 end
 procedure PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(this, p_pickedUpLayerTypeArray)
-   local l_pickedUpLayerTypeArray, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_countedPickedUpLayerInterfaceFactory, l_index, jfirst_N74692, l_index2, jfirst_N74790
+   local l_pickedUpLayerTypeArray, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_countedPickedUpLayerInterfaceFactory, l_index, jfirst_N75908, l_index2, jfirst_N76006
     l_pickedUpLayerTypeArray := p_pickedUpLayerTypeArray
         l_collidableDestroyableDamageableLayer := PickupBehavior__uget_ownerLayerInterface(this)
         l_partInterfaceArray := jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -217,12 +217,12 @@ procedure PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_
         l_countedPickedUpLayerInterfaceFactory := 0
         
             l_index := PickupBehavior__uget_countedIndex(this)
-            jfirst_N74692 := 1
+            jfirst_N75908 := 1
             repeat {
-                if (jfirst_N74692 = 0) then {
+                if (jfirst_N75908 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N74692 := 0
+                jfirst_N75908 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -236,9 +236,9 @@ procedure PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_
             }
             
                 l_index2 := jr_alen(l_pickedUpLayerTypeArray)
-                jfirst_N74790 := 1
+                jfirst_N76006 := 1
                 repeat {
-                    jfirst_N74790 := 0
+                    jfirst_N76006 := 0
                     if (not ((l_index2 := ji(l_index2 - 1)) >= 0)) then {
                         break
                     }
@@ -260,7 +260,7 @@ procedure PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA_
    return 0
 end
 procedure PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this, p_slotIndex)
-   local l_slotIndex, l_currentSlot, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_index, jfirst_N75325
+   local l_slotIndex, l_currentSlot, l_collidableDestroyableDamageableLayer, l_partInterfaceArray, l_size, l_nextCountedLayerInterfaceFactory, l_index, jfirst_N76541
     l_slotIndex := p_slotIndex
         l_currentSlot := 0
         l_collidableDestroyableDamageableLayer := PickupBehavior__uget_ownerLayerInterface(this)
@@ -272,12 +272,12 @@ procedure PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this, p
         l_nextCountedLayerInterfaceFactory := 0
         
             l_index := PickupBehavior__uget_countedIndex(this)
-            jfirst_N75325 := 1
+            jfirst_N76541 := 1
             repeat {
-                if (jfirst_N75325 = 0) then {
+                if (jfirst_N76541 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75325 := 0
+                jfirst_N76541 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

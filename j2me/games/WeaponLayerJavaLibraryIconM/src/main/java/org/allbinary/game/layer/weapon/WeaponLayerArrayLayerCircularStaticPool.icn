@@ -89,15 +89,15 @@ procedure WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0()
    return 0
 end
 procedure WeaponLayerArrayLayerCircularStaticPool__m_init_0(this)
-   local l_index, jfirst_N72132
+   local l_index, jfirst_N73676
         
             l_index := 0
-            jfirst_N72132 := 1
+            jfirst_N73676 := 1
             repeat {
-                if (jfirst_N72132 = 0) then {
+                if (jfirst_N73676 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N72132 := 0
+                jfirst_N73676 := 0
                 if (not (l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) then {
                     break
                 }

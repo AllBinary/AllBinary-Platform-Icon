@@ -204,7 +204,7 @@ procedure ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(
    return 0
 end
 procedure ImageArrayBaseRotationAnimation__m_close_0(this)
-   local l_disposalUtil, l_size2, l_index, jfirst_N75182, l_size, jfirst_N75351
+   local l_disposalUtil, l_size2, l_index, jfirst_N73015, l_size, jfirst_N73184
         l_disposalUtil := DisposalUtil__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -212,12 +212,12 @@ procedure ImageArrayBaseRotationAnimation__m_close_0(this)
         l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         
             l_index := 0
-            jfirst_N75182 := 1
+            jfirst_N73015 := 1
             repeat {
-                if (jfirst_N75182 = 0) then {
+                if (jfirst_N73015 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75182 := 0
+                jfirst_N73015 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }
@@ -232,12 +232,12 @@ procedure ImageArrayBaseRotationAnimation__m_close_0(this)
         l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         
             l_index := 0
-            jfirst_N75351 := 1
+            jfirst_N73184 := 1
             repeat {
-                if (jfirst_N75351 = 0) then {
+                if (jfirst_N73184 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75351 := 0
+                jfirst_N73184 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -257,7 +257,7 @@ procedure ImageArrayBaseRotationAnimation__m_close_0(this)
    return 0
 end
 procedure ImageArrayBaseRotationAnimation__m_finalize_0(this)
-   local l_disposalUtil, l_size2, l_index, jfirst_N75640, l_size, jfirst_N75809
+   local l_disposalUtil, l_size2, l_index, jfirst_N73473, l_size, jfirst_N73642
         l_disposalUtil := DisposalUtil__s_getInstance_0()
         if (jexc ~= 0) then {
             return 0
@@ -265,12 +265,12 @@ procedure ImageArrayBaseRotationAnimation__m_finalize_0(this)
         l_size2 := jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         
             l_index := 0
-            jfirst_N75640 := 1
+            jfirst_N73473 := 1
             repeat {
-                if (jfirst_N75640 = 0) then {
+                if (jfirst_N73473 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75640 := 0
+                jfirst_N73473 := 0
                 if (not (l_index < l_size2)) then {
                     break
                 }
@@ -285,12 +285,12 @@ procedure ImageArrayBaseRotationAnimation__m_finalize_0(this)
         l_size := jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         
             l_index := 0
-            jfirst_N75809 := 1
+            jfirst_N73642 := 1
             repeat {
-                if (jfirst_N75809 = 0) then {
+                if (jfirst_N73642 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N75809 := 0
+                jfirst_N73642 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

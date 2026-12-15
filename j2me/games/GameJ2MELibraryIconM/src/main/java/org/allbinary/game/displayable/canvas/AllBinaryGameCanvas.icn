@@ -703,7 +703,7 @@ procedure AllBinaryGameCanvas__m_updateMenu_0(this)
    return 0
 end
 procedure AllBinaryGameCanvas__m_updateMenu2_0(this)
-   local l_scrollSelectionForm, l_gameLimitedCommandTextItemArrayFactory, l_commandTextItemArrayFactory, l_items, l_size, l_index, jfirst_N112531, l_formType, l_rectangle
+   local l_scrollSelectionForm, l_gameLimitedCommandTextItemArrayFactory, l_commandTextItemArrayFactory, l_items, l_size, l_index, jfirst_N113055, l_formType, l_rectangle
         l_scrollSelectionForm := jm_getMenuForm_0(this)
         if (jexc ~= 0) then {
             return 0
@@ -727,16 +727,16 @@ procedure AllBinaryGameCanvas__m_updateMenu2_0(this)
         l_size := jr_alen(l_items)
         
             l_index := 0
-            jfirst_N112531 := 1
+            jfirst_N113055 := 1
             repeat {
-                if (jfirst_N112531 = 0) then {
+                if (jfirst_N113055 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N112531 := 0
+                jfirst_N113055 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
-            jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)))
+            jm_append_1__hO(l_scrollSelectionForm, jr_aget(l_items, l_index))
             if (jexc ~= 0) then {
                 break
             }
@@ -1594,19 +1594,19 @@ procedure AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0(this)
    return 0
 end
 procedure AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this)
-   local l_index, jfirst_N121372, l_playerGameInput
+   local l_index, jfirst_N121896, l_playerGameInput
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit(jls_45ec409956035912)), this, jr_str(jr_lit(jls_b7633a2b25d1df9b)))
         if (jexc ~= 0) then {
             return 0
         }
         
             l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-            jfirst_N121372 := 1
+            jfirst_N121896 := 1
             repeat {
-                if (jfirst_N121372 = 0) then {
+                if (jfirst_N121896 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N121372 := 0
+                jfirst_N121896 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -1861,7 +1861,7 @@ procedure AllBinaryGameCanvas__m_buildGame_1__pI(this, p_portion)
    return 0
 end
 procedure AllBinaryGameCanvas__m_buildGame2_0(this)
-   local l_playerGameInput, l_index, jfirst_N123968
+   local l_playerGameInput, l_index, jfirst_N124492
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
         if (jexc ~= 0) then {
             return 0
@@ -1869,12 +1869,12 @@ procedure AllBinaryGameCanvas__m_buildGame2_0(this)
         l_playerGameInput := 0
         
             l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-            jfirst_N123968 := 1
+            jfirst_N124492 := 1
             repeat {
-                if (jfirst_N123968 = 0) then {
+                if (jfirst_N124492 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N123968 := 0
+                jfirst_N124492 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -2725,16 +2725,16 @@ procedure AllBinaryGameCanvas__m_getRealHighScoresPaintable_0(this)
    return 0
 end
 procedure AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this)
-   local l_playerGameInput, l_index, jfirst_N133367
+   local l_playerGameInput, l_index, jfirst_N133891
         l_playerGameInput := 0
         
             l_index := ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-            jfirst_N133367 := 1
+            jfirst_N133891 := 1
             repeat {
-                if (jfirst_N133367 = 0) then {
+                if (jfirst_N133891 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N133367 := 0
+                jfirst_N133891 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

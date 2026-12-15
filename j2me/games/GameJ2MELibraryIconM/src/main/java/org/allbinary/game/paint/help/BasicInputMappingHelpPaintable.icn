@@ -63,7 +63,7 @@ procedure BasicInputMappingHelpPaintable__new_2(p_gameInputMappingArray, p_basic
    return 0
 end
 procedure BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, p_selectedGameKey, p_selectedInput)
-   local l_selectedGameKey, l_selectedInput, l_gameKeyMapping, l_EQUAL, l_stringMaker, l_size, l_keyInfo, l_gameInputMapping, l_gameKey, l_list, l_index, jfirst_N69665
+   local l_selectedGameKey, l_selectedInput, l_gameKeyMapping, l_EQUAL, l_stringMaker, l_size, l_keyInfo, l_gameInputMapping, l_gameKey, l_list, l_index, jfirst_N69264
     l_selectedGameKey := p_selectedGameKey
     l_selectedInput := p_selectedInput
         l_gameKeyMapping := jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -85,12 +85,12 @@ procedure BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, 
         l_list := 0
         
             l_index := 0
-            jfirst_N69665 := 1
+            jfirst_N69264 := 1
             repeat {
-                if (jfirst_N69665 = 0) then {
+                if (jfirst_N69264 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69665 := 0
+                jfirst_N69264 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -110,7 +110,7 @@ procedure BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, 
             if (jexc ~= 0) then {
                 break
             }
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
             if (jexc ~= 0) then {
                 break
             }
@@ -126,7 +126,7 @@ procedure BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, 
    return 0
 end
 procedure BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this, p_keyList)
-   local l_keyList, l_commonSeps, l_stringBuffer, l_AND, l_key, l_size, l_index, jfirst_N70340
+   local l_keyList, l_commonSeps, l_stringBuffer, l_AND, l_key, l_size, l_index, jfirst_N69939
     l_keyList := p_keyList
         l_commonSeps := CommonSeps__s_getInstance_0()
         if (jexc ~= 0) then {
@@ -144,12 +144,12 @@ procedure BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this, p_k
         }
         
             l_index := 0
-            jfirst_N70340 := 1
+            jfirst_N69939 := 1
             repeat {
-                if (jfirst_N70340 = 0) then {
+                if (jfirst_N69939 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70340 := 0
+                jfirst_N69939 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

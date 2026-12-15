@@ -253,7 +253,7 @@ procedure PCClipWavPlayer__m_getDuration_0(this)
    return 0
 end
 procedure PCClipWavPlayer__m_update_1__pO__xLineEvent(this, p_event)
-   local l_event, l_size, l_index, jfirst_N85747, l_listener
+   local l_event, l_size, l_index, jfirst_N82677, l_listener
     l_event := p_event
         if (jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type())) ~= 0) then {
             l_size := jm_size_0(PCClipWavPlayer__uget_listenersList(this))
@@ -262,12 +262,12 @@ procedure PCClipWavPlayer__m_update_1__pO__xLineEvent(this, p_event)
             }
             
                 l_index := 0
-                jfirst_N85747 := 1
+                jfirst_N82677 := 1
                 repeat {
-                    if (jfirst_N85747 = 0) then {
+                    if (jfirst_N82677 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N85747 := 0
+                    jfirst_N82677 := 0
                     if (not (l_index < l_size)) then {
                         break
                     }

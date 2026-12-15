@@ -50,7 +50,7 @@ procedure StringValidationJSEUtil__new_0()
    return 0
 end
 procedure StringValidationJSEUtil__s_isBlank_1__pS(p_string)
-   local l_string, l_len, l_i, jfirst_N66168, l_c
+   local l_string, l_len, l_i, jfirst_N65663, l_c
     StringValidationJSEUtil__clinit()
     l_string := p_string
         l_len := jm_length_0(l_string)
@@ -59,12 +59,12 @@ procedure StringValidationJSEUtil__s_isBlank_1__pS(p_string)
         }
         
             l_i := 0
-            jfirst_N66168 := 1
+            jfirst_N65663 := 1
             repeat {
-                if (jfirst_N66168 = 0) then {
+                if (jfirst_N65663 = 0) then {
                     l_i := ji((l_i + 1))
                 }
-                jfirst_N66168 := 0
+                jfirst_N65663 := 0
                 if (not (l_i < l_len)) then {
                     break
                 }

@@ -84,7 +84,7 @@ procedure InputFactory__s_getInstance_0()
    return 0
 end
 procedure InputFactory__init_0(this)
-   local l_size, l_index, jfirst_N68488
+   local l_size, l_index, jfirst_N67265
     Object__init_0(this)
     if (jexc ~= 0) then {
         return 0
@@ -93,12 +93,12 @@ procedure InputFactory__init_0(this)
         l_size := jr_alen(InputFactory__uget_inputIntegerArray(this))
         
             l_index := 0
-            jfirst_N68488 := 1
+            jfirst_N67265 := 1
             repeat {
-                if (jfirst_N68488 = 0) then {
+                if (jfirst_N67265 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68488 := 0
+                jfirst_N67265 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

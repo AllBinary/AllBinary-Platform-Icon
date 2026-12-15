@@ -50,7 +50,7 @@ procedure AllBinaryLayerCircularPool__new_0()
    return 0
 end
 procedure AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(this, p_allbinaryLayerFactoryInterface, p_total)
-   local l_allbinaryLayerFactoryInterface, l_total, l_localIndex, jfirst_N66933
+   local l_allbinaryLayerFactoryInterface, l_total, l_localIndex, jfirst_N66523
     l_allbinaryLayerFactoryInterface := p_allbinaryLayerFactoryInterface
     l_total := p_total
         AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total))
@@ -63,12 +63,12 @@ procedure AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__x
         }
         
             l_localIndex := 0
-            jfirst_N66933 := 1
+            jfirst_N66523 := 1
             repeat {
-                if (jfirst_N66933 = 0) then {
+                if (jfirst_N66523 = 0) then {
                     l_localIndex := ji((l_localIndex + 1))
                 }
-                jfirst_N66933 := 0
+                jfirst_N66523 := 0
                 if (not (l_localIndex < l_total)) then {
                     break
                 }

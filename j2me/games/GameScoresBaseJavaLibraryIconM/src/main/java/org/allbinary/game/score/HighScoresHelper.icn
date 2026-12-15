@@ -101,7 +101,7 @@ procedure HighScoresHelper__m_getNextHighScores_0(this)
    return 0
 end
 procedure HighScoresHelper__m_isAnyHighScores_0(this)
-   local l_anyScores, l_highScores, l_index, jfirst_N67266
+   local l_anyScores, l_highScores, l_index, jfirst_N66933
         if (jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1) then {
             return 0
         }
@@ -109,12 +109,12 @@ procedure HighScoresHelper__m_isAnyHighScores_0(this)
         l_highScores := 0
         
             l_index := ji((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1))
-            jfirst_N67266 := 1
+            jfirst_N66933 := 1
             repeat {
-                if (jfirst_N67266 = 0) then {
+                if (jfirst_N66933 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N67266 := 0
+                jfirst_N66933 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }

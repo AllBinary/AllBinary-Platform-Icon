@@ -193,7 +193,7 @@ procedure MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_
         if (jexc ~= 0) then {
             return 0
         }
-        if ((jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture) & (jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)) then {
+        if ((jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture)))) & (jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))) then {
             MotionGestureRecognizer__uset_intermediate(this, l_current)
             return 0
         }
@@ -201,7 +201,7 @@ procedure MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_
         if (jexc ~= 0) then {
             return 0
         }
-        l_absGradient := jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)))
+        l_absGradient := jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient))
         if (jexc ~= 0) then {
             return 0
         }

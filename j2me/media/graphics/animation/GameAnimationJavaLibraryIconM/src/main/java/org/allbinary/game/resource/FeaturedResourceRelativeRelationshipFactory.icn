@@ -74,7 +74,7 @@ procedure FeaturedResourceRelativeRelationshipFactory__s_getInstance_0()
    return 0
 end
 procedure FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(this, p_resource, p_layer)
-   local l_resource, l_layer, l_featureReleaseList, l_size, l_index, jfirst_N69859, l_featureInterface, l_list
+   local l_resource, l_layer, l_featureReleaseList, l_size, l_index, jfirst_N71847, l_featureInterface, l_list
     l_resource := p_resource
     l_layer := p_layer
         l_featureReleaseList := jm_getList_0(this)
@@ -87,12 +87,12 @@ procedure FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationship
         }
         
             l_index := 0
-            jfirst_N69859 := 1
+            jfirst_N71847 := 1
             repeat {
-                if (jfirst_N69859 = 0) then {
+                if (jfirst_N71847 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69859 := 0
+                jfirst_N71847 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -121,7 +121,7 @@ procedure FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationship
    return 0
 end
 procedure FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(this, p_list, p_layer)
-   local l_list, l_layer, l_pointFactory, l_newList, l_size, l_index, jfirst_N70451, l_relativeRelationship
+   local l_list, l_layer, l_pointFactory, l_newList, l_size, l_index, jfirst_N72439, l_relativeRelationship
     l_list := p_list
     l_layer := p_layer
         l_pointFactory := PointFactory__s_getInstance_0()
@@ -138,12 +138,12 @@ procedure FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasi
         }
         
             l_index := 0
-            jfirst_N70451 := 1
+            jfirst_N72439 := 1
             repeat {
-                if (jfirst_N70451 = 0) then {
+                if (jfirst_N72439 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70451 := 0
+                jfirst_N72439 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

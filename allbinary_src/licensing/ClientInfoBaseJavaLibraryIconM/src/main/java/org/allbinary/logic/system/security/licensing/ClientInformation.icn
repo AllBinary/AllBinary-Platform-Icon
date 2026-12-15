@@ -206,7 +206,7 @@ procedure ClientInformation__m_isSameId_1__pS(this, p_alicenseId)
    return 0
 end
 procedure ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this, p_list)
-   local l_list, l_size, l_currentSize, l_index, jfirst_N89949, l_newServerName, l_index2, jfirst_N90031, l_nextOldServerName
+   local l_list, l_size, l_currentSize, l_index, jfirst_N88327, l_newServerName, l_index2, jfirst_N88409, l_nextOldServerName
     l_list := p_list
         l_size := ji((jm_size_0(l_list) - 1))
         if (jexc ~= 0) then {
@@ -221,12 +221,12 @@ procedure ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayL
         }
         
             l_index := l_size
-            jfirst_N89949 := 1
+            jfirst_N88327 := 1
             repeat {
-                if (jfirst_N89949 = 0) then {
+                if (jfirst_N88327 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N89949 := 0
+                jfirst_N88327 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
@@ -236,12 +236,12 @@ procedure ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayL
             }
             
                 l_index2 := l_currentSize
-                jfirst_N90031 := 1
+                jfirst_N88409 := 1
                 repeat {
-                    if (jfirst_N90031 = 0) then {
+                    if (jfirst_N88409 = 0) then {
                         l_index2 := ji((l_index2 - 1))
                     }
-                    jfirst_N90031 := 0
+                    jfirst_N88409 := 0
                     if (not (l_index2 >= 0)) then {
                         break
                     }

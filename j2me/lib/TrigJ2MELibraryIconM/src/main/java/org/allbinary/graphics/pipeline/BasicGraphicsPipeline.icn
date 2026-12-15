@@ -69,7 +69,7 @@ procedure BasicGraphicsPipeline__m_createMatrix_0(this)
    return 0
 end
 procedure BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y)
-   local l_x, l_y, l_newBasicArrayList, l_size, l_pointFactory, l_secondPoint, l_index, jfirst_N67185
+   local l_x, l_y, l_newBasicArrayList, l_size, l_pointFactory, l_secondPoint, l_index, jfirst_N66786
     l_x := p_x
     l_y := p_y
         l_newBasicArrayList := BasicArrayListD__new_0()
@@ -87,12 +87,12 @@ procedure BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y)
         l_secondPoint := 0
         
             l_index := 0
-            jfirst_N67185 := 1
+            jfirst_N66786 := 1
             repeat {
-                if (jfirst_N67185 = 0) then {
+                if (jfirst_N66786 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67185 := 0
+                jfirst_N66786 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -130,7 +130,7 @@ procedure BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this, p_angle)
    return 0
 end
 procedure BasicGraphicsPipeline__m_rotate_1__pI(this, p_angle)
-   local l_angle, l_newBasicArrayList, l_secondPoint, l_y, l_secondX, l_secondY, l_point, l_pointFactory, l_size, l_sin, l_cos, l_index, jfirst_N68031
+   local l_angle, l_newBasicArrayList, l_secondPoint, l_y, l_secondX, l_secondY, l_point, l_pointFactory, l_size, l_sin, l_cos, l_index, jfirst_N67632
     l_angle := p_angle
         l_newBasicArrayList := BasicArrayListD__new_0()
         if (jexc ~= 0) then {
@@ -153,12 +153,12 @@ procedure BasicGraphicsPipeline__m_rotate_1__pI(this, p_angle)
         l_cos := 0
         
             l_index := 0
-            jfirst_N68031 := 1
+            jfirst_N67632 := 1
             repeat {
-                if (jfirst_N68031 = 0) then {
+                if (jfirst_N67632 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N68031 := 0
+                jfirst_N67632 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -210,7 +210,7 @@ procedure BasicGraphicsPipeline__m_rotate_1__pI(this, p_angle)
    return 0
 end
 procedure BasicGraphicsPipeline__m_mirror_1__pI(this, p_width)
-   local l_width, l_pointFactory, l_halfWidth, l_newBasicArrayList, l_secondPoint, l_newX, l_point, l_size, l_index, jfirst_N69012
+   local l_width, l_pointFactory, l_halfWidth, l_newBasicArrayList, l_secondPoint, l_newX, l_point, l_size, l_index, jfirst_N68613
     l_width := p_width
         l_pointFactory := PointFactory__s_getInstance_0()
         if (jexc ~= 0) then {
@@ -230,12 +230,12 @@ procedure BasicGraphicsPipeline__m_mirror_1__pI(this, p_width)
         }
         
             l_index := 0
-            jfirst_N69012 := 1
+            jfirst_N68613 := 1
             repeat {
-                if (jfirst_N69012 = 0) then {
+                if (jfirst_N68613 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69012 := 0
+                jfirst_N68613 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

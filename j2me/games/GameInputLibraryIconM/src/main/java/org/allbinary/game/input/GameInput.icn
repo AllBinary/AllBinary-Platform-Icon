@@ -113,14 +113,14 @@ procedure GameInput__m_clear_0(this)
    return 0
 end
 procedure GameInput__m_removeNonAIInputGameKeyEvents_0(this)
-   local l_list, l_gameKeyEvent, l_index, jfirst_N69046
+   local l_list, l_gameKeyEvent, l_index, jfirst_N67890
         l_list := GameInput__uget_gameKeyEventList(this)
         l_gameKeyEvent := 0
         
             l_index := jm_size_0(l_list)
-            jfirst_N69046 := 1
+            jfirst_N67890 := 1
             repeat {
-                jfirst_N69046 := 0
+                jfirst_N67890 := 0
                 if (not ((l_index := ji(l_index - 1)) >= 0)) then {
                     break
                 }
@@ -142,7 +142,7 @@ procedure GameInput__m_removeNonAIInputGameKeyEvents_0(this)
    return 0
 end
 procedure GameInput__m_update_0(this)
-   local l_removeList, l_list, l_size, l_index, jfirst_N69389, l_anyType, l_index2, jfirst_N69452
+   local l_removeList, l_list, l_size, l_index, jfirst_N68233, l_anyType, l_index2, jfirst_N68296
         l_removeList := GameInput__uget_removalGameKeyEventList(this)
         l_list := GameInput__uget_gameKeyEventList(this)
         l_size := jm_size_0(l_removeList)
@@ -151,12 +151,12 @@ procedure GameInput__m_update_0(this)
         }
         
             l_index := 0
-            jfirst_N69389 := 1
+            jfirst_N68233 := 1
             repeat {
-                if (jfirst_N69389 = 0) then {
+                if (jfirst_N68233 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69389 := 0
+                jfirst_N68233 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -166,9 +166,9 @@ procedure GameInput__m_update_0(this)
             }
             
                 l_index2 := jm_size_0(l_list)
-                jfirst_N69452 := 1
+                jfirst_N68296 := 1
                 repeat {
-                    jfirst_N69452 := 0
+                    jfirst_N68296 := 0
                     if (not ((l_index2 := ji(l_index2 - 1)) >= 0)) then {
                         break
                     }

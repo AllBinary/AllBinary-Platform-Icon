@@ -175,7 +175,7 @@ procedure GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this,
    return 0
 end
 procedure GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
-   local l_list, l_name, l_option, l_METHOD_NAME, l_NAME, l_choiceGroup, l_size, l_anyType, l_index, jfirst_N80178
+   local l_list, l_name, l_option, l_METHOD_NAME, l_NAME, l_choiceGroup, l_size, l_anyType, l_index, jfirst_N80101
     l_list := p_list
     l_name := p_name
     l_option := p_option
@@ -192,12 +192,12 @@ procedure GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_Strin
         l_anyType := 0
         
             l_index := 0
-            jfirst_N80178 := 1
+            jfirst_N80101 := 1
             repeat {
-                if (jfirst_N80178 = 0) then {
+                if (jfirst_N80101 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N80178 := 0
+                jfirst_N80101 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

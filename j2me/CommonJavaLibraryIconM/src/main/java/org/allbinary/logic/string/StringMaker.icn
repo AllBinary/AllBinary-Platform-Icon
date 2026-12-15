@@ -76,7 +76,7 @@ procedure StringMaker__m_appendchar_1__pC(this, p_c)
    return 0
 end
 procedure StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this, p_charArray, p_start, p_end)
-   local l_charArray, l_start, l_end, l_index, jfirst_N67312
+   local l_charArray, l_start, l_end, l_index, jfirst_N66354
     l_charArray := p_charArray
     l_start := p_start
     l_end := p_end
@@ -86,12 +86,12 @@ procedure StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this, p_charArr
         }
         
             l_index := l_start
-            jfirst_N67312 := 1
+            jfirst_N66354 := 1
             repeat {
-                if (jfirst_N67312 = 0) then {
+                if (jfirst_N66354 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N67312 := 0
+                jfirst_N66354 := 0
                 if (not (l_index < l_end)) then {
                     break
                 }

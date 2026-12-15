@@ -121,7 +121,7 @@ procedure AbFileSystem__m_readAsString_1__pS(this, p_fileName)
    return 0
 end
 procedure AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p_bytes)
-   local l_fileName, l_bytes, l_closeable, l_idFile, l_size, l_e, jsave_N70581
+   local l_fileName, l_bytes, l_closeable, l_idFile, l_size, jreturn_N68642, l_e, jsave_N68437
     l_fileName := p_fileName
     l_bytes := p_bytes
         l_closeable := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -139,7 +139,11 @@ procedure AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p
                 break
             }
             if (l_size > 0) then {
-                return jr_newString3(l_bytes, 0, l_size)
+                jreturn_N68642 := jr_newString3(l_bytes, 0, l_size)
+                if (jexc ~= 0) then {
+                    break
+                }
+                return jreturn_N68642
             }
             break
         }
@@ -151,14 +155,14 @@ procedure AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p
                 return 0
             }
         }
-        jsave_N70581 := jexc
+        jsave_N68437 := jexc
         jexc := 0
             jm_close_1__hO__xAny(this, l_closeable)
             if (jexc ~= 0) then {
                 return 0
             }
         if (jexc = 0) then {
-            jexc := jsave_N70581
+            jexc := jsave_N68437
         }
         if (jexc ~= 0) then {
             return 0
@@ -168,7 +172,7 @@ procedure AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p
    return 0
 end
 procedure AbFileSystem__m_close_1__pO__xAny(this, p_closeable)
-   local l_closeable, l_inputStream, l_e
+   local l_closeable, l_inputStream, jreturn_N69009, l_e
     l_closeable := p_closeable
         repeat {
             if (l_closeable ~= 0) then {
@@ -178,7 +182,11 @@ procedure AbFileSystem__m_close_1__pO__xAny(this, p_closeable)
                     break
                 }
             }
-            return 1
+            jreturn_N69009 := 1
+            if (jexc ~= 0) then {
+                break
+            }
+            return jreturn_N69009
             break
         }
         if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {

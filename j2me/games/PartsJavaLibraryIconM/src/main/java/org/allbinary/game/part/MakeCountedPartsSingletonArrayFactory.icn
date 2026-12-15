@@ -77,7 +77,7 @@ procedure MakeCountedPartsSingletonArrayFactory__s_getInstance_0()
    return 0
 end
 procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this, p_partInterfaceArray)
-   local l_partInterfaceArray, l_index, jfirst_N69594, l_countedBasicArrayList, l_layerInterfaceFactoryInterface, l_size, jfirst_N69846, l_stringBuffer, l_commonStrings, l_newPartInterfaceArray, l_newSize, jfirst_N70449
+   local l_partInterfaceArray, l_index, jfirst_N68508, l_countedBasicArrayList, l_layerInterfaceFactoryInterface, l_size, jfirst_N68760, l_stringBuffer, l_commonStrings, l_newPartInterfaceArray, l_newSize, jfirst_N69363
     l_partInterfaceArray := p_partInterfaceArray
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
         if (jexc ~= 0) then {
@@ -85,12 +85,12 @@ procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterf
         }
         
             l_index := 0
-            jfirst_N69594 := 1
+            jfirst_N68508 := 1
             repeat {
-                if (jfirst_N69594 = 0) then {
+                if (jfirst_N68508 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69594 := 0
+                jfirst_N68508 := 0
                 if (not (l_index < jr_alen(l_partInterfaceArray))) then {
                     break
                 }
@@ -113,12 +113,12 @@ procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterf
         }
         
             l_index := 0
-            jfirst_N69846 := 1
+            jfirst_N68760 := 1
             repeat {
-                if (jfirst_N69846 = 0) then {
+                if (jfirst_N68760 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N69846 := 0
+                jfirst_N68760 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -169,12 +169,12 @@ procedure MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterf
         l_newSize := jr_alen(l_newPartInterfaceArray)
         
             l_index := 0
-            jfirst_N70449 := 1
+            jfirst_N69363 := 1
             repeat {
-                if (jfirst_N70449 = 0) then {
+                if (jfirst_N69363 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N70449 := 0
+                jfirst_N69363 := 0
                 if (not (l_index < l_newSize)) then {
                     break
                 }

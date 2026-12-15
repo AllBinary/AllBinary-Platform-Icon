@@ -35,7 +35,7 @@ procedure AnimationDamageFloaters__initFields(this)
    return 0
 end
 procedure AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy)
-   local l_layerInterface, l_animationInterfaceArray, l_dx, l_dy, l_index, jfirst_N71435
+   local l_layerInterface, l_animationInterfaceArray, l_dx, l_dy, l_index, jfirst_N72755
     l_layerInterface := p_layerInterface
     l_animationInterfaceArray := p_animationInterfaceArray
     l_dx := p_dx
@@ -48,16 +48,16 @@ procedure AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInt
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
         
             l_index := ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1))
-            jfirst_N71435 := 1
+            jfirst_N72755 := 1
             repeat {
-                if (jfirst_N71435 = 0) then {
+                if (jfirst_N72755 = 0) then {
                     l_index := ji((l_index - 1))
                 }
-                jfirst_N71435 := 0
+                jfirst_N72755 := 0
                 if (not (l_index >= 0)) then {
                     break
                 }
-            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1)))
+            jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1)))
             if (jexc ~= 0) then {
                 break
             }
@@ -105,7 +105,7 @@ procedure AnimationDamageFloaters__m_add_1__pI(this, p_damage)
    return 0
 end
 procedure AnimationDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N72163, l_animationInterface, l_delta, l_e, l_commonStrings, l_canvasStrings
+   local l_graphics, l_viewPosition, l_x, l_y, l_index, jfirst_N73483, l_animationInterface, l_delta, l_e, l_commonStrings, l_canvasStrings
     l_graphics := p_graphics
         repeat {
             l_viewPosition := jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this))
@@ -122,12 +122,12 @@ procedure AnimationDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics)
             }
             
                 l_index := 0
-                jfirst_N72163 := 1
+                jfirst_N73483 := 1
                 repeat {
-                    if (jfirst_N72163 = 0) then {
+                    if (jfirst_N73483 = 0) then {
                         l_index := ji((l_index + 1))
                     }
-                    jfirst_N72163 := 0
+                    jfirst_N73483 := 0
                     if (not (l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) then {
                         break
                     }

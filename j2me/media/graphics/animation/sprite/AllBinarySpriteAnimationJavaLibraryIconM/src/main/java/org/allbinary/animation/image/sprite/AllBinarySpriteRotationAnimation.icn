@@ -39,7 +39,7 @@ procedure AllBinarySpriteRotationAnimation__init_3(this, p_sprite, p_image, p_an
             return 0
         }
         AllBinarySpriteRotationAnimation__initFields(this)
-        jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
         if (jexc ~= 0) then {
             return 0
         }
@@ -62,7 +62,7 @@ procedure AllBinarySpriteRotationAnimation__m_nextRotation_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
         if (jexc ~= 0) then {
             return 0
         }
@@ -74,7 +74,7 @@ procedure AllBinarySpriteRotationAnimation__m_previousRotation_0(this)
         if (jexc ~= 0) then {
             return 0
         }
-        jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
+        jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)))
         if (jexc ~= 0) then {
             return 0
         }

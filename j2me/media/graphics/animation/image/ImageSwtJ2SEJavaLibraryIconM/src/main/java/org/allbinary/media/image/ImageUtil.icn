@@ -121,7 +121,7 @@ procedure ImageUtil__m_create_2__pII(this, p_width, p_height)
    return 0
 end
 procedure ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(this, p_bufferedImageArray, p_percent, p_scale)
-   local l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N96644, l_newWidth, l_newHeight
+   local l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N91879, l_newWidth, l_newHeight
     l_bufferedImageArray := p_bufferedImageArray
     l_percent := p_percent
     l_scale := p_scale
@@ -134,12 +134,12 @@ procedure ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boole
         l_imageData := 0
         
             l_index := 0
-            jfirst_N96644 := 1
+            jfirst_N91879 := 1
             repeat {
-                if (jfirst_N96644 = 0) then {
+                if (jfirst_N91879 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N96644 := 0
+                jfirst_N91879 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -166,7 +166,7 @@ procedure ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boole
    return 0
 end
 procedure ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(this, p_bufferedImageArray, p_percent, p_scale)
-   local l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N97319, l_newWidth, l_newHeight
+   local l_bufferedImageArray, l_percent, l_scale, l_size, l_scaledBufferedImageArray, l_bufferedImage, l_imageData, l_index, jfirst_N92554, l_newWidth, l_newHeight
     l_bufferedImageArray := p_bufferedImageArray
     l_percent := p_percent
     l_scale := p_scale
@@ -179,12 +179,12 @@ procedure ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_bo
         l_imageData := 0
         
             l_index := 0
-            jfirst_N97319 := 1
+            jfirst_N92554 := 1
             repeat {
-                if (jfirst_N97319 = 0) then {
+                if (jfirst_N92554 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N97319 := 0
+                jfirst_N92554 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -211,7 +211,7 @@ procedure ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_bo
    return 0
 end
 procedure ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(this, p_bufferedImageArray, p_width, p_height, p_scale)
-   local l_bufferedImageArray, l_width, l_height, l_scale, l_size, l_scaledBufferedImageArray, l_index, jfirst_N97922
+   local l_bufferedImageArray, l_width, l_height, l_scale, l_size, l_scaledBufferedImageArray, l_index, jfirst_N93157
     l_bufferedImageArray := p_bufferedImageArray
     l_width := p_width
     l_height := p_height
@@ -223,12 +223,12 @@ procedure ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int
         }
         
             l_index := 0
-            jfirst_N97922 := 1
+            jfirst_N93157 := 1
             repeat {
-                if (jfirst_N97922 = 0) then {
+                if (jfirst_N93157 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N97922 := 0
+                jfirst_N93157 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }

@@ -148,7 +148,7 @@ procedure InputMappingHelpPaintable__new_3(p_gameInputMappingArray, p_background
    return 0
 end
 procedure InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_font, l_updateMyFontProperties, l_stringMaker, l_inputInfo, l_size, l_list, l_keyMappings, l_actionString, l_input, l_size2, l_index, jfirst_N73813, l_index2, jfirst_N74608
+   local l_graphics, l_font, l_updateMyFontProperties, l_stringMaker, l_inputInfo, l_size, l_list, l_keyMappings, l_actionString, l_input, l_size2, l_index, jfirst_N72412, l_index2, jfirst_N73207
     l_graphics := p_graphics
         l_font := jm_getFont_0(l_graphics)
         if (jexc ~= 0) then {
@@ -199,12 +199,12 @@ procedure InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, 
         l_size2 := 0
         
             l_index := 0
-            jfirst_N73813 := 1
+            jfirst_N72412 := 1
             repeat {
-                if (jfirst_N73813 = 0) then {
+                if (jfirst_N72412 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N73813 := 0
+                jfirst_N72412 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -258,12 +258,12 @@ procedure InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, 
             }
             
                 l_index2 := 0
-                jfirst_N74608 := 1
+                jfirst_N73207 := 1
                 repeat {
-                    if (jfirst_N74608 = 0) then {
+                    if (jfirst_N73207 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N74608 := 0
+                    jfirst_N73207 := 0
                     if (not (l_index2 < l_size2)) then {
                         break
                     }
@@ -322,7 +322,7 @@ procedure InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, 
    return 0
 end
 procedure InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, p_selectedGameKey, p_selectedInput)
-   local l_selectedGameKey, l_selectedInput, l_stringMaker, l_gameKeyMapping, l_size, l_keyInfo, l_keyMappingArray, l_actionBasicColor, l_inputBasicColorArray, l_gameInputMapping, l_gameKey, l_list, l_index, jfirst_N76295, l_size2, l_index2, jfirst_N76523, l_indexOfSelectedInput
+   local l_selectedGameKey, l_selectedInput, l_stringMaker, l_gameKeyMapping, l_size, l_keyInfo, l_keyMappingArray, l_actionBasicColor, l_inputBasicColorArray, l_gameInputMapping, l_gameKey, l_list, l_index, jfirst_N74894, l_size2, l_index2, jfirst_N75122, l_indexOfSelectedInput
     l_selectedGameKey := p_selectedGameKey
     l_selectedInput := p_selectedInput
         l_stringMaker := StringMaker__new_0()
@@ -359,12 +359,12 @@ procedure InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, p_sel
         l_list := 0
         
             l_index := 0
-            jfirst_N76295 := 1
+            jfirst_N74894 := 1
             repeat {
-                if (jfirst_N76295 = 0) then {
+                if (jfirst_N74894 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N76295 := 0
+                jfirst_N74894 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -390,12 +390,12 @@ procedure InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, p_sel
             }
             
                 l_index2 := 0
-                jfirst_N76523 := 1
+                jfirst_N75122 := 1
                 repeat {
-                    if (jfirst_N76523 = 0) then {
+                    if (jfirst_N75122 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N76523 := 0
+                    jfirst_N75122 := 0
                     if (not (l_index2 < l_size2)) then {
                         break
                     }
@@ -468,7 +468,7 @@ procedure InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, p_sel
    return 0
 end
 procedure InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this, p_keyList)
-   local l_keyList, l_stringBuffer, l_key, l_size, l_index, jfirst_N77712
+   local l_keyList, l_stringBuffer, l_key, l_size, l_index, jfirst_N76311
     l_keyList := p_keyList
         l_stringBuffer := StringMaker__new_0()
         if (jexc ~= 0) then {
@@ -481,12 +481,12 @@ procedure InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this, p_keyLis
         }
         
             l_index := 0
-            jfirst_N77712 := 1
+            jfirst_N76311 := 1
             repeat {
-                if (jfirst_N77712 = 0) then {
+                if (jfirst_N76311 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N77712 := 0
+                jfirst_N76311 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -527,7 +527,7 @@ procedure InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this, p_keyLis
    return 0
 end
 procedure InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
-   local l_graphics, l_halfWidth, l_inputInfo, l_size, l_y, l_deltaX, l_size2, l_actionString, l_input, l_list, l_sep, l_beginWidth, l_index, jfirst_N78746, l_index2, jfirst_N79208
+   local l_graphics, l_halfWidth, l_inputInfo, l_size, l_y, l_deltaX, l_size2, l_actionString, l_input, l_list, l_sep, l_beginWidth, l_index, jfirst_N77345, l_index2, jfirst_N77807
     l_graphics := p_graphics
         jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc ~= 0) then {
@@ -557,12 +557,12 @@ procedure InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         l_beginWidth := 0
         
             l_index := 0
-            jfirst_N78746 := 1
+            jfirst_N77345 := 1
             repeat {
-                if (jfirst_N78746 = 0) then {
+                if (jfirst_N77345 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N78746 := 0
+                jfirst_N77345 := 0
                 if (not (l_index < l_size)) then {
                     break
                 }
@@ -598,12 +598,12 @@ procedure InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
             }
             
                 l_index2 := 0
-                jfirst_N79208 := 1
+                jfirst_N77807 := 1
                 repeat {
-                    if (jfirst_N79208 = 0) then {
+                    if (jfirst_N77807 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N79208 := 0
+                    jfirst_N77807 := 0
                     if (not (l_index2 < l_size2)) then {
                         break
                     }

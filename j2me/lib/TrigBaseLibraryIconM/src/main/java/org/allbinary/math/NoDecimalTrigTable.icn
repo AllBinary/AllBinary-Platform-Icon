@@ -4441,7 +4441,7 @@ procedure NoDecimalTrigTable__m_tan_1__pI(this, p_angle)
    return 0
 end
 procedure NoDecimalTrigTable__m_antiTan_2__pII(this, p_dx, p_dy)
-   local l_dx, l_dy, l_MAX_VALUE, l_MIN_VALUE, l_ratio, l_dxl, l_index, jfirst_N106635, jfirst_N106432, jfirst_N106089, jfirst_N105886, l_stringBuffer
+   local l_dx, l_dy, l_MAX_VALUE, l_MIN_VALUE, l_ratio, l_dxl, l_index, jfirst_N106110, jfirst_N105907, jfirst_N105564, jfirst_N105361, l_stringBuffer
     l_dx := p_dx
     l_dy := p_dy
         l_MAX_VALUE := (Integer__sget_MAX_VALUE())
@@ -4460,12 +4460,12 @@ procedure NoDecimalTrigTable__m_antiTan_2__pII(this, p_dx, p_dy)
         if (((l_dx >= 0) & (l_dy < 0))) then {
             
                 l_index := 180
-                jfirst_N106635 := 1
+                jfirst_N106110 := 1
                 repeat {
-                    if (jfirst_N106635 = 0) then {
+                    if (jfirst_N106110 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N106635 := 0
+                    jfirst_N106110 := 0
                     if (not (l_index > 90)) then {
                         break
                     }
@@ -4483,12 +4483,12 @@ procedure NoDecimalTrigTable__m_antiTan_2__pII(this, p_dx, p_dy)
         } else if (((l_dx < 0) & (l_dy <= 0))) then {
             
                 l_index := 270
-                jfirst_N106432 := 1
+                jfirst_N105907 := 1
                 repeat {
-                    if (jfirst_N106432 = 0) then {
+                    if (jfirst_N105907 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N106432 := 0
+                    jfirst_N105907 := 0
                     if (not (l_index > 180)) then {
                         break
                     }
@@ -4502,12 +4502,12 @@ procedure NoDecimalTrigTable__m_antiTan_2__pII(this, p_dx, p_dy)
         } else if (((l_dx < 0) & (l_dy > 0))) then {
             
                 l_index := (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) - 1)))
-                jfirst_N106089 := 1
+                jfirst_N105564 := 1
                 repeat {
-                    if (jfirst_N106089 = 0) then {
+                    if (jfirst_N105564 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N106089 := 0
+                    jfirst_N105564 := 0
                     if (not (l_index > 270)) then {
                         break
                     }
@@ -4525,12 +4525,12 @@ procedure NoDecimalTrigTable__m_antiTan_2__pII(this, p_dx, p_dy)
         } else if (((l_dx >= 0) & (l_dy >= 0))) then {
             
                 l_index := 90
-                jfirst_N105886 := 1
+                jfirst_N105361 := 1
                 repeat {
-                    if (jfirst_N105886 = 0) then {
+                    if (jfirst_N105361 = 0) then {
                         l_index := ji((l_index - 1))
                     }
-                    jfirst_N105886 := 0
+                    jfirst_N105361 := 0
                     if (not (l_index > 0)) then {
                         break
                     }
@@ -4586,7 +4586,7 @@ procedure NoDecimalTrigTable__m_antiTan_2__pII(this, p_dx, p_dy)
    return 0
 end
 procedure NoDecimalTrigTable__m_antiTanDebug_4__pIIII(this, p_screenX, p_screenY, p_targetX, p_targetY)
-   local l_screenX, l_screenY, l_targetX, l_targetY, l_METHOD_NAME, l_TARGET_ANGLE, l_stringMaker, l_targetX2, l_targetY2, l_screenX2, l_screenY2, l_dx, l_dy, l_angleOfTarget, l_angleFactory, l_angle, l_index, jfirst_N108493, l_index2, jfirst_N108501
+   local l_screenX, l_screenY, l_targetX, l_targetY, l_METHOD_NAME, l_TARGET_ANGLE, l_stringMaker, l_targetX2, l_targetY2, l_screenX2, l_screenY2, l_dx, l_dy, l_angleOfTarget, l_angleFactory, l_angle, l_index, jfirst_N107968, l_index2, jfirst_N107976
     l_screenX := p_screenX
     l_screenY := p_screenY
     l_targetX := p_targetX
@@ -4653,23 +4653,23 @@ procedure NoDecimalTrigTable__m_antiTanDebug_4__pIIII(this, p_screenX, p_screenY
         l_angle := 0
         
             l_index := 0
-            jfirst_N108493 := 1
+            jfirst_N107968 := 1
             repeat {
-                if (jfirst_N108493 = 0) then {
+                if (jfirst_N107968 = 0) then {
                     l_index := ji((l_index + 1))
                 }
-                jfirst_N108493 := 0
+                jfirst_N107968 := 0
                 if (not (l_index < jr_alen(l_dx))) then {
                     break
                 }
             
                 l_index2 := 0
-                jfirst_N108501 := 1
+                jfirst_N107976 := 1
                 repeat {
-                    if (jfirst_N108501 = 0) then {
+                    if (jfirst_N107976 = 0) then {
                         l_index2 := ji((l_index2 + 1))
                     }
-                    jfirst_N108501 := 0
+                    jfirst_N107976 := 0
                     if (not (l_index2 < jr_alen(l_dy))) then {
                         break
                     }
