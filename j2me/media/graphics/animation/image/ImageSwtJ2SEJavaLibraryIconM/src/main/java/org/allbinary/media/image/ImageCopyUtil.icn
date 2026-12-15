@@ -155,13 +155,13 @@ procedure ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage)
         l_image := 0
         if (jm_isMutable_0(l_originalImage2) ~= 0) then {
             l_originalMutableImage := l_originalImage2
-            l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
+            l_image := SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
             if (jexc ~= 0) then {
                 return 0
             }
         } else {
             l_originalImmutableImage := l_originalImage2
-            l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
+            l_image := SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
             if (jexc ~= 0) then {
                 return 0
             }
@@ -215,7 +215,7 @@ procedure ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(this, 
                 if (jexc ~= 0) then {
                     return 0
                 }
-                l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                l_image := SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -237,7 +237,7 @@ procedure ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(this, 
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    l_image := SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image := SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -316,7 +316,7 @@ procedure ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p
                 }
             } else {
                 l_image := l_originalImage
-                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
+                l_openGLESImage := SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
                 if (jexc ~= 0) then {
                     return 0
                 }
@@ -384,7 +384,7 @@ procedure ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    l_image := SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image := SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc ~= 0) then {
                         return 0
                     }
@@ -405,7 +405,7 @@ procedure ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p
                     if (jexc ~= 0) then {
                         return 0
                     }
-                    l_image := SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image := SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc ~= 0) then {
                         return 0
                     }
